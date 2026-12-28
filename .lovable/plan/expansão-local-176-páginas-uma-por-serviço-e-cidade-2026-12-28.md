@@ -16,38 +16,42 @@ Aplicar cada serviço às 11 cidades abaixo: são as 176 combinações exatas do
 
 Substituir `{cidade}` pelo nome acentuado e `{cidade-url}` pelo identificador da tabela. Esses marcadores não aparecerão nas páginas.
 
-| Nº | Título principal (H1) | URL |
-|---|---|---|
-| 1 | Advogado de Divórcio em {cidade} | /advogado-divorcio-{cidade-url} |
-| 2 | Advogado de Divórcio Extrajudicial em {cidade} | /advogado-divorcio-extrajudicial-{cidade-url} |
-| 3 | Advogado de Família em {cidade} | /advogado-familia-{cidade-url} |
-| 4 | Advogado de Reconhecimento e Dissolução de União Estável em {cidade} | /advogado-reconhecimento-dissolucao-uniao-estavel-{cidade-url} |
-| 5 | Advogado de Contrato de Namoro em {cidade} | /advogado-contrato-namoro-{cidade-url} |
-| 6 | Advogado de Mudança de Regime de Bens no Casamento em {cidade} | /advogado-mudanca-regime-bens-casamento-{cidade-url} |
-| 7 | Advogado de Pensão Alimentícia em {cidade} | /advogado-pensao-alimenticia-{cidade-url} |
-| 8 | Advogado de Fixação de Pensão Alimentícia em {cidade} | /advogado-fixacao-pensao-{cidade-url} |
-| 9 | Advogado de Revisão de Pensão Alimentícia em {cidade} | /advogado-revisao-pensao-{cidade-url} |
-| 10 | Advogado de Execução de Pensão Alimentícia em {cidade} | /advogado-execucao-pensao-{cidade-url} |
-| 11 | Advogado de Exoneração de Pensão Alimentícia em {cidade} | /advogado-exoneracao-pensao-{cidade-url} |
-| 12 | Advogado de Guarda em {cidade} | /advogado-guarda-{cidade-url} |
-| 13 | Advogado de Guarda Compartilhada em {cidade} | /advogado-guarda-compartilhada-{cidade-url} |
-| 14 | Advogado de Reconhecimento, Investigação e Negatória de Paternidade em {cidade} | /advogado-reconhecimento-investigacao-negatoria-paternidade-{cidade-url} |
-| 15 | Advogado de Inventário em {cidade} | /advogado-inventario-{cidade-url} |
-| 16 | Advogado de Curatela em {cidade} | /advogado-curatela-{cidade-url} |
 
-| Cidade | Identificador na URL | Numeração no Word | Páginas |
-|---|---|---|---|
-| Divinópolis | divinopolis | 1–16 | 16 |
-| Itaúna | itauna | 17–32 | 16 |
-| Pará de Minas | para-de-minas | 33–48 | 16 |
-| Lagoa Santa | lagoa-santa | 49–64 | 16 |
-| Vespasiano | vespasiano | 65–80 | 16 |
-| Pedro Leopoldo | pedro-leopoldo | 81–96 | 16 |
-| Sete Lagoas | sete-lagoas | 97–112 | 16 |
-| Brumadinho | brumadinho | 113–128 | 16 |
-| Itabira | itabira | 129–144 | 16 |
-| Governador Valadares | governador-valadares | 145–160 | 16 |
-| Ipatinga | ipatinga | 161–176 | 16 |
+| Nº  | Título principal (H1)                                                           | URL                                                                      |
+| --- | ------------------------------------------------------------------------------- | ------------------------------------------------------------------------ |
+| 1   | Advogado de Divórcio em {cidade}                                                | /advogado-divorcio-{cidade-url}                                          |
+| 2   | Advogado de Divórcio Extrajudicial em {cidade}                                  | /advogado-divorcio-extrajudicial-{cidade-url}                            |
+| 3   | Advogado de Família em {cidade}                                                 | /advogado-familia-{cidade-url}                                           |
+| 4   | Advogado de Reconhecimento e Dissolução de União Estável em {cidade}            | /advogado-reconhecimento-dissolucao-uniao-estavel-{cidade-url}           |
+| 5   | Advogado de Contrato de Namoro em {cidade}                                      | /advogado-contrato-namoro-{cidade-url}                                   |
+| 6   | Advogado de Mudança de Regime de Bens no Casamento em {cidade}                  | /advogado-mudanca-regime-bens-casamento-{cidade-url}                     |
+| 7   | Advogado de Pensão Alimentícia em {cidade}                                      | /advogado-pensao-alimenticia-{cidade-url}                                |
+| 8   | Advogado de Fixação de Pensão Alimentícia em {cidade}                           | /advogado-fixacao-pensao-{cidade-url}                                    |
+| 9   | Advogado de Revisão de Pensão Alimentícia em {cidade}                           | /advogado-revisao-pensao-{cidade-url}                                    |
+| 10  | Advogado de Execução de Pensão Alimentícia em {cidade}                          | /advogado-execucao-pensao-{cidade-url}                                   |
+| 11  | Advogado de Exoneração de Pensão Alimentícia em {cidade}                        | /advogado-exoneracao-pensao-{cidade-url}                                 |
+| 12  | Advogado de Guarda em {cidade}                                                  | /advogado-guarda-{cidade-url}                                            |
+| 13  | Advogado de Guarda Compartilhada em {cidade}                                    | /advogado-guarda-compartilhada-{cidade-url}                              |
+| 14  | Advogado de Reconhecimento, Investigação e Negatória de Paternidade em {cidade} | /advogado-reconhecimento-investigacao-negatoria-paternidade-{cidade-url} |
+| 15  | Advogado de Inventário em {cidade}                                              | /advogado-inventario-{cidade-url}                                        |
+| 16  | Advogado de Curatela em {cidade}                                                | /advogado-curatela-{cidade-url}                                          |
+
+
+
+| Cidade               | Identificador na URL | Numeração no Word | Páginas |
+| -------------------- | -------------------- | ----------------- | ------- |
+| Divinópolis          | divinopolis          | 1–16              | 16      |
+| Itaúna               | itauna               | 17–32             | 16      |
+| Pará de Minas        | para-de-minas        | 33–48             | 16      |
+| Lagoa Santa          | lagoa-santa          | 49–64             | 16      |
+| Vespasiano           | vespasiano           | 65–80             | 16      |
+| Pedro Leopoldo       | pedro-leopoldo       | 81–96             | 16      |
+| Sete Lagoas          | sete-lagoas          | 97–112            | 16      |
+| Brumadinho           | brumadinho           | 113–128           | 16      |
+| Itabira              | itabira              | 129–144           | 16      |
+| Governador Valadares | governador-valadares | 145–160           | 16      |
+| Ipatinga             | ipatinga             | 161–176           | 16      |
+
 
 Exemplo: “Advogado de Inventário em Divinópolis” → `/advogado-inventario-divinopolis`.
 

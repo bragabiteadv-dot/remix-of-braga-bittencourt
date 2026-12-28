@@ -72,6 +72,14 @@ export function isIndexableResidentLanding(path: string, locationId: number | nu
   return applyOverrides(path, location.kind === "pais" || RESIDENT_HUB_LOCATION_SLUGS.has(location.slug));
 }
 
+/**
+ * Expansão local 2026 (/advogado-[servico]-[cidade] das 11 comarcas do Word):
+ * cada página tem conteúdo próprio do serviço e permanece indexável.
+ */
+export function isIndexableRegionalLanding(path: string): boolean {
+  return applyOverrides(path, true);
+}
+
 /** Diretiva robots para uma decisão de indexação. */
 export function robotsFor(indexable: boolean): string {
   return indexable ? ROBOTS_INDEX : ROBOTS_NOINDEX_FOLLOW;

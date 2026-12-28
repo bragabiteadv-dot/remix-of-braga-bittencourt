@@ -8,10 +8,13 @@ export function ContactForm({
   headingLevel = "h2",
   imageAlt,
   pageTitle,
+  whatsappIntro,
 }: {
   headingLevel?: "h1" | "h2";
   imageAlt?: string;
   pageTitle?: string;
+  /** Frase inicial completa da mensagem (substitui a frase padrão). */
+  whatsappIntro?: string;
 } = {}) {
   const Heading = headingLevel;
   const resolvedImageAlt = usePageAltFor("form", imageAlt ?? "Braga Bitencourt Contato");
@@ -36,7 +39,7 @@ export function ContactForm({
       "/advogado-divorcio-betim": "Advogado Divórcio Betim",
     };
     const pageName = pageTitle ?? pageNames[path] ?? (path.startsWith("/artigos/") ? "Artigos" : path || "Home");
-    let text = `Olá! Acessei a página ${pageName} e gostaria de falar com um especialista.`;
+    let text = whatsappIntro ?? `Olá! Acessei a página ${pageName} e gostaria de falar com um especialista.`;
     const nome = formData.nome.trim();
     const cidade = formData.cidade.trim();
     const caso = formData.caso.trim();

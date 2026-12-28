@@ -1,5 +1,6 @@
 import { getArticleBySlug } from "@/lib/articles";
 import { getResidentEntry } from "@/lib/resident-landings";
+import { getRegionalEntry, regionalContactMessage } from "@/lib/regional-landing-catalogue";
 
 export const WHATSAPP_PHONE = "5531980260880";
 
@@ -117,6 +118,8 @@ export function normalizePath(pathname: string) {
 
 export function whatsappMessage(pathname: string) {
   const clean = normalizePath(pathname);
+  const regional = getRegionalEntry(clean);
+  if (regional) return regionalContactMessage(regional.title);
   const resident = getResidentEntry(clean);
   if (resident) return `Olá! Acessei sua página ${resident.title} e gostaria de falar com um especialista!`;
 

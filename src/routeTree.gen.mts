@@ -16,6 +16,17 @@ import { Route as InternationalHomologacaoRouteImport } from './routes/_internat
 import { Route as InternationalRegistroRouteImport } from './routes/_international-registro'
 import { Route as InternationalTranscricaoRouteImport } from './routes/_international-transcricao'
 import { Route as InternationalValidacaoRouteImport } from './routes/_international-validacao'
+import { Route as RegionalBrumadinhoRouteImport } from './routes/_regional-brumadinho'
+import { Route as RegionalDivinopolisRouteImport } from './routes/_regional-divinopolis'
+import { Route as RegionalGovernadorValadaresRouteImport } from './routes/_regional-governador-valadares'
+import { Route as RegionalIpatingaRouteImport } from './routes/_regional-ipatinga'
+import { Route as RegionalItabiraRouteImport } from './routes/_regional-itabira'
+import { Route as RegionalItaunaRouteImport } from './routes/_regional-itauna'
+import { Route as RegionalLagoaSantaRouteImport } from './routes/_regional-lagoa-santa'
+import { Route as RegionalParaDeMinasRouteImport } from './routes/_regional-para-de-minas'
+import { Route as RegionalPedroLeopoldoRouteImport } from './routes/_regional-pedro-leopoldo'
+import { Route as RegionalSeteLagoasRouteImport } from './routes/_regional-sete-lagoas'
+import { Route as RegionalVespasianoRouteImport } from './routes/_regional-vespasiano'
 import { Route as ResidentAutorizacaoMudancaMenorExteriorRouteImport } from './routes/_resident-autorizacao-mudanca-menor-exterior'
 import { Route as ResidentCuratelaRouteImport } from './routes/_resident-curatela'
 import { Route as ResidentDireitoFamiliaRouteImport } from './routes/_resident-direito-familia'
@@ -729,6 +740,182 @@ import { Route as InternationalValidacaoAdvogadoValidacaoEscriturasNotariaisVale
 import { Route as InternationalValidacaoAdvogadoValidacaoEscriturasNotariaisVancouverRouteImport } from './routes/_international-validacao.advogado-validacao-escrituras-notariais-vancouver'
 import { Route as InternationalValidacaoAdvogadoValidacaoEscriturasNotariaisWashingtonEstadoEuaRouteImport } from './routes/_international-validacao.advogado-validacao-escrituras-notariais-washington-estado-eua'
 import { Route as InternationalValidacaoAdvogadoValidacaoEscriturasNotariaisZuriqueRouteImport } from './routes/_international-validacao.advogado-validacao-escrituras-notariais-zurique'
+import { Route as RegionalBrumadinhoAdvogadoContratoNamoroBrumadinhoRouteImport } from './routes/_regional-brumadinho.advogado-contrato-namoro-brumadinho'
+import { Route as RegionalBrumadinhoAdvogadoCuratelaBrumadinhoRouteImport } from './routes/_regional-brumadinho.advogado-curatela-brumadinho'
+import { Route as RegionalBrumadinhoAdvogadoDivorcioBrumadinhoRouteImport } from './routes/_regional-brumadinho.advogado-divorcio-brumadinho'
+import { Route as RegionalBrumadinhoAdvogadoDivorcioExtrajudicialBrumadinhoRouteImport } from './routes/_regional-brumadinho.advogado-divorcio-extrajudicial-brumadinho'
+import { Route as RegionalBrumadinhoAdvogadoExecucaoPensaoBrumadinhoRouteImport } from './routes/_regional-brumadinho.advogado-execucao-pensao-brumadinho'
+import { Route as RegionalBrumadinhoAdvogadoExoneracaoPensaoBrumadinhoRouteImport } from './routes/_regional-brumadinho.advogado-exoneracao-pensao-brumadinho'
+import { Route as RegionalBrumadinhoAdvogadoFamiliaBrumadinhoRouteImport } from './routes/_regional-brumadinho.advogado-familia-brumadinho'
+import { Route as RegionalBrumadinhoAdvogadoFixacaoPensaoBrumadinhoRouteImport } from './routes/_regional-brumadinho.advogado-fixacao-pensao-brumadinho'
+import { Route as RegionalBrumadinhoAdvogadoGuardaBrumadinhoRouteImport } from './routes/_regional-brumadinho.advogado-guarda-brumadinho'
+import { Route as RegionalBrumadinhoAdvogadoGuardaCompartilhadaBrumadinhoRouteImport } from './routes/_regional-brumadinho.advogado-guarda-compartilhada-brumadinho'
+import { Route as RegionalBrumadinhoAdvogadoInventarioBrumadinhoRouteImport } from './routes/_regional-brumadinho.advogado-inventario-brumadinho'
+import { Route as RegionalBrumadinhoAdvogadoMudancaRegimeBensCasamentoBrumadinhoRouteImport } from './routes/_regional-brumadinho.advogado-mudanca-regime-bens-casamento-brumadinho'
+import { Route as RegionalBrumadinhoAdvogadoPensaoAlimenticiaBrumadinhoRouteImport } from './routes/_regional-brumadinho.advogado-pensao-alimenticia-brumadinho'
+import { Route as RegionalBrumadinhoAdvogadoReconhecimentoDissolucaoUniaoEstavelBrumadinhoRouteImport } from './routes/_regional-brumadinho.advogado-reconhecimento-dissolucao-uniao-estavel-brumadinho'
+import { Route as RegionalBrumadinhoAdvogadoReconhecimentoInvestigacaoNegatoriaPaternidadeBrumadinhoRouteImport } from './routes/_regional-brumadinho.advogado-reconhecimento-investigacao-negatoria-paternidade-brumadinho'
+import { Route as RegionalBrumadinhoAdvogadoRevisaoPensaoBrumadinhoRouteImport } from './routes/_regional-brumadinho.advogado-revisao-pensao-brumadinho'
+import { Route as RegionalDivinopolisAdvogadoContratoNamoroDivinopolisRouteImport } from './routes/_regional-divinopolis.advogado-contrato-namoro-divinopolis'
+import { Route as RegionalDivinopolisAdvogadoCuratelaDivinopolisRouteImport } from './routes/_regional-divinopolis.advogado-curatela-divinopolis'
+import { Route as RegionalDivinopolisAdvogadoDivorcioDivinopolisRouteImport } from './routes/_regional-divinopolis.advogado-divorcio-divinopolis'
+import { Route as RegionalDivinopolisAdvogadoDivorcioExtrajudicialDivinopolisRouteImport } from './routes/_regional-divinopolis.advogado-divorcio-extrajudicial-divinopolis'
+import { Route as RegionalDivinopolisAdvogadoExecucaoPensaoDivinopolisRouteImport } from './routes/_regional-divinopolis.advogado-execucao-pensao-divinopolis'
+import { Route as RegionalDivinopolisAdvogadoExoneracaoPensaoDivinopolisRouteImport } from './routes/_regional-divinopolis.advogado-exoneracao-pensao-divinopolis'
+import { Route as RegionalDivinopolisAdvogadoFamiliaDivinopolisRouteImport } from './routes/_regional-divinopolis.advogado-familia-divinopolis'
+import { Route as RegionalDivinopolisAdvogadoFixacaoPensaoDivinopolisRouteImport } from './routes/_regional-divinopolis.advogado-fixacao-pensao-divinopolis'
+import { Route as RegionalDivinopolisAdvogadoGuardaCompartilhadaDivinopolisRouteImport } from './routes/_regional-divinopolis.advogado-guarda-compartilhada-divinopolis'
+import { Route as RegionalDivinopolisAdvogadoGuardaDivinopolisRouteImport } from './routes/_regional-divinopolis.advogado-guarda-divinopolis'
+import { Route as RegionalDivinopolisAdvogadoInventarioDivinopolisRouteImport } from './routes/_regional-divinopolis.advogado-inventario-divinopolis'
+import { Route as RegionalDivinopolisAdvogadoMudancaRegimeBensCasamentoDivinopolisRouteImport } from './routes/_regional-divinopolis.advogado-mudanca-regime-bens-casamento-divinopolis'
+import { Route as RegionalDivinopolisAdvogadoPensaoAlimenticiaDivinopolisRouteImport } from './routes/_regional-divinopolis.advogado-pensao-alimenticia-divinopolis'
+import { Route as RegionalDivinopolisAdvogadoReconhecimentoDissolucaoUniaoEstavelDivinopolisRouteImport } from './routes/_regional-divinopolis.advogado-reconhecimento-dissolucao-uniao-estavel-divinopolis'
+import { Route as RegionalDivinopolisAdvogadoReconhecimentoInvestigacaoNegatoriaPaternidadeDivinopolisRouteImport } from './routes/_regional-divinopolis.advogado-reconhecimento-investigacao-negatoria-paternidade-divinopolis'
+import { Route as RegionalDivinopolisAdvogadoRevisaoPensaoDivinopolisRouteImport } from './routes/_regional-divinopolis.advogado-revisao-pensao-divinopolis'
+import { Route as RegionalGovernadorValadaresAdvogadoContratoNamoroGovernadorValadaresRouteImport } from './routes/_regional-governador-valadares.advogado-contrato-namoro-governador-valadares'
+import { Route as RegionalGovernadorValadaresAdvogadoCuratelaGovernadorValadaresRouteImport } from './routes/_regional-governador-valadares.advogado-curatela-governador-valadares'
+import { Route as RegionalGovernadorValadaresAdvogadoDivorcioExtrajudicialGovernadorValadaresRouteImport } from './routes/_regional-governador-valadares.advogado-divorcio-extrajudicial-governador-valadares'
+import { Route as RegionalGovernadorValadaresAdvogadoDivorcioGovernadorValadaresRouteImport } from './routes/_regional-governador-valadares.advogado-divorcio-governador-valadares'
+import { Route as RegionalGovernadorValadaresAdvogadoExecucaoPensaoGovernadorValadaresRouteImport } from './routes/_regional-governador-valadares.advogado-execucao-pensao-governador-valadares'
+import { Route as RegionalGovernadorValadaresAdvogadoExoneracaoPensaoGovernadorValadaresRouteImport } from './routes/_regional-governador-valadares.advogado-exoneracao-pensao-governador-valadares'
+import { Route as RegionalGovernadorValadaresAdvogadoFamiliaGovernadorValadaresRouteImport } from './routes/_regional-governador-valadares.advogado-familia-governador-valadares'
+import { Route as RegionalGovernadorValadaresAdvogadoFixacaoPensaoGovernadorValadaresRouteImport } from './routes/_regional-governador-valadares.advogado-fixacao-pensao-governador-valadares'
+import { Route as RegionalGovernadorValadaresAdvogadoGuardaCompartilhadaGovernadorValadaresRouteImport } from './routes/_regional-governador-valadares.advogado-guarda-compartilhada-governador-valadares'
+import { Route as RegionalGovernadorValadaresAdvogadoGuardaGovernadorValadaresRouteImport } from './routes/_regional-governador-valadares.advogado-guarda-governador-valadares'
+import { Route as RegionalGovernadorValadaresAdvogadoInventarioGovernadorValadaresRouteImport } from './routes/_regional-governador-valadares.advogado-inventario-governador-valadares'
+import { Route as RegionalGovernadorValadaresAdvogadoMudancaRegimeBensCasamentoGovernadorValadaresRouteImport } from './routes/_regional-governador-valadares.advogado-mudanca-regime-bens-casamento-governador-valadares'
+import { Route as RegionalGovernadorValadaresAdvogadoPensaoAlimenticiaGovernadorValadaresRouteImport } from './routes/_regional-governador-valadares.advogado-pensao-alimenticia-governador-valadares'
+import { Route as RegionalGovernadorValadaresAdvogadoReconhecimentoDissolucaoUniaoEstavelGovernadorValadaresRouteImport } from './routes/_regional-governador-valadares.advogado-reconhecimento-dissolucao-uniao-estavel-governador-valadares'
+import { Route as RegionalGovernadorValadaresAdvogadoReconhecimentoInvestigacaoNegatoriaPaternidadeGovernadorValadaresRouteImport } from './routes/_regional-governador-valadares.advogado-reconhecimento-investigacao-negatoria-paternidade-governador-valadares'
+import { Route as RegionalGovernadorValadaresAdvogadoRevisaoPensaoGovernadorValadaresRouteImport } from './routes/_regional-governador-valadares.advogado-revisao-pensao-governador-valadares'
+import { Route as RegionalIpatingaAdvogadoContratoNamoroIpatingaRouteImport } from './routes/_regional-ipatinga.advogado-contrato-namoro-ipatinga'
+import { Route as RegionalIpatingaAdvogadoCuratelaIpatingaRouteImport } from './routes/_regional-ipatinga.advogado-curatela-ipatinga'
+import { Route as RegionalIpatingaAdvogadoDivorcioExtrajudicialIpatingaRouteImport } from './routes/_regional-ipatinga.advogado-divorcio-extrajudicial-ipatinga'
+import { Route as RegionalIpatingaAdvogadoDivorcioIpatingaRouteImport } from './routes/_regional-ipatinga.advogado-divorcio-ipatinga'
+import { Route as RegionalIpatingaAdvogadoExecucaoPensaoIpatingaRouteImport } from './routes/_regional-ipatinga.advogado-execucao-pensao-ipatinga'
+import { Route as RegionalIpatingaAdvogadoExoneracaoPensaoIpatingaRouteImport } from './routes/_regional-ipatinga.advogado-exoneracao-pensao-ipatinga'
+import { Route as RegionalIpatingaAdvogadoFamiliaIpatingaRouteImport } from './routes/_regional-ipatinga.advogado-familia-ipatinga'
+import { Route as RegionalIpatingaAdvogadoFixacaoPensaoIpatingaRouteImport } from './routes/_regional-ipatinga.advogado-fixacao-pensao-ipatinga'
+import { Route as RegionalIpatingaAdvogadoGuardaCompartilhadaIpatingaRouteImport } from './routes/_regional-ipatinga.advogado-guarda-compartilhada-ipatinga'
+import { Route as RegionalIpatingaAdvogadoGuardaIpatingaRouteImport } from './routes/_regional-ipatinga.advogado-guarda-ipatinga'
+import { Route as RegionalIpatingaAdvogadoInventarioIpatingaRouteImport } from './routes/_regional-ipatinga.advogado-inventario-ipatinga'
+import { Route as RegionalIpatingaAdvogadoMudancaRegimeBensCasamentoIpatingaRouteImport } from './routes/_regional-ipatinga.advogado-mudanca-regime-bens-casamento-ipatinga'
+import { Route as RegionalIpatingaAdvogadoPensaoAlimenticiaIpatingaRouteImport } from './routes/_regional-ipatinga.advogado-pensao-alimenticia-ipatinga'
+import { Route as RegionalIpatingaAdvogadoReconhecimentoDissolucaoUniaoEstavelIpatingaRouteImport } from './routes/_regional-ipatinga.advogado-reconhecimento-dissolucao-uniao-estavel-ipatinga'
+import { Route as RegionalIpatingaAdvogadoReconhecimentoInvestigacaoNegatoriaPaternidadeIpatingaRouteImport } from './routes/_regional-ipatinga.advogado-reconhecimento-investigacao-negatoria-paternidade-ipatinga'
+import { Route as RegionalIpatingaAdvogadoRevisaoPensaoIpatingaRouteImport } from './routes/_regional-ipatinga.advogado-revisao-pensao-ipatinga'
+import { Route as RegionalItabiraAdvogadoContratoNamoroItabiraRouteImport } from './routes/_regional-itabira.advogado-contrato-namoro-itabira'
+import { Route as RegionalItabiraAdvogadoCuratelaItabiraRouteImport } from './routes/_regional-itabira.advogado-curatela-itabira'
+import { Route as RegionalItabiraAdvogadoDivorcioExtrajudicialItabiraRouteImport } from './routes/_regional-itabira.advogado-divorcio-extrajudicial-itabira'
+import { Route as RegionalItabiraAdvogadoDivorcioItabiraRouteImport } from './routes/_regional-itabira.advogado-divorcio-itabira'
+import { Route as RegionalItabiraAdvogadoExecucaoPensaoItabiraRouteImport } from './routes/_regional-itabira.advogado-execucao-pensao-itabira'
+import { Route as RegionalItabiraAdvogadoExoneracaoPensaoItabiraRouteImport } from './routes/_regional-itabira.advogado-exoneracao-pensao-itabira'
+import { Route as RegionalItabiraAdvogadoFamiliaItabiraRouteImport } from './routes/_regional-itabira.advogado-familia-itabira'
+import { Route as RegionalItabiraAdvogadoFixacaoPensaoItabiraRouteImport } from './routes/_regional-itabira.advogado-fixacao-pensao-itabira'
+import { Route as RegionalItabiraAdvogadoGuardaCompartilhadaItabiraRouteImport } from './routes/_regional-itabira.advogado-guarda-compartilhada-itabira'
+import { Route as RegionalItabiraAdvogadoGuardaItabiraRouteImport } from './routes/_regional-itabira.advogado-guarda-itabira'
+import { Route as RegionalItabiraAdvogadoInventarioItabiraRouteImport } from './routes/_regional-itabira.advogado-inventario-itabira'
+import { Route as RegionalItabiraAdvogadoMudancaRegimeBensCasamentoItabiraRouteImport } from './routes/_regional-itabira.advogado-mudanca-regime-bens-casamento-itabira'
+import { Route as RegionalItabiraAdvogadoPensaoAlimenticiaItabiraRouteImport } from './routes/_regional-itabira.advogado-pensao-alimenticia-itabira'
+import { Route as RegionalItabiraAdvogadoReconhecimentoDissolucaoUniaoEstavelItabiraRouteImport } from './routes/_regional-itabira.advogado-reconhecimento-dissolucao-uniao-estavel-itabira'
+import { Route as RegionalItabiraAdvogadoReconhecimentoInvestigacaoNegatoriaPaternidadeItabiraRouteImport } from './routes/_regional-itabira.advogado-reconhecimento-investigacao-negatoria-paternidade-itabira'
+import { Route as RegionalItabiraAdvogadoRevisaoPensaoItabiraRouteImport } from './routes/_regional-itabira.advogado-revisao-pensao-itabira'
+import { Route as RegionalItaunaAdvogadoContratoNamoroItaunaRouteImport } from './routes/_regional-itauna.advogado-contrato-namoro-itauna'
+import { Route as RegionalItaunaAdvogadoCuratelaItaunaRouteImport } from './routes/_regional-itauna.advogado-curatela-itauna'
+import { Route as RegionalItaunaAdvogadoDivorcioExtrajudicialItaunaRouteImport } from './routes/_regional-itauna.advogado-divorcio-extrajudicial-itauna'
+import { Route as RegionalItaunaAdvogadoDivorcioItaunaRouteImport } from './routes/_regional-itauna.advogado-divorcio-itauna'
+import { Route as RegionalItaunaAdvogadoExecucaoPensaoItaunaRouteImport } from './routes/_regional-itauna.advogado-execucao-pensao-itauna'
+import { Route as RegionalItaunaAdvogadoExoneracaoPensaoItaunaRouteImport } from './routes/_regional-itauna.advogado-exoneracao-pensao-itauna'
+import { Route as RegionalItaunaAdvogadoFamiliaItaunaRouteImport } from './routes/_regional-itauna.advogado-familia-itauna'
+import { Route as RegionalItaunaAdvogadoFixacaoPensaoItaunaRouteImport } from './routes/_regional-itauna.advogado-fixacao-pensao-itauna'
+import { Route as RegionalItaunaAdvogadoGuardaCompartilhadaItaunaRouteImport } from './routes/_regional-itauna.advogado-guarda-compartilhada-itauna'
+import { Route as RegionalItaunaAdvogadoGuardaItaunaRouteImport } from './routes/_regional-itauna.advogado-guarda-itauna'
+import { Route as RegionalItaunaAdvogadoInventarioItaunaRouteImport } from './routes/_regional-itauna.advogado-inventario-itauna'
+import { Route as RegionalItaunaAdvogadoMudancaRegimeBensCasamentoItaunaRouteImport } from './routes/_regional-itauna.advogado-mudanca-regime-bens-casamento-itauna'
+import { Route as RegionalItaunaAdvogadoPensaoAlimenticiaItaunaRouteImport } from './routes/_regional-itauna.advogado-pensao-alimenticia-itauna'
+import { Route as RegionalItaunaAdvogadoReconhecimentoDissolucaoUniaoEstavelItaunaRouteImport } from './routes/_regional-itauna.advogado-reconhecimento-dissolucao-uniao-estavel-itauna'
+import { Route as RegionalItaunaAdvogadoReconhecimentoInvestigacaoNegatoriaPaternidadeItaunaRouteImport } from './routes/_regional-itauna.advogado-reconhecimento-investigacao-negatoria-paternidade-itauna'
+import { Route as RegionalItaunaAdvogadoRevisaoPensaoItaunaRouteImport } from './routes/_regional-itauna.advogado-revisao-pensao-itauna'
+import { Route as RegionalLagoaSantaAdvogadoContratoNamoroLagoaSantaRouteImport } from './routes/_regional-lagoa-santa.advogado-contrato-namoro-lagoa-santa'
+import { Route as RegionalLagoaSantaAdvogadoCuratelaLagoaSantaRouteImport } from './routes/_regional-lagoa-santa.advogado-curatela-lagoa-santa'
+import { Route as RegionalLagoaSantaAdvogadoDivorcioExtrajudicialLagoaSantaRouteImport } from './routes/_regional-lagoa-santa.advogado-divorcio-extrajudicial-lagoa-santa'
+import { Route as RegionalLagoaSantaAdvogadoDivorcioLagoaSantaRouteImport } from './routes/_regional-lagoa-santa.advogado-divorcio-lagoa-santa'
+import { Route as RegionalLagoaSantaAdvogadoExecucaoPensaoLagoaSantaRouteImport } from './routes/_regional-lagoa-santa.advogado-execucao-pensao-lagoa-santa'
+import { Route as RegionalLagoaSantaAdvogadoExoneracaoPensaoLagoaSantaRouteImport } from './routes/_regional-lagoa-santa.advogado-exoneracao-pensao-lagoa-santa'
+import { Route as RegionalLagoaSantaAdvogadoFamiliaLagoaSantaRouteImport } from './routes/_regional-lagoa-santa.advogado-familia-lagoa-santa'
+import { Route as RegionalLagoaSantaAdvogadoFixacaoPensaoLagoaSantaRouteImport } from './routes/_regional-lagoa-santa.advogado-fixacao-pensao-lagoa-santa'
+import { Route as RegionalLagoaSantaAdvogadoGuardaCompartilhadaLagoaSantaRouteImport } from './routes/_regional-lagoa-santa.advogado-guarda-compartilhada-lagoa-santa'
+import { Route as RegionalLagoaSantaAdvogadoGuardaLagoaSantaRouteImport } from './routes/_regional-lagoa-santa.advogado-guarda-lagoa-santa'
+import { Route as RegionalLagoaSantaAdvogadoInventarioLagoaSantaRouteImport } from './routes/_regional-lagoa-santa.advogado-inventario-lagoa-santa'
+import { Route as RegionalLagoaSantaAdvogadoMudancaRegimeBensCasamentoLagoaSantaRouteImport } from './routes/_regional-lagoa-santa.advogado-mudanca-regime-bens-casamento-lagoa-santa'
+import { Route as RegionalLagoaSantaAdvogadoPensaoAlimenticiaLagoaSantaRouteImport } from './routes/_regional-lagoa-santa.advogado-pensao-alimenticia-lagoa-santa'
+import { Route as RegionalLagoaSantaAdvogadoReconhecimentoDissolucaoUniaoEstavelLagoaSantaRouteImport } from './routes/_regional-lagoa-santa.advogado-reconhecimento-dissolucao-uniao-estavel-lagoa-santa'
+import { Route as RegionalLagoaSantaAdvogadoReconhecimentoInvestigacaoNegatoriaPaternidadeLagoaSantaRouteImport } from './routes/_regional-lagoa-santa.advogado-reconhecimento-investigacao-negatoria-paternidade-lagoa-santa'
+import { Route as RegionalLagoaSantaAdvogadoRevisaoPensaoLagoaSantaRouteImport } from './routes/_regional-lagoa-santa.advogado-revisao-pensao-lagoa-santa'
+import { Route as RegionalParaDeMinasAdvogadoContratoNamoroParaDeMinasRouteImport } from './routes/_regional-para-de-minas.advogado-contrato-namoro-para-de-minas'
+import { Route as RegionalParaDeMinasAdvogadoCuratelaParaDeMinasRouteImport } from './routes/_regional-para-de-minas.advogado-curatela-para-de-minas'
+import { Route as RegionalParaDeMinasAdvogadoDivorcioExtrajudicialParaDeMinasRouteImport } from './routes/_regional-para-de-minas.advogado-divorcio-extrajudicial-para-de-minas'
+import { Route as RegionalParaDeMinasAdvogadoDivorcioParaDeMinasRouteImport } from './routes/_regional-para-de-minas.advogado-divorcio-para-de-minas'
+import { Route as RegionalParaDeMinasAdvogadoExecucaoPensaoParaDeMinasRouteImport } from './routes/_regional-para-de-minas.advogado-execucao-pensao-para-de-minas'
+import { Route as RegionalParaDeMinasAdvogadoExoneracaoPensaoParaDeMinasRouteImport } from './routes/_regional-para-de-minas.advogado-exoneracao-pensao-para-de-minas'
+import { Route as RegionalParaDeMinasAdvogadoFamiliaParaDeMinasRouteImport } from './routes/_regional-para-de-minas.advogado-familia-para-de-minas'
+import { Route as RegionalParaDeMinasAdvogadoFixacaoPensaoParaDeMinasRouteImport } from './routes/_regional-para-de-minas.advogado-fixacao-pensao-para-de-minas'
+import { Route as RegionalParaDeMinasAdvogadoGuardaCompartilhadaParaDeMinasRouteImport } from './routes/_regional-para-de-minas.advogado-guarda-compartilhada-para-de-minas'
+import { Route as RegionalParaDeMinasAdvogadoGuardaParaDeMinasRouteImport } from './routes/_regional-para-de-minas.advogado-guarda-para-de-minas'
+import { Route as RegionalParaDeMinasAdvogadoInventarioParaDeMinasRouteImport } from './routes/_regional-para-de-minas.advogado-inventario-para-de-minas'
+import { Route as RegionalParaDeMinasAdvogadoMudancaRegimeBensCasamentoParaDeMinasRouteImport } from './routes/_regional-para-de-minas.advogado-mudanca-regime-bens-casamento-para-de-minas'
+import { Route as RegionalParaDeMinasAdvogadoPensaoAlimenticiaParaDeMinasRouteImport } from './routes/_regional-para-de-minas.advogado-pensao-alimenticia-para-de-minas'
+import { Route as RegionalParaDeMinasAdvogadoReconhecimentoDissolucaoUniaoEstavelParaDeMinasRouteImport } from './routes/_regional-para-de-minas.advogado-reconhecimento-dissolucao-uniao-estavel-para-de-minas'
+import { Route as RegionalParaDeMinasAdvogadoReconhecimentoInvestigacaoNegatoriaPaternidadeParaDeMinasRouteImport } from './routes/_regional-para-de-minas.advogado-reconhecimento-investigacao-negatoria-paternidade-para-de-minas'
+import { Route as RegionalParaDeMinasAdvogadoRevisaoPensaoParaDeMinasRouteImport } from './routes/_regional-para-de-minas.advogado-revisao-pensao-para-de-minas'
+import { Route as RegionalPedroLeopoldoAdvogadoContratoNamoroPedroLeopoldoRouteImport } from './routes/_regional-pedro-leopoldo.advogado-contrato-namoro-pedro-leopoldo'
+import { Route as RegionalPedroLeopoldoAdvogadoCuratelaPedroLeopoldoRouteImport } from './routes/_regional-pedro-leopoldo.advogado-curatela-pedro-leopoldo'
+import { Route as RegionalPedroLeopoldoAdvogadoDivorcioExtrajudicialPedroLeopoldoRouteImport } from './routes/_regional-pedro-leopoldo.advogado-divorcio-extrajudicial-pedro-leopoldo'
+import { Route as RegionalPedroLeopoldoAdvogadoDivorcioPedroLeopoldoRouteImport } from './routes/_regional-pedro-leopoldo.advogado-divorcio-pedro-leopoldo'
+import { Route as RegionalPedroLeopoldoAdvogadoExecucaoPensaoPedroLeopoldoRouteImport } from './routes/_regional-pedro-leopoldo.advogado-execucao-pensao-pedro-leopoldo'
+import { Route as RegionalPedroLeopoldoAdvogadoExoneracaoPensaoPedroLeopoldoRouteImport } from './routes/_regional-pedro-leopoldo.advogado-exoneracao-pensao-pedro-leopoldo'
+import { Route as RegionalPedroLeopoldoAdvogadoFamiliaPedroLeopoldoRouteImport } from './routes/_regional-pedro-leopoldo.advogado-familia-pedro-leopoldo'
+import { Route as RegionalPedroLeopoldoAdvogadoFixacaoPensaoPedroLeopoldoRouteImport } from './routes/_regional-pedro-leopoldo.advogado-fixacao-pensao-pedro-leopoldo'
+import { Route as RegionalPedroLeopoldoAdvogadoGuardaCompartilhadaPedroLeopoldoRouteImport } from './routes/_regional-pedro-leopoldo.advogado-guarda-compartilhada-pedro-leopoldo'
+import { Route as RegionalPedroLeopoldoAdvogadoGuardaPedroLeopoldoRouteImport } from './routes/_regional-pedro-leopoldo.advogado-guarda-pedro-leopoldo'
+import { Route as RegionalPedroLeopoldoAdvogadoInventarioPedroLeopoldoRouteImport } from './routes/_regional-pedro-leopoldo.advogado-inventario-pedro-leopoldo'
+import { Route as RegionalPedroLeopoldoAdvogadoMudancaRegimeBensCasamentoPedroLeopoldoRouteImport } from './routes/_regional-pedro-leopoldo.advogado-mudanca-regime-bens-casamento-pedro-leopoldo'
+import { Route as RegionalPedroLeopoldoAdvogadoPensaoAlimenticiaPedroLeopoldoRouteImport } from './routes/_regional-pedro-leopoldo.advogado-pensao-alimenticia-pedro-leopoldo'
+import { Route as RegionalPedroLeopoldoAdvogadoReconhecimentoDissolucaoUniaoEstavelPedroLeopoldoRouteImport } from './routes/_regional-pedro-leopoldo.advogado-reconhecimento-dissolucao-uniao-estavel-pedro-leopoldo'
+import { Route as RegionalPedroLeopoldoAdvogadoReconhecimentoInvestigacaoNegatoriaPaternidadePedroLeopoldoRouteImport } from './routes/_regional-pedro-leopoldo.advogado-reconhecimento-investigacao-negatoria-paternidade-pedro-leopoldo'
+import { Route as RegionalPedroLeopoldoAdvogadoRevisaoPensaoPedroLeopoldoRouteImport } from './routes/_regional-pedro-leopoldo.advogado-revisao-pensao-pedro-leopoldo'
+import { Route as RegionalSeteLagoasAdvogadoContratoNamoroSeteLagoasRouteImport } from './routes/_regional-sete-lagoas.advogado-contrato-namoro-sete-lagoas'
+import { Route as RegionalSeteLagoasAdvogadoCuratelaSeteLagoasRouteImport } from './routes/_regional-sete-lagoas.advogado-curatela-sete-lagoas'
+import { Route as RegionalSeteLagoasAdvogadoDivorcioExtrajudicialSeteLagoasRouteImport } from './routes/_regional-sete-lagoas.advogado-divorcio-extrajudicial-sete-lagoas'
+import { Route as RegionalSeteLagoasAdvogadoDivorcioSeteLagoasRouteImport } from './routes/_regional-sete-lagoas.advogado-divorcio-sete-lagoas'
+import { Route as RegionalSeteLagoasAdvogadoExecucaoPensaoSeteLagoasRouteImport } from './routes/_regional-sete-lagoas.advogado-execucao-pensao-sete-lagoas'
+import { Route as RegionalSeteLagoasAdvogadoExoneracaoPensaoSeteLagoasRouteImport } from './routes/_regional-sete-lagoas.advogado-exoneracao-pensao-sete-lagoas'
+import { Route as RegionalSeteLagoasAdvogadoFamiliaSeteLagoasRouteImport } from './routes/_regional-sete-lagoas.advogado-familia-sete-lagoas'
+import { Route as RegionalSeteLagoasAdvogadoFixacaoPensaoSeteLagoasRouteImport } from './routes/_regional-sete-lagoas.advogado-fixacao-pensao-sete-lagoas'
+import { Route as RegionalSeteLagoasAdvogadoGuardaCompartilhadaSeteLagoasRouteImport } from './routes/_regional-sete-lagoas.advogado-guarda-compartilhada-sete-lagoas'
+import { Route as RegionalSeteLagoasAdvogadoGuardaSeteLagoasRouteImport } from './routes/_regional-sete-lagoas.advogado-guarda-sete-lagoas'
+import { Route as RegionalSeteLagoasAdvogadoInventarioSeteLagoasRouteImport } from './routes/_regional-sete-lagoas.advogado-inventario-sete-lagoas'
+import { Route as RegionalSeteLagoasAdvogadoMudancaRegimeBensCasamentoSeteLagoasRouteImport } from './routes/_regional-sete-lagoas.advogado-mudanca-regime-bens-casamento-sete-lagoas'
+import { Route as RegionalSeteLagoasAdvogadoPensaoAlimenticiaSeteLagoasRouteImport } from './routes/_regional-sete-lagoas.advogado-pensao-alimenticia-sete-lagoas'
+import { Route as RegionalSeteLagoasAdvogadoReconhecimentoDissolucaoUniaoEstavelSeteLagoasRouteImport } from './routes/_regional-sete-lagoas.advogado-reconhecimento-dissolucao-uniao-estavel-sete-lagoas'
+import { Route as RegionalSeteLagoasAdvogadoReconhecimentoInvestigacaoNegatoriaPaternidadeSeteLagoasRouteImport } from './routes/_regional-sete-lagoas.advogado-reconhecimento-investigacao-negatoria-paternidade-sete-lagoas'
+import { Route as RegionalSeteLagoasAdvogadoRevisaoPensaoSeteLagoasRouteImport } from './routes/_regional-sete-lagoas.advogado-revisao-pensao-sete-lagoas'
+import { Route as RegionalVespasianoAdvogadoContratoNamoroVespasianoRouteImport } from './routes/_regional-vespasiano.advogado-contrato-namoro-vespasiano'
+import { Route as RegionalVespasianoAdvogadoCuratelaVespasianoRouteImport } from './routes/_regional-vespasiano.advogado-curatela-vespasiano'
+import { Route as RegionalVespasianoAdvogadoDivorcioExtrajudicialVespasianoRouteImport } from './routes/_regional-vespasiano.advogado-divorcio-extrajudicial-vespasiano'
+import { Route as RegionalVespasianoAdvogadoDivorcioVespasianoRouteImport } from './routes/_regional-vespasiano.advogado-divorcio-vespasiano'
+import { Route as RegionalVespasianoAdvogadoExecucaoPensaoVespasianoRouteImport } from './routes/_regional-vespasiano.advogado-execucao-pensao-vespasiano'
+import { Route as RegionalVespasianoAdvogadoExoneracaoPensaoVespasianoRouteImport } from './routes/_regional-vespasiano.advogado-exoneracao-pensao-vespasiano'
+import { Route as RegionalVespasianoAdvogadoFamiliaVespasianoRouteImport } from './routes/_regional-vespasiano.advogado-familia-vespasiano'
+import { Route as RegionalVespasianoAdvogadoFixacaoPensaoVespasianoRouteImport } from './routes/_regional-vespasiano.advogado-fixacao-pensao-vespasiano'
+import { Route as RegionalVespasianoAdvogadoGuardaCompartilhadaVespasianoRouteImport } from './routes/_regional-vespasiano.advogado-guarda-compartilhada-vespasiano'
+import { Route as RegionalVespasianoAdvogadoGuardaVespasianoRouteImport } from './routes/_regional-vespasiano.advogado-guarda-vespasiano'
+import { Route as RegionalVespasianoAdvogadoInventarioVespasianoRouteImport } from './routes/_regional-vespasiano.advogado-inventario-vespasiano'
+import { Route as RegionalVespasianoAdvogadoMudancaRegimeBensCasamentoVespasianoRouteImport } from './routes/_regional-vespasiano.advogado-mudanca-regime-bens-casamento-vespasiano'
+import { Route as RegionalVespasianoAdvogadoPensaoAlimenticiaVespasianoRouteImport } from './routes/_regional-vespasiano.advogado-pensao-alimenticia-vespasiano'
+import { Route as RegionalVespasianoAdvogadoReconhecimentoDissolucaoUniaoEstavelVespasianoRouteImport } from './routes/_regional-vespasiano.advogado-reconhecimento-dissolucao-uniao-estavel-vespasiano'
+import { Route as RegionalVespasianoAdvogadoReconhecimentoInvestigacaoNegatoriaPaternidadeVespasianoRouteImport } from './routes/_regional-vespasiano.advogado-reconhecimento-investigacao-negatoria-paternidade-vespasiano'
+import { Route as RegionalVespasianoAdvogadoRevisaoPensaoVespasianoRouteImport } from './routes/_regional-vespasiano.advogado-revisao-pensao-vespasiano'
 import { Route as ResidentAutorizacaoMudancaMenorExteriorAdvogadoAutorizacaoMudancaMenorExteriorNoBrasilRouteImport } from './routes/_resident-autorizacao-mudanca-menor-exterior.advogado-autorizacao-mudanca-menor-exterior-no-brasil'
 import { Route as ResidentAutorizacaoMudancaMenorExteriorAdvogadoAutorizacaoMudancaMenorExteriorNoBrasilParaResidentesAichiJapaoRouteImport } from './routes/_resident-autorizacao-mudanca-menor-exterior.advogado-autorizacao-mudanca-menor-exterior-no-brasil-para-residentes-aichi-japao'
 import { Route as ResidentAutorizacaoMudancaMenorExteriorAdvogadoAutorizacaoMudancaMenorExteriorNoBrasilParaResidentesAlemanhaRouteImport } from './routes/_resident-autorizacao-mudanca-menor-exterior.advogado-autorizacao-mudanca-menor-exterior-no-brasil-para-residentes-alemanha'
@@ -3016,6 +3203,51 @@ const InternationalTranscricaoRoute =
   })
 const InternationalValidacaoRoute = InternationalValidacaoRouteImport.update({
   id: '/_international-validacao',
+  getParentRoute: () => rootRouteImport,
+})
+const RegionalBrumadinhoRoute = RegionalBrumadinhoRouteImport.update({
+  id: '/_regional-brumadinho',
+  getParentRoute: () => rootRouteImport,
+})
+const RegionalDivinopolisRoute = RegionalDivinopolisRouteImport.update({
+  id: '/_regional-divinopolis',
+  getParentRoute: () => rootRouteImport,
+})
+const RegionalGovernadorValadaresRoute =
+  RegionalGovernadorValadaresRouteImport.update({
+    id: '/_regional-governador-valadares',
+    getParentRoute: () => rootRouteImport,
+  })
+const RegionalIpatingaRoute = RegionalIpatingaRouteImport.update({
+  id: '/_regional-ipatinga',
+  getParentRoute: () => rootRouteImport,
+})
+const RegionalItabiraRoute = RegionalItabiraRouteImport.update({
+  id: '/_regional-itabira',
+  getParentRoute: () => rootRouteImport,
+})
+const RegionalItaunaRoute = RegionalItaunaRouteImport.update({
+  id: '/_regional-itauna',
+  getParentRoute: () => rootRouteImport,
+})
+const RegionalLagoaSantaRoute = RegionalLagoaSantaRouteImport.update({
+  id: '/_regional-lagoa-santa',
+  getParentRoute: () => rootRouteImport,
+})
+const RegionalParaDeMinasRoute = RegionalParaDeMinasRouteImport.update({
+  id: '/_regional-para-de-minas',
+  getParentRoute: () => rootRouteImport,
+})
+const RegionalPedroLeopoldoRoute = RegionalPedroLeopoldoRouteImport.update({
+  id: '/_regional-pedro-leopoldo',
+  getParentRoute: () => rootRouteImport,
+})
+const RegionalSeteLagoasRoute = RegionalSeteLagoasRouteImport.update({
+  id: '/_regional-sete-lagoas',
+  getParentRoute: () => rootRouteImport,
+})
+const RegionalVespasianoRoute = RegionalVespasianoRouteImport.update({
+  id: '/_regional-vespasiano',
   getParentRoute: () => rootRouteImport,
 })
 const ResidentAutorizacaoMudancaMenorExteriorRoute =
@@ -8434,6 +8666,1158 @@ const InternationalValidacaoAdvogadoValidacaoEscriturasNotariaisZuriqueRoute =
       getParentRoute: () => InternationalValidacaoRoute,
     },
   )
+const RegionalBrumadinhoAdvogadoContratoNamoroBrumadinhoRoute =
+  RegionalBrumadinhoAdvogadoContratoNamoroBrumadinhoRouteImport.update({
+    id: '/advogado-contrato-namoro-brumadinho',
+    path: '/advogado-contrato-namoro-brumadinho',
+    getParentRoute: () => RegionalBrumadinhoRoute,
+  })
+const RegionalBrumadinhoAdvogadoCuratelaBrumadinhoRoute =
+  RegionalBrumadinhoAdvogadoCuratelaBrumadinhoRouteImport.update({
+    id: '/advogado-curatela-brumadinho',
+    path: '/advogado-curatela-brumadinho',
+    getParentRoute: () => RegionalBrumadinhoRoute,
+  })
+const RegionalBrumadinhoAdvogadoDivorcioBrumadinhoRoute =
+  RegionalBrumadinhoAdvogadoDivorcioBrumadinhoRouteImport.update({
+    id: '/advogado-divorcio-brumadinho',
+    path: '/advogado-divorcio-brumadinho',
+    getParentRoute: () => RegionalBrumadinhoRoute,
+  })
+const RegionalBrumadinhoAdvogadoDivorcioExtrajudicialBrumadinhoRoute =
+  RegionalBrumadinhoAdvogadoDivorcioExtrajudicialBrumadinhoRouteImport.update({
+    id: '/advogado-divorcio-extrajudicial-brumadinho',
+    path: '/advogado-divorcio-extrajudicial-brumadinho',
+    getParentRoute: () => RegionalBrumadinhoRoute,
+  })
+const RegionalBrumadinhoAdvogadoExecucaoPensaoBrumadinhoRoute =
+  RegionalBrumadinhoAdvogadoExecucaoPensaoBrumadinhoRouteImport.update({
+    id: '/advogado-execucao-pensao-brumadinho',
+    path: '/advogado-execucao-pensao-brumadinho',
+    getParentRoute: () => RegionalBrumadinhoRoute,
+  })
+const RegionalBrumadinhoAdvogadoExoneracaoPensaoBrumadinhoRoute =
+  RegionalBrumadinhoAdvogadoExoneracaoPensaoBrumadinhoRouteImport.update({
+    id: '/advogado-exoneracao-pensao-brumadinho',
+    path: '/advogado-exoneracao-pensao-brumadinho',
+    getParentRoute: () => RegionalBrumadinhoRoute,
+  })
+const RegionalBrumadinhoAdvogadoFamiliaBrumadinhoRoute =
+  RegionalBrumadinhoAdvogadoFamiliaBrumadinhoRouteImport.update({
+    id: '/advogado-familia-brumadinho',
+    path: '/advogado-familia-brumadinho',
+    getParentRoute: () => RegionalBrumadinhoRoute,
+  })
+const RegionalBrumadinhoAdvogadoFixacaoPensaoBrumadinhoRoute =
+  RegionalBrumadinhoAdvogadoFixacaoPensaoBrumadinhoRouteImport.update({
+    id: '/advogado-fixacao-pensao-brumadinho',
+    path: '/advogado-fixacao-pensao-brumadinho',
+    getParentRoute: () => RegionalBrumadinhoRoute,
+  })
+const RegionalBrumadinhoAdvogadoGuardaBrumadinhoRoute =
+  RegionalBrumadinhoAdvogadoGuardaBrumadinhoRouteImport.update({
+    id: '/advogado-guarda-brumadinho',
+    path: '/advogado-guarda-brumadinho',
+    getParentRoute: () => RegionalBrumadinhoRoute,
+  })
+const RegionalBrumadinhoAdvogadoGuardaCompartilhadaBrumadinhoRoute =
+  RegionalBrumadinhoAdvogadoGuardaCompartilhadaBrumadinhoRouteImport.update({
+    id: '/advogado-guarda-compartilhada-brumadinho',
+    path: '/advogado-guarda-compartilhada-brumadinho',
+    getParentRoute: () => RegionalBrumadinhoRoute,
+  })
+const RegionalBrumadinhoAdvogadoInventarioBrumadinhoRoute =
+  RegionalBrumadinhoAdvogadoInventarioBrumadinhoRouteImport.update({
+    id: '/advogado-inventario-brumadinho',
+    path: '/advogado-inventario-brumadinho',
+    getParentRoute: () => RegionalBrumadinhoRoute,
+  })
+const RegionalBrumadinhoAdvogadoMudancaRegimeBensCasamentoBrumadinhoRoute =
+  RegionalBrumadinhoAdvogadoMudancaRegimeBensCasamentoBrumadinhoRouteImport.update(
+    {
+      id: '/advogado-mudanca-regime-bens-casamento-brumadinho',
+      path: '/advogado-mudanca-regime-bens-casamento-brumadinho',
+      getParentRoute: () => RegionalBrumadinhoRoute,
+    },
+  )
+const RegionalBrumadinhoAdvogadoPensaoAlimenticiaBrumadinhoRoute =
+  RegionalBrumadinhoAdvogadoPensaoAlimenticiaBrumadinhoRouteImport.update({
+    id: '/advogado-pensao-alimenticia-brumadinho',
+    path: '/advogado-pensao-alimenticia-brumadinho',
+    getParentRoute: () => RegionalBrumadinhoRoute,
+  })
+const RegionalBrumadinhoAdvogadoReconhecimentoDissolucaoUniaoEstavelBrumadinhoRoute =
+  RegionalBrumadinhoAdvogadoReconhecimentoDissolucaoUniaoEstavelBrumadinhoRouteImport.update(
+    {
+      id: '/advogado-reconhecimento-dissolucao-uniao-estavel-brumadinho',
+      path: '/advogado-reconhecimento-dissolucao-uniao-estavel-brumadinho',
+      getParentRoute: () => RegionalBrumadinhoRoute,
+    },
+  )
+const RegionalBrumadinhoAdvogadoReconhecimentoInvestigacaoNegatoriaPaternidadeBrumadinhoRoute =
+  RegionalBrumadinhoAdvogadoReconhecimentoInvestigacaoNegatoriaPaternidadeBrumadinhoRouteImport.update(
+    {
+      id: '/advogado-reconhecimento-investigacao-negatoria-paternidade-brumadinho',
+      path: '/advogado-reconhecimento-investigacao-negatoria-paternidade-brumadinho',
+      getParentRoute: () => RegionalBrumadinhoRoute,
+    },
+  )
+const RegionalBrumadinhoAdvogadoRevisaoPensaoBrumadinhoRoute =
+  RegionalBrumadinhoAdvogadoRevisaoPensaoBrumadinhoRouteImport.update({
+    id: '/advogado-revisao-pensao-brumadinho',
+    path: '/advogado-revisao-pensao-brumadinho',
+    getParentRoute: () => RegionalBrumadinhoRoute,
+  })
+const RegionalDivinopolisAdvogadoContratoNamoroDivinopolisRoute =
+  RegionalDivinopolisAdvogadoContratoNamoroDivinopolisRouteImport.update({
+    id: '/advogado-contrato-namoro-divinopolis',
+    path: '/advogado-contrato-namoro-divinopolis',
+    getParentRoute: () => RegionalDivinopolisRoute,
+  })
+const RegionalDivinopolisAdvogadoCuratelaDivinopolisRoute =
+  RegionalDivinopolisAdvogadoCuratelaDivinopolisRouteImport.update({
+    id: '/advogado-curatela-divinopolis',
+    path: '/advogado-curatela-divinopolis',
+    getParentRoute: () => RegionalDivinopolisRoute,
+  })
+const RegionalDivinopolisAdvogadoDivorcioDivinopolisRoute =
+  RegionalDivinopolisAdvogadoDivorcioDivinopolisRouteImport.update({
+    id: '/advogado-divorcio-divinopolis',
+    path: '/advogado-divorcio-divinopolis',
+    getParentRoute: () => RegionalDivinopolisRoute,
+  })
+const RegionalDivinopolisAdvogadoDivorcioExtrajudicialDivinopolisRoute =
+  RegionalDivinopolisAdvogadoDivorcioExtrajudicialDivinopolisRouteImport.update(
+    {
+      id: '/advogado-divorcio-extrajudicial-divinopolis',
+      path: '/advogado-divorcio-extrajudicial-divinopolis',
+      getParentRoute: () => RegionalDivinopolisRoute,
+    },
+  )
+const RegionalDivinopolisAdvogadoExecucaoPensaoDivinopolisRoute =
+  RegionalDivinopolisAdvogadoExecucaoPensaoDivinopolisRouteImport.update({
+    id: '/advogado-execucao-pensao-divinopolis',
+    path: '/advogado-execucao-pensao-divinopolis',
+    getParentRoute: () => RegionalDivinopolisRoute,
+  })
+const RegionalDivinopolisAdvogadoExoneracaoPensaoDivinopolisRoute =
+  RegionalDivinopolisAdvogadoExoneracaoPensaoDivinopolisRouteImport.update({
+    id: '/advogado-exoneracao-pensao-divinopolis',
+    path: '/advogado-exoneracao-pensao-divinopolis',
+    getParentRoute: () => RegionalDivinopolisRoute,
+  })
+const RegionalDivinopolisAdvogadoFamiliaDivinopolisRoute =
+  RegionalDivinopolisAdvogadoFamiliaDivinopolisRouteImport.update({
+    id: '/advogado-familia-divinopolis',
+    path: '/advogado-familia-divinopolis',
+    getParentRoute: () => RegionalDivinopolisRoute,
+  })
+const RegionalDivinopolisAdvogadoFixacaoPensaoDivinopolisRoute =
+  RegionalDivinopolisAdvogadoFixacaoPensaoDivinopolisRouteImport.update({
+    id: '/advogado-fixacao-pensao-divinopolis',
+    path: '/advogado-fixacao-pensao-divinopolis',
+    getParentRoute: () => RegionalDivinopolisRoute,
+  })
+const RegionalDivinopolisAdvogadoGuardaCompartilhadaDivinopolisRoute =
+  RegionalDivinopolisAdvogadoGuardaCompartilhadaDivinopolisRouteImport.update({
+    id: '/advogado-guarda-compartilhada-divinopolis',
+    path: '/advogado-guarda-compartilhada-divinopolis',
+    getParentRoute: () => RegionalDivinopolisRoute,
+  })
+const RegionalDivinopolisAdvogadoGuardaDivinopolisRoute =
+  RegionalDivinopolisAdvogadoGuardaDivinopolisRouteImport.update({
+    id: '/advogado-guarda-divinopolis',
+    path: '/advogado-guarda-divinopolis',
+    getParentRoute: () => RegionalDivinopolisRoute,
+  })
+const RegionalDivinopolisAdvogadoInventarioDivinopolisRoute =
+  RegionalDivinopolisAdvogadoInventarioDivinopolisRouteImport.update({
+    id: '/advogado-inventario-divinopolis',
+    path: '/advogado-inventario-divinopolis',
+    getParentRoute: () => RegionalDivinopolisRoute,
+  })
+const RegionalDivinopolisAdvogadoMudancaRegimeBensCasamentoDivinopolisRoute =
+  RegionalDivinopolisAdvogadoMudancaRegimeBensCasamentoDivinopolisRouteImport.update(
+    {
+      id: '/advogado-mudanca-regime-bens-casamento-divinopolis',
+      path: '/advogado-mudanca-regime-bens-casamento-divinopolis',
+      getParentRoute: () => RegionalDivinopolisRoute,
+    },
+  )
+const RegionalDivinopolisAdvogadoPensaoAlimenticiaDivinopolisRoute =
+  RegionalDivinopolisAdvogadoPensaoAlimenticiaDivinopolisRouteImport.update({
+    id: '/advogado-pensao-alimenticia-divinopolis',
+    path: '/advogado-pensao-alimenticia-divinopolis',
+    getParentRoute: () => RegionalDivinopolisRoute,
+  })
+const RegionalDivinopolisAdvogadoReconhecimentoDissolucaoUniaoEstavelDivinopolisRoute =
+  RegionalDivinopolisAdvogadoReconhecimentoDissolucaoUniaoEstavelDivinopolisRouteImport.update(
+    {
+      id: '/advogado-reconhecimento-dissolucao-uniao-estavel-divinopolis',
+      path: '/advogado-reconhecimento-dissolucao-uniao-estavel-divinopolis',
+      getParentRoute: () => RegionalDivinopolisRoute,
+    },
+  )
+const RegionalDivinopolisAdvogadoReconhecimentoInvestigacaoNegatoriaPaternidadeDivinopolisRoute =
+  RegionalDivinopolisAdvogadoReconhecimentoInvestigacaoNegatoriaPaternidadeDivinopolisRouteImport.update(
+    {
+      id: '/advogado-reconhecimento-investigacao-negatoria-paternidade-divinopolis',
+      path: '/advogado-reconhecimento-investigacao-negatoria-paternidade-divinopolis',
+      getParentRoute: () => RegionalDivinopolisRoute,
+    },
+  )
+const RegionalDivinopolisAdvogadoRevisaoPensaoDivinopolisRoute =
+  RegionalDivinopolisAdvogadoRevisaoPensaoDivinopolisRouteImport.update({
+    id: '/advogado-revisao-pensao-divinopolis',
+    path: '/advogado-revisao-pensao-divinopolis',
+    getParentRoute: () => RegionalDivinopolisRoute,
+  })
+const RegionalGovernadorValadaresAdvogadoContratoNamoroGovernadorValadaresRoute =
+  RegionalGovernadorValadaresAdvogadoContratoNamoroGovernadorValadaresRouteImport.update(
+    {
+      id: '/advogado-contrato-namoro-governador-valadares',
+      path: '/advogado-contrato-namoro-governador-valadares',
+      getParentRoute: () => RegionalGovernadorValadaresRoute,
+    },
+  )
+const RegionalGovernadorValadaresAdvogadoCuratelaGovernadorValadaresRoute =
+  RegionalGovernadorValadaresAdvogadoCuratelaGovernadorValadaresRouteImport.update(
+    {
+      id: '/advogado-curatela-governador-valadares',
+      path: '/advogado-curatela-governador-valadares',
+      getParentRoute: () => RegionalGovernadorValadaresRoute,
+    },
+  )
+const RegionalGovernadorValadaresAdvogadoDivorcioExtrajudicialGovernadorValadaresRoute =
+  RegionalGovernadorValadaresAdvogadoDivorcioExtrajudicialGovernadorValadaresRouteImport.update(
+    {
+      id: '/advogado-divorcio-extrajudicial-governador-valadares',
+      path: '/advogado-divorcio-extrajudicial-governador-valadares',
+      getParentRoute: () => RegionalGovernadorValadaresRoute,
+    },
+  )
+const RegionalGovernadorValadaresAdvogadoDivorcioGovernadorValadaresRoute =
+  RegionalGovernadorValadaresAdvogadoDivorcioGovernadorValadaresRouteImport.update(
+    {
+      id: '/advogado-divorcio-governador-valadares',
+      path: '/advogado-divorcio-governador-valadares',
+      getParentRoute: () => RegionalGovernadorValadaresRoute,
+    },
+  )
+const RegionalGovernadorValadaresAdvogadoExecucaoPensaoGovernadorValadaresRoute =
+  RegionalGovernadorValadaresAdvogadoExecucaoPensaoGovernadorValadaresRouteImport.update(
+    {
+      id: '/advogado-execucao-pensao-governador-valadares',
+      path: '/advogado-execucao-pensao-governador-valadares',
+      getParentRoute: () => RegionalGovernadorValadaresRoute,
+    },
+  )
+const RegionalGovernadorValadaresAdvogadoExoneracaoPensaoGovernadorValadaresRoute =
+  RegionalGovernadorValadaresAdvogadoExoneracaoPensaoGovernadorValadaresRouteImport.update(
+    {
+      id: '/advogado-exoneracao-pensao-governador-valadares',
+      path: '/advogado-exoneracao-pensao-governador-valadares',
+      getParentRoute: () => RegionalGovernadorValadaresRoute,
+    },
+  )
+const RegionalGovernadorValadaresAdvogadoFamiliaGovernadorValadaresRoute =
+  RegionalGovernadorValadaresAdvogadoFamiliaGovernadorValadaresRouteImport.update(
+    {
+      id: '/advogado-familia-governador-valadares',
+      path: '/advogado-familia-governador-valadares',
+      getParentRoute: () => RegionalGovernadorValadaresRoute,
+    },
+  )
+const RegionalGovernadorValadaresAdvogadoFixacaoPensaoGovernadorValadaresRoute =
+  RegionalGovernadorValadaresAdvogadoFixacaoPensaoGovernadorValadaresRouteImport.update(
+    {
+      id: '/advogado-fixacao-pensao-governador-valadares',
+      path: '/advogado-fixacao-pensao-governador-valadares',
+      getParentRoute: () => RegionalGovernadorValadaresRoute,
+    },
+  )
+const RegionalGovernadorValadaresAdvogadoGuardaCompartilhadaGovernadorValadaresRoute =
+  RegionalGovernadorValadaresAdvogadoGuardaCompartilhadaGovernadorValadaresRouteImport.update(
+    {
+      id: '/advogado-guarda-compartilhada-governador-valadares',
+      path: '/advogado-guarda-compartilhada-governador-valadares',
+      getParentRoute: () => RegionalGovernadorValadaresRoute,
+    },
+  )
+const RegionalGovernadorValadaresAdvogadoGuardaGovernadorValadaresRoute =
+  RegionalGovernadorValadaresAdvogadoGuardaGovernadorValadaresRouteImport.update(
+    {
+      id: '/advogado-guarda-governador-valadares',
+      path: '/advogado-guarda-governador-valadares',
+      getParentRoute: () => RegionalGovernadorValadaresRoute,
+    },
+  )
+const RegionalGovernadorValadaresAdvogadoInventarioGovernadorValadaresRoute =
+  RegionalGovernadorValadaresAdvogadoInventarioGovernadorValadaresRouteImport.update(
+    {
+      id: '/advogado-inventario-governador-valadares',
+      path: '/advogado-inventario-governador-valadares',
+      getParentRoute: () => RegionalGovernadorValadaresRoute,
+    },
+  )
+const RegionalGovernadorValadaresAdvogadoMudancaRegimeBensCasamentoGovernadorValadaresRoute =
+  RegionalGovernadorValadaresAdvogadoMudancaRegimeBensCasamentoGovernadorValadaresRouteImport.update(
+    {
+      id: '/advogado-mudanca-regime-bens-casamento-governador-valadares',
+      path: '/advogado-mudanca-regime-bens-casamento-governador-valadares',
+      getParentRoute: () => RegionalGovernadorValadaresRoute,
+    },
+  )
+const RegionalGovernadorValadaresAdvogadoPensaoAlimenticiaGovernadorValadaresRoute =
+  RegionalGovernadorValadaresAdvogadoPensaoAlimenticiaGovernadorValadaresRouteImport.update(
+    {
+      id: '/advogado-pensao-alimenticia-governador-valadares',
+      path: '/advogado-pensao-alimenticia-governador-valadares',
+      getParentRoute: () => RegionalGovernadorValadaresRoute,
+    },
+  )
+const RegionalGovernadorValadaresAdvogadoReconhecimentoDissolucaoUniaoEstavelGovernadorValadaresRoute =
+  RegionalGovernadorValadaresAdvogadoReconhecimentoDissolucaoUniaoEstavelGovernadorValadaresRouteImport.update(
+    {
+      id: '/advogado-reconhecimento-dissolucao-uniao-estavel-governador-valadares',
+      path: '/advogado-reconhecimento-dissolucao-uniao-estavel-governador-valadares',
+      getParentRoute: () => RegionalGovernadorValadaresRoute,
+    },
+  )
+const RegionalGovernadorValadaresAdvogadoReconhecimentoInvestigacaoNegatoriaPaternidadeGovernadorValadaresRoute =
+  RegionalGovernadorValadaresAdvogadoReconhecimentoInvestigacaoNegatoriaPaternidadeGovernadorValadaresRouteImport.update(
+    {
+      id: '/advogado-reconhecimento-investigacao-negatoria-paternidade-governador-valadares',
+      path: '/advogado-reconhecimento-investigacao-negatoria-paternidade-governador-valadares',
+      getParentRoute: () => RegionalGovernadorValadaresRoute,
+    },
+  )
+const RegionalGovernadorValadaresAdvogadoRevisaoPensaoGovernadorValadaresRoute =
+  RegionalGovernadorValadaresAdvogadoRevisaoPensaoGovernadorValadaresRouteImport.update(
+    {
+      id: '/advogado-revisao-pensao-governador-valadares',
+      path: '/advogado-revisao-pensao-governador-valadares',
+      getParentRoute: () => RegionalGovernadorValadaresRoute,
+    },
+  )
+const RegionalIpatingaAdvogadoContratoNamoroIpatingaRoute =
+  RegionalIpatingaAdvogadoContratoNamoroIpatingaRouteImport.update({
+    id: '/advogado-contrato-namoro-ipatinga',
+    path: '/advogado-contrato-namoro-ipatinga',
+    getParentRoute: () => RegionalIpatingaRoute,
+  })
+const RegionalIpatingaAdvogadoCuratelaIpatingaRoute =
+  RegionalIpatingaAdvogadoCuratelaIpatingaRouteImport.update({
+    id: '/advogado-curatela-ipatinga',
+    path: '/advogado-curatela-ipatinga',
+    getParentRoute: () => RegionalIpatingaRoute,
+  })
+const RegionalIpatingaAdvogadoDivorcioExtrajudicialIpatingaRoute =
+  RegionalIpatingaAdvogadoDivorcioExtrajudicialIpatingaRouteImport.update({
+    id: '/advogado-divorcio-extrajudicial-ipatinga',
+    path: '/advogado-divorcio-extrajudicial-ipatinga',
+    getParentRoute: () => RegionalIpatingaRoute,
+  })
+const RegionalIpatingaAdvogadoDivorcioIpatingaRoute =
+  RegionalIpatingaAdvogadoDivorcioIpatingaRouteImport.update({
+    id: '/advogado-divorcio-ipatinga',
+    path: '/advogado-divorcio-ipatinga',
+    getParentRoute: () => RegionalIpatingaRoute,
+  })
+const RegionalIpatingaAdvogadoExecucaoPensaoIpatingaRoute =
+  RegionalIpatingaAdvogadoExecucaoPensaoIpatingaRouteImport.update({
+    id: '/advogado-execucao-pensao-ipatinga',
+    path: '/advogado-execucao-pensao-ipatinga',
+    getParentRoute: () => RegionalIpatingaRoute,
+  })
+const RegionalIpatingaAdvogadoExoneracaoPensaoIpatingaRoute =
+  RegionalIpatingaAdvogadoExoneracaoPensaoIpatingaRouteImport.update({
+    id: '/advogado-exoneracao-pensao-ipatinga',
+    path: '/advogado-exoneracao-pensao-ipatinga',
+    getParentRoute: () => RegionalIpatingaRoute,
+  })
+const RegionalIpatingaAdvogadoFamiliaIpatingaRoute =
+  RegionalIpatingaAdvogadoFamiliaIpatingaRouteImport.update({
+    id: '/advogado-familia-ipatinga',
+    path: '/advogado-familia-ipatinga',
+    getParentRoute: () => RegionalIpatingaRoute,
+  })
+const RegionalIpatingaAdvogadoFixacaoPensaoIpatingaRoute =
+  RegionalIpatingaAdvogadoFixacaoPensaoIpatingaRouteImport.update({
+    id: '/advogado-fixacao-pensao-ipatinga',
+    path: '/advogado-fixacao-pensao-ipatinga',
+    getParentRoute: () => RegionalIpatingaRoute,
+  })
+const RegionalIpatingaAdvogadoGuardaCompartilhadaIpatingaRoute =
+  RegionalIpatingaAdvogadoGuardaCompartilhadaIpatingaRouteImport.update({
+    id: '/advogado-guarda-compartilhada-ipatinga',
+    path: '/advogado-guarda-compartilhada-ipatinga',
+    getParentRoute: () => RegionalIpatingaRoute,
+  })
+const RegionalIpatingaAdvogadoGuardaIpatingaRoute =
+  RegionalIpatingaAdvogadoGuardaIpatingaRouteImport.update({
+    id: '/advogado-guarda-ipatinga',
+    path: '/advogado-guarda-ipatinga',
+    getParentRoute: () => RegionalIpatingaRoute,
+  })
+const RegionalIpatingaAdvogadoInventarioIpatingaRoute =
+  RegionalIpatingaAdvogadoInventarioIpatingaRouteImport.update({
+    id: '/advogado-inventario-ipatinga',
+    path: '/advogado-inventario-ipatinga',
+    getParentRoute: () => RegionalIpatingaRoute,
+  })
+const RegionalIpatingaAdvogadoMudancaRegimeBensCasamentoIpatingaRoute =
+  RegionalIpatingaAdvogadoMudancaRegimeBensCasamentoIpatingaRouteImport.update({
+    id: '/advogado-mudanca-regime-bens-casamento-ipatinga',
+    path: '/advogado-mudanca-regime-bens-casamento-ipatinga',
+    getParentRoute: () => RegionalIpatingaRoute,
+  })
+const RegionalIpatingaAdvogadoPensaoAlimenticiaIpatingaRoute =
+  RegionalIpatingaAdvogadoPensaoAlimenticiaIpatingaRouteImport.update({
+    id: '/advogado-pensao-alimenticia-ipatinga',
+    path: '/advogado-pensao-alimenticia-ipatinga',
+    getParentRoute: () => RegionalIpatingaRoute,
+  })
+const RegionalIpatingaAdvogadoReconhecimentoDissolucaoUniaoEstavelIpatingaRoute =
+  RegionalIpatingaAdvogadoReconhecimentoDissolucaoUniaoEstavelIpatingaRouteImport.update(
+    {
+      id: '/advogado-reconhecimento-dissolucao-uniao-estavel-ipatinga',
+      path: '/advogado-reconhecimento-dissolucao-uniao-estavel-ipatinga',
+      getParentRoute: () => RegionalIpatingaRoute,
+    },
+  )
+const RegionalIpatingaAdvogadoReconhecimentoInvestigacaoNegatoriaPaternidadeIpatingaRoute =
+  RegionalIpatingaAdvogadoReconhecimentoInvestigacaoNegatoriaPaternidadeIpatingaRouteImport.update(
+    {
+      id: '/advogado-reconhecimento-investigacao-negatoria-paternidade-ipatinga',
+      path: '/advogado-reconhecimento-investigacao-negatoria-paternidade-ipatinga',
+      getParentRoute: () => RegionalIpatingaRoute,
+    },
+  )
+const RegionalIpatingaAdvogadoRevisaoPensaoIpatingaRoute =
+  RegionalIpatingaAdvogadoRevisaoPensaoIpatingaRouteImport.update({
+    id: '/advogado-revisao-pensao-ipatinga',
+    path: '/advogado-revisao-pensao-ipatinga',
+    getParentRoute: () => RegionalIpatingaRoute,
+  })
+const RegionalItabiraAdvogadoContratoNamoroItabiraRoute =
+  RegionalItabiraAdvogadoContratoNamoroItabiraRouteImport.update({
+    id: '/advogado-contrato-namoro-itabira',
+    path: '/advogado-contrato-namoro-itabira',
+    getParentRoute: () => RegionalItabiraRoute,
+  })
+const RegionalItabiraAdvogadoCuratelaItabiraRoute =
+  RegionalItabiraAdvogadoCuratelaItabiraRouteImport.update({
+    id: '/advogado-curatela-itabira',
+    path: '/advogado-curatela-itabira',
+    getParentRoute: () => RegionalItabiraRoute,
+  })
+const RegionalItabiraAdvogadoDivorcioExtrajudicialItabiraRoute =
+  RegionalItabiraAdvogadoDivorcioExtrajudicialItabiraRouteImport.update({
+    id: '/advogado-divorcio-extrajudicial-itabira',
+    path: '/advogado-divorcio-extrajudicial-itabira',
+    getParentRoute: () => RegionalItabiraRoute,
+  })
+const RegionalItabiraAdvogadoDivorcioItabiraRoute =
+  RegionalItabiraAdvogadoDivorcioItabiraRouteImport.update({
+    id: '/advogado-divorcio-itabira',
+    path: '/advogado-divorcio-itabira',
+    getParentRoute: () => RegionalItabiraRoute,
+  })
+const RegionalItabiraAdvogadoExecucaoPensaoItabiraRoute =
+  RegionalItabiraAdvogadoExecucaoPensaoItabiraRouteImport.update({
+    id: '/advogado-execucao-pensao-itabira',
+    path: '/advogado-execucao-pensao-itabira',
+    getParentRoute: () => RegionalItabiraRoute,
+  })
+const RegionalItabiraAdvogadoExoneracaoPensaoItabiraRoute =
+  RegionalItabiraAdvogadoExoneracaoPensaoItabiraRouteImport.update({
+    id: '/advogado-exoneracao-pensao-itabira',
+    path: '/advogado-exoneracao-pensao-itabira',
+    getParentRoute: () => RegionalItabiraRoute,
+  })
+const RegionalItabiraAdvogadoFamiliaItabiraRoute =
+  RegionalItabiraAdvogadoFamiliaItabiraRouteImport.update({
+    id: '/advogado-familia-itabira',
+    path: '/advogado-familia-itabira',
+    getParentRoute: () => RegionalItabiraRoute,
+  })
+const RegionalItabiraAdvogadoFixacaoPensaoItabiraRoute =
+  RegionalItabiraAdvogadoFixacaoPensaoItabiraRouteImport.update({
+    id: '/advogado-fixacao-pensao-itabira',
+    path: '/advogado-fixacao-pensao-itabira',
+    getParentRoute: () => RegionalItabiraRoute,
+  })
+const RegionalItabiraAdvogadoGuardaCompartilhadaItabiraRoute =
+  RegionalItabiraAdvogadoGuardaCompartilhadaItabiraRouteImport.update({
+    id: '/advogado-guarda-compartilhada-itabira',
+    path: '/advogado-guarda-compartilhada-itabira',
+    getParentRoute: () => RegionalItabiraRoute,
+  })
+const RegionalItabiraAdvogadoGuardaItabiraRoute =
+  RegionalItabiraAdvogadoGuardaItabiraRouteImport.update({
+    id: '/advogado-guarda-itabira',
+    path: '/advogado-guarda-itabira',
+    getParentRoute: () => RegionalItabiraRoute,
+  })
+const RegionalItabiraAdvogadoInventarioItabiraRoute =
+  RegionalItabiraAdvogadoInventarioItabiraRouteImport.update({
+    id: '/advogado-inventario-itabira',
+    path: '/advogado-inventario-itabira',
+    getParentRoute: () => RegionalItabiraRoute,
+  })
+const RegionalItabiraAdvogadoMudancaRegimeBensCasamentoItabiraRoute =
+  RegionalItabiraAdvogadoMudancaRegimeBensCasamentoItabiraRouteImport.update({
+    id: '/advogado-mudanca-regime-bens-casamento-itabira',
+    path: '/advogado-mudanca-regime-bens-casamento-itabira',
+    getParentRoute: () => RegionalItabiraRoute,
+  })
+const RegionalItabiraAdvogadoPensaoAlimenticiaItabiraRoute =
+  RegionalItabiraAdvogadoPensaoAlimenticiaItabiraRouteImport.update({
+    id: '/advogado-pensao-alimenticia-itabira',
+    path: '/advogado-pensao-alimenticia-itabira',
+    getParentRoute: () => RegionalItabiraRoute,
+  })
+const RegionalItabiraAdvogadoReconhecimentoDissolucaoUniaoEstavelItabiraRoute =
+  RegionalItabiraAdvogadoReconhecimentoDissolucaoUniaoEstavelItabiraRouteImport.update(
+    {
+      id: '/advogado-reconhecimento-dissolucao-uniao-estavel-itabira',
+      path: '/advogado-reconhecimento-dissolucao-uniao-estavel-itabira',
+      getParentRoute: () => RegionalItabiraRoute,
+    },
+  )
+const RegionalItabiraAdvogadoReconhecimentoInvestigacaoNegatoriaPaternidadeItabiraRoute =
+  RegionalItabiraAdvogadoReconhecimentoInvestigacaoNegatoriaPaternidadeItabiraRouteImport.update(
+    {
+      id: '/advogado-reconhecimento-investigacao-negatoria-paternidade-itabira',
+      path: '/advogado-reconhecimento-investigacao-negatoria-paternidade-itabira',
+      getParentRoute: () => RegionalItabiraRoute,
+    },
+  )
+const RegionalItabiraAdvogadoRevisaoPensaoItabiraRoute =
+  RegionalItabiraAdvogadoRevisaoPensaoItabiraRouteImport.update({
+    id: '/advogado-revisao-pensao-itabira',
+    path: '/advogado-revisao-pensao-itabira',
+    getParentRoute: () => RegionalItabiraRoute,
+  })
+const RegionalItaunaAdvogadoContratoNamoroItaunaRoute =
+  RegionalItaunaAdvogadoContratoNamoroItaunaRouteImport.update({
+    id: '/advogado-contrato-namoro-itauna',
+    path: '/advogado-contrato-namoro-itauna',
+    getParentRoute: () => RegionalItaunaRoute,
+  })
+const RegionalItaunaAdvogadoCuratelaItaunaRoute =
+  RegionalItaunaAdvogadoCuratelaItaunaRouteImport.update({
+    id: '/advogado-curatela-itauna',
+    path: '/advogado-curatela-itauna',
+    getParentRoute: () => RegionalItaunaRoute,
+  })
+const RegionalItaunaAdvogadoDivorcioExtrajudicialItaunaRoute =
+  RegionalItaunaAdvogadoDivorcioExtrajudicialItaunaRouteImport.update({
+    id: '/advogado-divorcio-extrajudicial-itauna',
+    path: '/advogado-divorcio-extrajudicial-itauna',
+    getParentRoute: () => RegionalItaunaRoute,
+  })
+const RegionalItaunaAdvogadoDivorcioItaunaRoute =
+  RegionalItaunaAdvogadoDivorcioItaunaRouteImport.update({
+    id: '/advogado-divorcio-itauna',
+    path: '/advogado-divorcio-itauna',
+    getParentRoute: () => RegionalItaunaRoute,
+  })
+const RegionalItaunaAdvogadoExecucaoPensaoItaunaRoute =
+  RegionalItaunaAdvogadoExecucaoPensaoItaunaRouteImport.update({
+    id: '/advogado-execucao-pensao-itauna',
+    path: '/advogado-execucao-pensao-itauna',
+    getParentRoute: () => RegionalItaunaRoute,
+  })
+const RegionalItaunaAdvogadoExoneracaoPensaoItaunaRoute =
+  RegionalItaunaAdvogadoExoneracaoPensaoItaunaRouteImport.update({
+    id: '/advogado-exoneracao-pensao-itauna',
+    path: '/advogado-exoneracao-pensao-itauna',
+    getParentRoute: () => RegionalItaunaRoute,
+  })
+const RegionalItaunaAdvogadoFamiliaItaunaRoute =
+  RegionalItaunaAdvogadoFamiliaItaunaRouteImport.update({
+    id: '/advogado-familia-itauna',
+    path: '/advogado-familia-itauna',
+    getParentRoute: () => RegionalItaunaRoute,
+  })
+const RegionalItaunaAdvogadoFixacaoPensaoItaunaRoute =
+  RegionalItaunaAdvogadoFixacaoPensaoItaunaRouteImport.update({
+    id: '/advogado-fixacao-pensao-itauna',
+    path: '/advogado-fixacao-pensao-itauna',
+    getParentRoute: () => RegionalItaunaRoute,
+  })
+const RegionalItaunaAdvogadoGuardaCompartilhadaItaunaRoute =
+  RegionalItaunaAdvogadoGuardaCompartilhadaItaunaRouteImport.update({
+    id: '/advogado-guarda-compartilhada-itauna',
+    path: '/advogado-guarda-compartilhada-itauna',
+    getParentRoute: () => RegionalItaunaRoute,
+  })
+const RegionalItaunaAdvogadoGuardaItaunaRoute =
+  RegionalItaunaAdvogadoGuardaItaunaRouteImport.update({
+    id: '/advogado-guarda-itauna',
+    path: '/advogado-guarda-itauna',
+    getParentRoute: () => RegionalItaunaRoute,
+  })
+const RegionalItaunaAdvogadoInventarioItaunaRoute =
+  RegionalItaunaAdvogadoInventarioItaunaRouteImport.update({
+    id: '/advogado-inventario-itauna',
+    path: '/advogado-inventario-itauna',
+    getParentRoute: () => RegionalItaunaRoute,
+  })
+const RegionalItaunaAdvogadoMudancaRegimeBensCasamentoItaunaRoute =
+  RegionalItaunaAdvogadoMudancaRegimeBensCasamentoItaunaRouteImport.update({
+    id: '/advogado-mudanca-regime-bens-casamento-itauna',
+    path: '/advogado-mudanca-regime-bens-casamento-itauna',
+    getParentRoute: () => RegionalItaunaRoute,
+  })
+const RegionalItaunaAdvogadoPensaoAlimenticiaItaunaRoute =
+  RegionalItaunaAdvogadoPensaoAlimenticiaItaunaRouteImport.update({
+    id: '/advogado-pensao-alimenticia-itauna',
+    path: '/advogado-pensao-alimenticia-itauna',
+    getParentRoute: () => RegionalItaunaRoute,
+  })
+const RegionalItaunaAdvogadoReconhecimentoDissolucaoUniaoEstavelItaunaRoute =
+  RegionalItaunaAdvogadoReconhecimentoDissolucaoUniaoEstavelItaunaRouteImport.update(
+    {
+      id: '/advogado-reconhecimento-dissolucao-uniao-estavel-itauna',
+      path: '/advogado-reconhecimento-dissolucao-uniao-estavel-itauna',
+      getParentRoute: () => RegionalItaunaRoute,
+    },
+  )
+const RegionalItaunaAdvogadoReconhecimentoInvestigacaoNegatoriaPaternidadeItaunaRoute =
+  RegionalItaunaAdvogadoReconhecimentoInvestigacaoNegatoriaPaternidadeItaunaRouteImport.update(
+    {
+      id: '/advogado-reconhecimento-investigacao-negatoria-paternidade-itauna',
+      path: '/advogado-reconhecimento-investigacao-negatoria-paternidade-itauna',
+      getParentRoute: () => RegionalItaunaRoute,
+    },
+  )
+const RegionalItaunaAdvogadoRevisaoPensaoItaunaRoute =
+  RegionalItaunaAdvogadoRevisaoPensaoItaunaRouteImport.update({
+    id: '/advogado-revisao-pensao-itauna',
+    path: '/advogado-revisao-pensao-itauna',
+    getParentRoute: () => RegionalItaunaRoute,
+  })
+const RegionalLagoaSantaAdvogadoContratoNamoroLagoaSantaRoute =
+  RegionalLagoaSantaAdvogadoContratoNamoroLagoaSantaRouteImport.update({
+    id: '/advogado-contrato-namoro-lagoa-santa',
+    path: '/advogado-contrato-namoro-lagoa-santa',
+    getParentRoute: () => RegionalLagoaSantaRoute,
+  })
+const RegionalLagoaSantaAdvogadoCuratelaLagoaSantaRoute =
+  RegionalLagoaSantaAdvogadoCuratelaLagoaSantaRouteImport.update({
+    id: '/advogado-curatela-lagoa-santa',
+    path: '/advogado-curatela-lagoa-santa',
+    getParentRoute: () => RegionalLagoaSantaRoute,
+  })
+const RegionalLagoaSantaAdvogadoDivorcioExtrajudicialLagoaSantaRoute =
+  RegionalLagoaSantaAdvogadoDivorcioExtrajudicialLagoaSantaRouteImport.update({
+    id: '/advogado-divorcio-extrajudicial-lagoa-santa',
+    path: '/advogado-divorcio-extrajudicial-lagoa-santa',
+    getParentRoute: () => RegionalLagoaSantaRoute,
+  })
+const RegionalLagoaSantaAdvogadoDivorcioLagoaSantaRoute =
+  RegionalLagoaSantaAdvogadoDivorcioLagoaSantaRouteImport.update({
+    id: '/advogado-divorcio-lagoa-santa',
+    path: '/advogado-divorcio-lagoa-santa',
+    getParentRoute: () => RegionalLagoaSantaRoute,
+  })
+const RegionalLagoaSantaAdvogadoExecucaoPensaoLagoaSantaRoute =
+  RegionalLagoaSantaAdvogadoExecucaoPensaoLagoaSantaRouteImport.update({
+    id: '/advogado-execucao-pensao-lagoa-santa',
+    path: '/advogado-execucao-pensao-lagoa-santa',
+    getParentRoute: () => RegionalLagoaSantaRoute,
+  })
+const RegionalLagoaSantaAdvogadoExoneracaoPensaoLagoaSantaRoute =
+  RegionalLagoaSantaAdvogadoExoneracaoPensaoLagoaSantaRouteImport.update({
+    id: '/advogado-exoneracao-pensao-lagoa-santa',
+    path: '/advogado-exoneracao-pensao-lagoa-santa',
+    getParentRoute: () => RegionalLagoaSantaRoute,
+  })
+const RegionalLagoaSantaAdvogadoFamiliaLagoaSantaRoute =
+  RegionalLagoaSantaAdvogadoFamiliaLagoaSantaRouteImport.update({
+    id: '/advogado-familia-lagoa-santa',
+    path: '/advogado-familia-lagoa-santa',
+    getParentRoute: () => RegionalLagoaSantaRoute,
+  })
+const RegionalLagoaSantaAdvogadoFixacaoPensaoLagoaSantaRoute =
+  RegionalLagoaSantaAdvogadoFixacaoPensaoLagoaSantaRouteImport.update({
+    id: '/advogado-fixacao-pensao-lagoa-santa',
+    path: '/advogado-fixacao-pensao-lagoa-santa',
+    getParentRoute: () => RegionalLagoaSantaRoute,
+  })
+const RegionalLagoaSantaAdvogadoGuardaCompartilhadaLagoaSantaRoute =
+  RegionalLagoaSantaAdvogadoGuardaCompartilhadaLagoaSantaRouteImport.update({
+    id: '/advogado-guarda-compartilhada-lagoa-santa',
+    path: '/advogado-guarda-compartilhada-lagoa-santa',
+    getParentRoute: () => RegionalLagoaSantaRoute,
+  })
+const RegionalLagoaSantaAdvogadoGuardaLagoaSantaRoute =
+  RegionalLagoaSantaAdvogadoGuardaLagoaSantaRouteImport.update({
+    id: '/advogado-guarda-lagoa-santa',
+    path: '/advogado-guarda-lagoa-santa',
+    getParentRoute: () => RegionalLagoaSantaRoute,
+  })
+const RegionalLagoaSantaAdvogadoInventarioLagoaSantaRoute =
+  RegionalLagoaSantaAdvogadoInventarioLagoaSantaRouteImport.update({
+    id: '/advogado-inventario-lagoa-santa',
+    path: '/advogado-inventario-lagoa-santa',
+    getParentRoute: () => RegionalLagoaSantaRoute,
+  })
+const RegionalLagoaSantaAdvogadoMudancaRegimeBensCasamentoLagoaSantaRoute =
+  RegionalLagoaSantaAdvogadoMudancaRegimeBensCasamentoLagoaSantaRouteImport.update(
+    {
+      id: '/advogado-mudanca-regime-bens-casamento-lagoa-santa',
+      path: '/advogado-mudanca-regime-bens-casamento-lagoa-santa',
+      getParentRoute: () => RegionalLagoaSantaRoute,
+    },
+  )
+const RegionalLagoaSantaAdvogadoPensaoAlimenticiaLagoaSantaRoute =
+  RegionalLagoaSantaAdvogadoPensaoAlimenticiaLagoaSantaRouteImport.update({
+    id: '/advogado-pensao-alimenticia-lagoa-santa',
+    path: '/advogado-pensao-alimenticia-lagoa-santa',
+    getParentRoute: () => RegionalLagoaSantaRoute,
+  })
+const RegionalLagoaSantaAdvogadoReconhecimentoDissolucaoUniaoEstavelLagoaSantaRoute =
+  RegionalLagoaSantaAdvogadoReconhecimentoDissolucaoUniaoEstavelLagoaSantaRouteImport.update(
+    {
+      id: '/advogado-reconhecimento-dissolucao-uniao-estavel-lagoa-santa',
+      path: '/advogado-reconhecimento-dissolucao-uniao-estavel-lagoa-santa',
+      getParentRoute: () => RegionalLagoaSantaRoute,
+    },
+  )
+const RegionalLagoaSantaAdvogadoReconhecimentoInvestigacaoNegatoriaPaternidadeLagoaSantaRoute =
+  RegionalLagoaSantaAdvogadoReconhecimentoInvestigacaoNegatoriaPaternidadeLagoaSantaRouteImport.update(
+    {
+      id: '/advogado-reconhecimento-investigacao-negatoria-paternidade-lagoa-santa',
+      path: '/advogado-reconhecimento-investigacao-negatoria-paternidade-lagoa-santa',
+      getParentRoute: () => RegionalLagoaSantaRoute,
+    },
+  )
+const RegionalLagoaSantaAdvogadoRevisaoPensaoLagoaSantaRoute =
+  RegionalLagoaSantaAdvogadoRevisaoPensaoLagoaSantaRouteImport.update({
+    id: '/advogado-revisao-pensao-lagoa-santa',
+    path: '/advogado-revisao-pensao-lagoa-santa',
+    getParentRoute: () => RegionalLagoaSantaRoute,
+  })
+const RegionalParaDeMinasAdvogadoContratoNamoroParaDeMinasRoute =
+  RegionalParaDeMinasAdvogadoContratoNamoroParaDeMinasRouteImport.update({
+    id: '/advogado-contrato-namoro-para-de-minas',
+    path: '/advogado-contrato-namoro-para-de-minas',
+    getParentRoute: () => RegionalParaDeMinasRoute,
+  })
+const RegionalParaDeMinasAdvogadoCuratelaParaDeMinasRoute =
+  RegionalParaDeMinasAdvogadoCuratelaParaDeMinasRouteImport.update({
+    id: '/advogado-curatela-para-de-minas',
+    path: '/advogado-curatela-para-de-minas',
+    getParentRoute: () => RegionalParaDeMinasRoute,
+  })
+const RegionalParaDeMinasAdvogadoDivorcioExtrajudicialParaDeMinasRoute =
+  RegionalParaDeMinasAdvogadoDivorcioExtrajudicialParaDeMinasRouteImport.update(
+    {
+      id: '/advogado-divorcio-extrajudicial-para-de-minas',
+      path: '/advogado-divorcio-extrajudicial-para-de-minas',
+      getParentRoute: () => RegionalParaDeMinasRoute,
+    },
+  )
+const RegionalParaDeMinasAdvogadoDivorcioParaDeMinasRoute =
+  RegionalParaDeMinasAdvogadoDivorcioParaDeMinasRouteImport.update({
+    id: '/advogado-divorcio-para-de-minas',
+    path: '/advogado-divorcio-para-de-minas',
+    getParentRoute: () => RegionalParaDeMinasRoute,
+  })
+const RegionalParaDeMinasAdvogadoExecucaoPensaoParaDeMinasRoute =
+  RegionalParaDeMinasAdvogadoExecucaoPensaoParaDeMinasRouteImport.update({
+    id: '/advogado-execucao-pensao-para-de-minas',
+    path: '/advogado-execucao-pensao-para-de-minas',
+    getParentRoute: () => RegionalParaDeMinasRoute,
+  })
+const RegionalParaDeMinasAdvogadoExoneracaoPensaoParaDeMinasRoute =
+  RegionalParaDeMinasAdvogadoExoneracaoPensaoParaDeMinasRouteImport.update({
+    id: '/advogado-exoneracao-pensao-para-de-minas',
+    path: '/advogado-exoneracao-pensao-para-de-minas',
+    getParentRoute: () => RegionalParaDeMinasRoute,
+  })
+const RegionalParaDeMinasAdvogadoFamiliaParaDeMinasRoute =
+  RegionalParaDeMinasAdvogadoFamiliaParaDeMinasRouteImport.update({
+    id: '/advogado-familia-para-de-minas',
+    path: '/advogado-familia-para-de-minas',
+    getParentRoute: () => RegionalParaDeMinasRoute,
+  })
+const RegionalParaDeMinasAdvogadoFixacaoPensaoParaDeMinasRoute =
+  RegionalParaDeMinasAdvogadoFixacaoPensaoParaDeMinasRouteImport.update({
+    id: '/advogado-fixacao-pensao-para-de-minas',
+    path: '/advogado-fixacao-pensao-para-de-minas',
+    getParentRoute: () => RegionalParaDeMinasRoute,
+  })
+const RegionalParaDeMinasAdvogadoGuardaCompartilhadaParaDeMinasRoute =
+  RegionalParaDeMinasAdvogadoGuardaCompartilhadaParaDeMinasRouteImport.update({
+    id: '/advogado-guarda-compartilhada-para-de-minas',
+    path: '/advogado-guarda-compartilhada-para-de-minas',
+    getParentRoute: () => RegionalParaDeMinasRoute,
+  })
+const RegionalParaDeMinasAdvogadoGuardaParaDeMinasRoute =
+  RegionalParaDeMinasAdvogadoGuardaParaDeMinasRouteImport.update({
+    id: '/advogado-guarda-para-de-minas',
+    path: '/advogado-guarda-para-de-minas',
+    getParentRoute: () => RegionalParaDeMinasRoute,
+  })
+const RegionalParaDeMinasAdvogadoInventarioParaDeMinasRoute =
+  RegionalParaDeMinasAdvogadoInventarioParaDeMinasRouteImport.update({
+    id: '/advogado-inventario-para-de-minas',
+    path: '/advogado-inventario-para-de-minas',
+    getParentRoute: () => RegionalParaDeMinasRoute,
+  })
+const RegionalParaDeMinasAdvogadoMudancaRegimeBensCasamentoParaDeMinasRoute =
+  RegionalParaDeMinasAdvogadoMudancaRegimeBensCasamentoParaDeMinasRouteImport.update(
+    {
+      id: '/advogado-mudanca-regime-bens-casamento-para-de-minas',
+      path: '/advogado-mudanca-regime-bens-casamento-para-de-minas',
+      getParentRoute: () => RegionalParaDeMinasRoute,
+    },
+  )
+const RegionalParaDeMinasAdvogadoPensaoAlimenticiaParaDeMinasRoute =
+  RegionalParaDeMinasAdvogadoPensaoAlimenticiaParaDeMinasRouteImport.update({
+    id: '/advogado-pensao-alimenticia-para-de-minas',
+    path: '/advogado-pensao-alimenticia-para-de-minas',
+    getParentRoute: () => RegionalParaDeMinasRoute,
+  })
+const RegionalParaDeMinasAdvogadoReconhecimentoDissolucaoUniaoEstavelParaDeMinasRoute =
+  RegionalParaDeMinasAdvogadoReconhecimentoDissolucaoUniaoEstavelParaDeMinasRouteImport.update(
+    {
+      id: '/advogado-reconhecimento-dissolucao-uniao-estavel-para-de-minas',
+      path: '/advogado-reconhecimento-dissolucao-uniao-estavel-para-de-minas',
+      getParentRoute: () => RegionalParaDeMinasRoute,
+    },
+  )
+const RegionalParaDeMinasAdvogadoReconhecimentoInvestigacaoNegatoriaPaternidadeParaDeMinasRoute =
+  RegionalParaDeMinasAdvogadoReconhecimentoInvestigacaoNegatoriaPaternidadeParaDeMinasRouteImport.update(
+    {
+      id: '/advogado-reconhecimento-investigacao-negatoria-paternidade-para-de-minas',
+      path: '/advogado-reconhecimento-investigacao-negatoria-paternidade-para-de-minas',
+      getParentRoute: () => RegionalParaDeMinasRoute,
+    },
+  )
+const RegionalParaDeMinasAdvogadoRevisaoPensaoParaDeMinasRoute =
+  RegionalParaDeMinasAdvogadoRevisaoPensaoParaDeMinasRouteImport.update({
+    id: '/advogado-revisao-pensao-para-de-minas',
+    path: '/advogado-revisao-pensao-para-de-minas',
+    getParentRoute: () => RegionalParaDeMinasRoute,
+  })
+const RegionalPedroLeopoldoAdvogadoContratoNamoroPedroLeopoldoRoute =
+  RegionalPedroLeopoldoAdvogadoContratoNamoroPedroLeopoldoRouteImport.update({
+    id: '/advogado-contrato-namoro-pedro-leopoldo',
+    path: '/advogado-contrato-namoro-pedro-leopoldo',
+    getParentRoute: () => RegionalPedroLeopoldoRoute,
+  })
+const RegionalPedroLeopoldoAdvogadoCuratelaPedroLeopoldoRoute =
+  RegionalPedroLeopoldoAdvogadoCuratelaPedroLeopoldoRouteImport.update({
+    id: '/advogado-curatela-pedro-leopoldo',
+    path: '/advogado-curatela-pedro-leopoldo',
+    getParentRoute: () => RegionalPedroLeopoldoRoute,
+  })
+const RegionalPedroLeopoldoAdvogadoDivorcioExtrajudicialPedroLeopoldoRoute =
+  RegionalPedroLeopoldoAdvogadoDivorcioExtrajudicialPedroLeopoldoRouteImport.update(
+    {
+      id: '/advogado-divorcio-extrajudicial-pedro-leopoldo',
+      path: '/advogado-divorcio-extrajudicial-pedro-leopoldo',
+      getParentRoute: () => RegionalPedroLeopoldoRoute,
+    },
+  )
+const RegionalPedroLeopoldoAdvogadoDivorcioPedroLeopoldoRoute =
+  RegionalPedroLeopoldoAdvogadoDivorcioPedroLeopoldoRouteImport.update({
+    id: '/advogado-divorcio-pedro-leopoldo',
+    path: '/advogado-divorcio-pedro-leopoldo',
+    getParentRoute: () => RegionalPedroLeopoldoRoute,
+  })
+const RegionalPedroLeopoldoAdvogadoExecucaoPensaoPedroLeopoldoRoute =
+  RegionalPedroLeopoldoAdvogadoExecucaoPensaoPedroLeopoldoRouteImport.update({
+    id: '/advogado-execucao-pensao-pedro-leopoldo',
+    path: '/advogado-execucao-pensao-pedro-leopoldo',
+    getParentRoute: () => RegionalPedroLeopoldoRoute,
+  })
+const RegionalPedroLeopoldoAdvogadoExoneracaoPensaoPedroLeopoldoRoute =
+  RegionalPedroLeopoldoAdvogadoExoneracaoPensaoPedroLeopoldoRouteImport.update({
+    id: '/advogado-exoneracao-pensao-pedro-leopoldo',
+    path: '/advogado-exoneracao-pensao-pedro-leopoldo',
+    getParentRoute: () => RegionalPedroLeopoldoRoute,
+  })
+const RegionalPedroLeopoldoAdvogadoFamiliaPedroLeopoldoRoute =
+  RegionalPedroLeopoldoAdvogadoFamiliaPedroLeopoldoRouteImport.update({
+    id: '/advogado-familia-pedro-leopoldo',
+    path: '/advogado-familia-pedro-leopoldo',
+    getParentRoute: () => RegionalPedroLeopoldoRoute,
+  })
+const RegionalPedroLeopoldoAdvogadoFixacaoPensaoPedroLeopoldoRoute =
+  RegionalPedroLeopoldoAdvogadoFixacaoPensaoPedroLeopoldoRouteImport.update({
+    id: '/advogado-fixacao-pensao-pedro-leopoldo',
+    path: '/advogado-fixacao-pensao-pedro-leopoldo',
+    getParentRoute: () => RegionalPedroLeopoldoRoute,
+  })
+const RegionalPedroLeopoldoAdvogadoGuardaCompartilhadaPedroLeopoldoRoute =
+  RegionalPedroLeopoldoAdvogadoGuardaCompartilhadaPedroLeopoldoRouteImport.update(
+    {
+      id: '/advogado-guarda-compartilhada-pedro-leopoldo',
+      path: '/advogado-guarda-compartilhada-pedro-leopoldo',
+      getParentRoute: () => RegionalPedroLeopoldoRoute,
+    },
+  )
+const RegionalPedroLeopoldoAdvogadoGuardaPedroLeopoldoRoute =
+  RegionalPedroLeopoldoAdvogadoGuardaPedroLeopoldoRouteImport.update({
+    id: '/advogado-guarda-pedro-leopoldo',
+    path: '/advogado-guarda-pedro-leopoldo',
+    getParentRoute: () => RegionalPedroLeopoldoRoute,
+  })
+const RegionalPedroLeopoldoAdvogadoInventarioPedroLeopoldoRoute =
+  RegionalPedroLeopoldoAdvogadoInventarioPedroLeopoldoRouteImport.update({
+    id: '/advogado-inventario-pedro-leopoldo',
+    path: '/advogado-inventario-pedro-leopoldo',
+    getParentRoute: () => RegionalPedroLeopoldoRoute,
+  })
+const RegionalPedroLeopoldoAdvogadoMudancaRegimeBensCasamentoPedroLeopoldoRoute =
+  RegionalPedroLeopoldoAdvogadoMudancaRegimeBensCasamentoPedroLeopoldoRouteImport.update(
+    {
+      id: '/advogado-mudanca-regime-bens-casamento-pedro-leopoldo',
+      path: '/advogado-mudanca-regime-bens-casamento-pedro-leopoldo',
+      getParentRoute: () => RegionalPedroLeopoldoRoute,
+    },
+  )
+const RegionalPedroLeopoldoAdvogadoPensaoAlimenticiaPedroLeopoldoRoute =
+  RegionalPedroLeopoldoAdvogadoPensaoAlimenticiaPedroLeopoldoRouteImport.update(
+    {
+      id: '/advogado-pensao-alimenticia-pedro-leopoldo',
+      path: '/advogado-pensao-alimenticia-pedro-leopoldo',
+      getParentRoute: () => RegionalPedroLeopoldoRoute,
+    },
+  )
+const RegionalPedroLeopoldoAdvogadoReconhecimentoDissolucaoUniaoEstavelPedroLeopoldoRoute =
+  RegionalPedroLeopoldoAdvogadoReconhecimentoDissolucaoUniaoEstavelPedroLeopoldoRouteImport.update(
+    {
+      id: '/advogado-reconhecimento-dissolucao-uniao-estavel-pedro-leopoldo',
+      path: '/advogado-reconhecimento-dissolucao-uniao-estavel-pedro-leopoldo',
+      getParentRoute: () => RegionalPedroLeopoldoRoute,
+    },
+  )
+const RegionalPedroLeopoldoAdvogadoReconhecimentoInvestigacaoNegatoriaPaternidadePedroLeopoldoRoute =
+  RegionalPedroLeopoldoAdvogadoReconhecimentoInvestigacaoNegatoriaPaternidadePedroLeopoldoRouteImport.update(
+    {
+      id: '/advogado-reconhecimento-investigacao-negatoria-paternidade-pedro-leopoldo',
+      path: '/advogado-reconhecimento-investigacao-negatoria-paternidade-pedro-leopoldo',
+      getParentRoute: () => RegionalPedroLeopoldoRoute,
+    },
+  )
+const RegionalPedroLeopoldoAdvogadoRevisaoPensaoPedroLeopoldoRoute =
+  RegionalPedroLeopoldoAdvogadoRevisaoPensaoPedroLeopoldoRouteImport.update({
+    id: '/advogado-revisao-pensao-pedro-leopoldo',
+    path: '/advogado-revisao-pensao-pedro-leopoldo',
+    getParentRoute: () => RegionalPedroLeopoldoRoute,
+  })
+const RegionalSeteLagoasAdvogadoContratoNamoroSeteLagoasRoute =
+  RegionalSeteLagoasAdvogadoContratoNamoroSeteLagoasRouteImport.update({
+    id: '/advogado-contrato-namoro-sete-lagoas',
+    path: '/advogado-contrato-namoro-sete-lagoas',
+    getParentRoute: () => RegionalSeteLagoasRoute,
+  })
+const RegionalSeteLagoasAdvogadoCuratelaSeteLagoasRoute =
+  RegionalSeteLagoasAdvogadoCuratelaSeteLagoasRouteImport.update({
+    id: '/advogado-curatela-sete-lagoas',
+    path: '/advogado-curatela-sete-lagoas',
+    getParentRoute: () => RegionalSeteLagoasRoute,
+  })
+const RegionalSeteLagoasAdvogadoDivorcioExtrajudicialSeteLagoasRoute =
+  RegionalSeteLagoasAdvogadoDivorcioExtrajudicialSeteLagoasRouteImport.update({
+    id: '/advogado-divorcio-extrajudicial-sete-lagoas',
+    path: '/advogado-divorcio-extrajudicial-sete-lagoas',
+    getParentRoute: () => RegionalSeteLagoasRoute,
+  })
+const RegionalSeteLagoasAdvogadoDivorcioSeteLagoasRoute =
+  RegionalSeteLagoasAdvogadoDivorcioSeteLagoasRouteImport.update({
+    id: '/advogado-divorcio-sete-lagoas',
+    path: '/advogado-divorcio-sete-lagoas',
+    getParentRoute: () => RegionalSeteLagoasRoute,
+  })
+const RegionalSeteLagoasAdvogadoExecucaoPensaoSeteLagoasRoute =
+  RegionalSeteLagoasAdvogadoExecucaoPensaoSeteLagoasRouteImport.update({
+    id: '/advogado-execucao-pensao-sete-lagoas',
+    path: '/advogado-execucao-pensao-sete-lagoas',
+    getParentRoute: () => RegionalSeteLagoasRoute,
+  })
+const RegionalSeteLagoasAdvogadoExoneracaoPensaoSeteLagoasRoute =
+  RegionalSeteLagoasAdvogadoExoneracaoPensaoSeteLagoasRouteImport.update({
+    id: '/advogado-exoneracao-pensao-sete-lagoas',
+    path: '/advogado-exoneracao-pensao-sete-lagoas',
+    getParentRoute: () => RegionalSeteLagoasRoute,
+  })
+const RegionalSeteLagoasAdvogadoFamiliaSeteLagoasRoute =
+  RegionalSeteLagoasAdvogadoFamiliaSeteLagoasRouteImport.update({
+    id: '/advogado-familia-sete-lagoas',
+    path: '/advogado-familia-sete-lagoas',
+    getParentRoute: () => RegionalSeteLagoasRoute,
+  })
+const RegionalSeteLagoasAdvogadoFixacaoPensaoSeteLagoasRoute =
+  RegionalSeteLagoasAdvogadoFixacaoPensaoSeteLagoasRouteImport.update({
+    id: '/advogado-fixacao-pensao-sete-lagoas',
+    path: '/advogado-fixacao-pensao-sete-lagoas',
+    getParentRoute: () => RegionalSeteLagoasRoute,
+  })
+const RegionalSeteLagoasAdvogadoGuardaCompartilhadaSeteLagoasRoute =
+  RegionalSeteLagoasAdvogadoGuardaCompartilhadaSeteLagoasRouteImport.update({
+    id: '/advogado-guarda-compartilhada-sete-lagoas',
+    path: '/advogado-guarda-compartilhada-sete-lagoas',
+    getParentRoute: () => RegionalSeteLagoasRoute,
+  })
+const RegionalSeteLagoasAdvogadoGuardaSeteLagoasRoute =
+  RegionalSeteLagoasAdvogadoGuardaSeteLagoasRouteImport.update({
+    id: '/advogado-guarda-sete-lagoas',
+    path: '/advogado-guarda-sete-lagoas',
+    getParentRoute: () => RegionalSeteLagoasRoute,
+  })
+const RegionalSeteLagoasAdvogadoInventarioSeteLagoasRoute =
+  RegionalSeteLagoasAdvogadoInventarioSeteLagoasRouteImport.update({
+    id: '/advogado-inventario-sete-lagoas',
+    path: '/advogado-inventario-sete-lagoas',
+    getParentRoute: () => RegionalSeteLagoasRoute,
+  })
+const RegionalSeteLagoasAdvogadoMudancaRegimeBensCasamentoSeteLagoasRoute =
+  RegionalSeteLagoasAdvogadoMudancaRegimeBensCasamentoSeteLagoasRouteImport.update(
+    {
+      id: '/advogado-mudanca-regime-bens-casamento-sete-lagoas',
+      path: '/advogado-mudanca-regime-bens-casamento-sete-lagoas',
+      getParentRoute: () => RegionalSeteLagoasRoute,
+    },
+  )
+const RegionalSeteLagoasAdvogadoPensaoAlimenticiaSeteLagoasRoute =
+  RegionalSeteLagoasAdvogadoPensaoAlimenticiaSeteLagoasRouteImport.update({
+    id: '/advogado-pensao-alimenticia-sete-lagoas',
+    path: '/advogado-pensao-alimenticia-sete-lagoas',
+    getParentRoute: () => RegionalSeteLagoasRoute,
+  })
+const RegionalSeteLagoasAdvogadoReconhecimentoDissolucaoUniaoEstavelSeteLagoasRoute =
+  RegionalSeteLagoasAdvogadoReconhecimentoDissolucaoUniaoEstavelSeteLagoasRouteImport.update(
+    {
+      id: '/advogado-reconhecimento-dissolucao-uniao-estavel-sete-lagoas',
+      path: '/advogado-reconhecimento-dissolucao-uniao-estavel-sete-lagoas',
+      getParentRoute: () => RegionalSeteLagoasRoute,
+    },
+  )
+const RegionalSeteLagoasAdvogadoReconhecimentoInvestigacaoNegatoriaPaternidadeSeteLagoasRoute =
+  RegionalSeteLagoasAdvogadoReconhecimentoInvestigacaoNegatoriaPaternidadeSeteLagoasRouteImport.update(
+    {
+      id: '/advogado-reconhecimento-investigacao-negatoria-paternidade-sete-lagoas',
+      path: '/advogado-reconhecimento-investigacao-negatoria-paternidade-sete-lagoas',
+      getParentRoute: () => RegionalSeteLagoasRoute,
+    },
+  )
+const RegionalSeteLagoasAdvogadoRevisaoPensaoSeteLagoasRoute =
+  RegionalSeteLagoasAdvogadoRevisaoPensaoSeteLagoasRouteImport.update({
+    id: '/advogado-revisao-pensao-sete-lagoas',
+    path: '/advogado-revisao-pensao-sete-lagoas',
+    getParentRoute: () => RegionalSeteLagoasRoute,
+  })
+const RegionalVespasianoAdvogadoContratoNamoroVespasianoRoute =
+  RegionalVespasianoAdvogadoContratoNamoroVespasianoRouteImport.update({
+    id: '/advogado-contrato-namoro-vespasiano',
+    path: '/advogado-contrato-namoro-vespasiano',
+    getParentRoute: () => RegionalVespasianoRoute,
+  })
+const RegionalVespasianoAdvogadoCuratelaVespasianoRoute =
+  RegionalVespasianoAdvogadoCuratelaVespasianoRouteImport.update({
+    id: '/advogado-curatela-vespasiano',
+    path: '/advogado-curatela-vespasiano',
+    getParentRoute: () => RegionalVespasianoRoute,
+  })
+const RegionalVespasianoAdvogadoDivorcioExtrajudicialVespasianoRoute =
+  RegionalVespasianoAdvogadoDivorcioExtrajudicialVespasianoRouteImport.update({
+    id: '/advogado-divorcio-extrajudicial-vespasiano',
+    path: '/advogado-divorcio-extrajudicial-vespasiano',
+    getParentRoute: () => RegionalVespasianoRoute,
+  })
+const RegionalVespasianoAdvogadoDivorcioVespasianoRoute =
+  RegionalVespasianoAdvogadoDivorcioVespasianoRouteImport.update({
+    id: '/advogado-divorcio-vespasiano',
+    path: '/advogado-divorcio-vespasiano',
+    getParentRoute: () => RegionalVespasianoRoute,
+  })
+const RegionalVespasianoAdvogadoExecucaoPensaoVespasianoRoute =
+  RegionalVespasianoAdvogadoExecucaoPensaoVespasianoRouteImport.update({
+    id: '/advogado-execucao-pensao-vespasiano',
+    path: '/advogado-execucao-pensao-vespasiano',
+    getParentRoute: () => RegionalVespasianoRoute,
+  })
+const RegionalVespasianoAdvogadoExoneracaoPensaoVespasianoRoute =
+  RegionalVespasianoAdvogadoExoneracaoPensaoVespasianoRouteImport.update({
+    id: '/advogado-exoneracao-pensao-vespasiano',
+    path: '/advogado-exoneracao-pensao-vespasiano',
+    getParentRoute: () => RegionalVespasianoRoute,
+  })
+const RegionalVespasianoAdvogadoFamiliaVespasianoRoute =
+  RegionalVespasianoAdvogadoFamiliaVespasianoRouteImport.update({
+    id: '/advogado-familia-vespasiano',
+    path: '/advogado-familia-vespasiano',
+    getParentRoute: () => RegionalVespasianoRoute,
+  })
+const RegionalVespasianoAdvogadoFixacaoPensaoVespasianoRoute =
+  RegionalVespasianoAdvogadoFixacaoPensaoVespasianoRouteImport.update({
+    id: '/advogado-fixacao-pensao-vespasiano',
+    path: '/advogado-fixacao-pensao-vespasiano',
+    getParentRoute: () => RegionalVespasianoRoute,
+  })
+const RegionalVespasianoAdvogadoGuardaCompartilhadaVespasianoRoute =
+  RegionalVespasianoAdvogadoGuardaCompartilhadaVespasianoRouteImport.update({
+    id: '/advogado-guarda-compartilhada-vespasiano',
+    path: '/advogado-guarda-compartilhada-vespasiano',
+    getParentRoute: () => RegionalVespasianoRoute,
+  })
+const RegionalVespasianoAdvogadoGuardaVespasianoRoute =
+  RegionalVespasianoAdvogadoGuardaVespasianoRouteImport.update({
+    id: '/advogado-guarda-vespasiano',
+    path: '/advogado-guarda-vespasiano',
+    getParentRoute: () => RegionalVespasianoRoute,
+  })
+const RegionalVespasianoAdvogadoInventarioVespasianoRoute =
+  RegionalVespasianoAdvogadoInventarioVespasianoRouteImport.update({
+    id: '/advogado-inventario-vespasiano',
+    path: '/advogado-inventario-vespasiano',
+    getParentRoute: () => RegionalVespasianoRoute,
+  })
+const RegionalVespasianoAdvogadoMudancaRegimeBensCasamentoVespasianoRoute =
+  RegionalVespasianoAdvogadoMudancaRegimeBensCasamentoVespasianoRouteImport.update(
+    {
+      id: '/advogado-mudanca-regime-bens-casamento-vespasiano',
+      path: '/advogado-mudanca-regime-bens-casamento-vespasiano',
+      getParentRoute: () => RegionalVespasianoRoute,
+    },
+  )
+const RegionalVespasianoAdvogadoPensaoAlimenticiaVespasianoRoute =
+  RegionalVespasianoAdvogadoPensaoAlimenticiaVespasianoRouteImport.update({
+    id: '/advogado-pensao-alimenticia-vespasiano',
+    path: '/advogado-pensao-alimenticia-vespasiano',
+    getParentRoute: () => RegionalVespasianoRoute,
+  })
+const RegionalVespasianoAdvogadoReconhecimentoDissolucaoUniaoEstavelVespasianoRoute =
+  RegionalVespasianoAdvogadoReconhecimentoDissolucaoUniaoEstavelVespasianoRouteImport.update(
+    {
+      id: '/advogado-reconhecimento-dissolucao-uniao-estavel-vespasiano',
+      path: '/advogado-reconhecimento-dissolucao-uniao-estavel-vespasiano',
+      getParentRoute: () => RegionalVespasianoRoute,
+    },
+  )
+const RegionalVespasianoAdvogadoReconhecimentoInvestigacaoNegatoriaPaternidadeVespasianoRoute =
+  RegionalVespasianoAdvogadoReconhecimentoInvestigacaoNegatoriaPaternidadeVespasianoRouteImport.update(
+    {
+      id: '/advogado-reconhecimento-investigacao-negatoria-paternidade-vespasiano',
+      path: '/advogado-reconhecimento-investigacao-negatoria-paternidade-vespasiano',
+      getParentRoute: () => RegionalVespasianoRoute,
+    },
+  )
+const RegionalVespasianoAdvogadoRevisaoPensaoVespasianoRoute =
+  RegionalVespasianoAdvogadoRevisaoPensaoVespasianoRouteImport.update({
+    id: '/advogado-revisao-pensao-vespasiano',
+    path: '/advogado-revisao-pensao-vespasiano',
+    getParentRoute: () => RegionalVespasianoRoute,
+  })
 const ResidentAutorizacaoMudancaMenorExteriorAdvogadoAutorizacaoMudancaMenorExteriorNoBrasilRoute =
   ResidentAutorizacaoMudancaMenorExteriorAdvogadoAutorizacaoMudancaMenorExteriorNoBrasilRouteImport.update(
     {
@@ -28065,6 +29449,430 @@ const InternationalValidacaoRouteWithChildren =
     InternationalValidacaoRouteChildren,
   )
 
+const RegionalBrumadinhoRouteChildren = {
+  RegionalBrumadinhoAdvogadoContratoNamoroBrumadinhoRoute:
+    RegionalBrumadinhoAdvogadoContratoNamoroBrumadinhoRoute,
+  RegionalBrumadinhoAdvogadoCuratelaBrumadinhoRoute:
+    RegionalBrumadinhoAdvogadoCuratelaBrumadinhoRoute,
+  RegionalBrumadinhoAdvogadoDivorcioBrumadinhoRoute:
+    RegionalBrumadinhoAdvogadoDivorcioBrumadinhoRoute,
+  RegionalBrumadinhoAdvogadoDivorcioExtrajudicialBrumadinhoRoute:
+    RegionalBrumadinhoAdvogadoDivorcioExtrajudicialBrumadinhoRoute,
+  RegionalBrumadinhoAdvogadoExecucaoPensaoBrumadinhoRoute:
+    RegionalBrumadinhoAdvogadoExecucaoPensaoBrumadinhoRoute,
+  RegionalBrumadinhoAdvogadoExoneracaoPensaoBrumadinhoRoute:
+    RegionalBrumadinhoAdvogadoExoneracaoPensaoBrumadinhoRoute,
+  RegionalBrumadinhoAdvogadoFamiliaBrumadinhoRoute:
+    RegionalBrumadinhoAdvogadoFamiliaBrumadinhoRoute,
+  RegionalBrumadinhoAdvogadoFixacaoPensaoBrumadinhoRoute:
+    RegionalBrumadinhoAdvogadoFixacaoPensaoBrumadinhoRoute,
+  RegionalBrumadinhoAdvogadoGuardaBrumadinhoRoute:
+    RegionalBrumadinhoAdvogadoGuardaBrumadinhoRoute,
+  RegionalBrumadinhoAdvogadoGuardaCompartilhadaBrumadinhoRoute:
+    RegionalBrumadinhoAdvogadoGuardaCompartilhadaBrumadinhoRoute,
+  RegionalBrumadinhoAdvogadoInventarioBrumadinhoRoute:
+    RegionalBrumadinhoAdvogadoInventarioBrumadinhoRoute,
+  RegionalBrumadinhoAdvogadoMudancaRegimeBensCasamentoBrumadinhoRoute:
+    RegionalBrumadinhoAdvogadoMudancaRegimeBensCasamentoBrumadinhoRoute,
+  RegionalBrumadinhoAdvogadoPensaoAlimenticiaBrumadinhoRoute:
+    RegionalBrumadinhoAdvogadoPensaoAlimenticiaBrumadinhoRoute,
+  RegionalBrumadinhoAdvogadoReconhecimentoDissolucaoUniaoEstavelBrumadinhoRoute:
+    RegionalBrumadinhoAdvogadoReconhecimentoDissolucaoUniaoEstavelBrumadinhoRoute,
+  RegionalBrumadinhoAdvogadoReconhecimentoInvestigacaoNegatoriaPaternidadeBrumadinhoRoute:
+    RegionalBrumadinhoAdvogadoReconhecimentoInvestigacaoNegatoriaPaternidadeBrumadinhoRoute,
+  RegionalBrumadinhoAdvogadoRevisaoPensaoBrumadinhoRoute:
+    RegionalBrumadinhoAdvogadoRevisaoPensaoBrumadinhoRoute,
+}
+
+const RegionalBrumadinhoRouteWithChildren =
+  RegionalBrumadinhoRoute._addFileChildren(RegionalBrumadinhoRouteChildren)
+
+const RegionalDivinopolisRouteChildren = {
+  RegionalDivinopolisAdvogadoContratoNamoroDivinopolisRoute:
+    RegionalDivinopolisAdvogadoContratoNamoroDivinopolisRoute,
+  RegionalDivinopolisAdvogadoCuratelaDivinopolisRoute:
+    RegionalDivinopolisAdvogadoCuratelaDivinopolisRoute,
+  RegionalDivinopolisAdvogadoDivorcioDivinopolisRoute:
+    RegionalDivinopolisAdvogadoDivorcioDivinopolisRoute,
+  RegionalDivinopolisAdvogadoDivorcioExtrajudicialDivinopolisRoute:
+    RegionalDivinopolisAdvogadoDivorcioExtrajudicialDivinopolisRoute,
+  RegionalDivinopolisAdvogadoExecucaoPensaoDivinopolisRoute:
+    RegionalDivinopolisAdvogadoExecucaoPensaoDivinopolisRoute,
+  RegionalDivinopolisAdvogadoExoneracaoPensaoDivinopolisRoute:
+    RegionalDivinopolisAdvogadoExoneracaoPensaoDivinopolisRoute,
+  RegionalDivinopolisAdvogadoFamiliaDivinopolisRoute:
+    RegionalDivinopolisAdvogadoFamiliaDivinopolisRoute,
+  RegionalDivinopolisAdvogadoFixacaoPensaoDivinopolisRoute:
+    RegionalDivinopolisAdvogadoFixacaoPensaoDivinopolisRoute,
+  RegionalDivinopolisAdvogadoGuardaCompartilhadaDivinopolisRoute:
+    RegionalDivinopolisAdvogadoGuardaCompartilhadaDivinopolisRoute,
+  RegionalDivinopolisAdvogadoGuardaDivinopolisRoute:
+    RegionalDivinopolisAdvogadoGuardaDivinopolisRoute,
+  RegionalDivinopolisAdvogadoInventarioDivinopolisRoute:
+    RegionalDivinopolisAdvogadoInventarioDivinopolisRoute,
+  RegionalDivinopolisAdvogadoMudancaRegimeBensCasamentoDivinopolisRoute:
+    RegionalDivinopolisAdvogadoMudancaRegimeBensCasamentoDivinopolisRoute,
+  RegionalDivinopolisAdvogadoPensaoAlimenticiaDivinopolisRoute:
+    RegionalDivinopolisAdvogadoPensaoAlimenticiaDivinopolisRoute,
+  RegionalDivinopolisAdvogadoReconhecimentoDissolucaoUniaoEstavelDivinopolisRoute:
+    RegionalDivinopolisAdvogadoReconhecimentoDissolucaoUniaoEstavelDivinopolisRoute,
+  RegionalDivinopolisAdvogadoReconhecimentoInvestigacaoNegatoriaPaternidadeDivinopolisRoute:
+    RegionalDivinopolisAdvogadoReconhecimentoInvestigacaoNegatoriaPaternidadeDivinopolisRoute,
+  RegionalDivinopolisAdvogadoRevisaoPensaoDivinopolisRoute:
+    RegionalDivinopolisAdvogadoRevisaoPensaoDivinopolisRoute,
+}
+
+const RegionalDivinopolisRouteWithChildren =
+  RegionalDivinopolisRoute._addFileChildren(RegionalDivinopolisRouteChildren)
+
+const RegionalGovernadorValadaresRouteChildren = {
+  RegionalGovernadorValadaresAdvogadoContratoNamoroGovernadorValadaresRoute:
+    RegionalGovernadorValadaresAdvogadoContratoNamoroGovernadorValadaresRoute,
+  RegionalGovernadorValadaresAdvogadoCuratelaGovernadorValadaresRoute:
+    RegionalGovernadorValadaresAdvogadoCuratelaGovernadorValadaresRoute,
+  RegionalGovernadorValadaresAdvogadoDivorcioExtrajudicialGovernadorValadaresRoute:
+    RegionalGovernadorValadaresAdvogadoDivorcioExtrajudicialGovernadorValadaresRoute,
+  RegionalGovernadorValadaresAdvogadoDivorcioGovernadorValadaresRoute:
+    RegionalGovernadorValadaresAdvogadoDivorcioGovernadorValadaresRoute,
+  RegionalGovernadorValadaresAdvogadoExecucaoPensaoGovernadorValadaresRoute:
+    RegionalGovernadorValadaresAdvogadoExecucaoPensaoGovernadorValadaresRoute,
+  RegionalGovernadorValadaresAdvogadoExoneracaoPensaoGovernadorValadaresRoute:
+    RegionalGovernadorValadaresAdvogadoExoneracaoPensaoGovernadorValadaresRoute,
+  RegionalGovernadorValadaresAdvogadoFamiliaGovernadorValadaresRoute:
+    RegionalGovernadorValadaresAdvogadoFamiliaGovernadorValadaresRoute,
+  RegionalGovernadorValadaresAdvogadoFixacaoPensaoGovernadorValadaresRoute:
+    RegionalGovernadorValadaresAdvogadoFixacaoPensaoGovernadorValadaresRoute,
+  RegionalGovernadorValadaresAdvogadoGuardaCompartilhadaGovernadorValadaresRoute:
+    RegionalGovernadorValadaresAdvogadoGuardaCompartilhadaGovernadorValadaresRoute,
+  RegionalGovernadorValadaresAdvogadoGuardaGovernadorValadaresRoute:
+    RegionalGovernadorValadaresAdvogadoGuardaGovernadorValadaresRoute,
+  RegionalGovernadorValadaresAdvogadoInventarioGovernadorValadaresRoute:
+    RegionalGovernadorValadaresAdvogadoInventarioGovernadorValadaresRoute,
+  RegionalGovernadorValadaresAdvogadoMudancaRegimeBensCasamentoGovernadorValadaresRoute:
+    RegionalGovernadorValadaresAdvogadoMudancaRegimeBensCasamentoGovernadorValadaresRoute,
+  RegionalGovernadorValadaresAdvogadoPensaoAlimenticiaGovernadorValadaresRoute:
+    RegionalGovernadorValadaresAdvogadoPensaoAlimenticiaGovernadorValadaresRoute,
+  RegionalGovernadorValadaresAdvogadoReconhecimentoDissolucaoUniaoEstavelGovernadorValadaresRoute:
+    RegionalGovernadorValadaresAdvogadoReconhecimentoDissolucaoUniaoEstavelGovernadorValadaresRoute,
+  RegionalGovernadorValadaresAdvogadoReconhecimentoInvestigacaoNegatoriaPaternidadeGovernadorValadaresRoute:
+    RegionalGovernadorValadaresAdvogadoReconhecimentoInvestigacaoNegatoriaPaternidadeGovernadorValadaresRoute,
+  RegionalGovernadorValadaresAdvogadoRevisaoPensaoGovernadorValadaresRoute:
+    RegionalGovernadorValadaresAdvogadoRevisaoPensaoGovernadorValadaresRoute,
+}
+
+const RegionalGovernadorValadaresRouteWithChildren =
+  RegionalGovernadorValadaresRoute._addFileChildren(
+    RegionalGovernadorValadaresRouteChildren,
+  )
+
+const RegionalIpatingaRouteChildren = {
+  RegionalIpatingaAdvogadoContratoNamoroIpatingaRoute:
+    RegionalIpatingaAdvogadoContratoNamoroIpatingaRoute,
+  RegionalIpatingaAdvogadoCuratelaIpatingaRoute:
+    RegionalIpatingaAdvogadoCuratelaIpatingaRoute,
+  RegionalIpatingaAdvogadoDivorcioExtrajudicialIpatingaRoute:
+    RegionalIpatingaAdvogadoDivorcioExtrajudicialIpatingaRoute,
+  RegionalIpatingaAdvogadoDivorcioIpatingaRoute:
+    RegionalIpatingaAdvogadoDivorcioIpatingaRoute,
+  RegionalIpatingaAdvogadoExecucaoPensaoIpatingaRoute:
+    RegionalIpatingaAdvogadoExecucaoPensaoIpatingaRoute,
+  RegionalIpatingaAdvogadoExoneracaoPensaoIpatingaRoute:
+    RegionalIpatingaAdvogadoExoneracaoPensaoIpatingaRoute,
+  RegionalIpatingaAdvogadoFamiliaIpatingaRoute:
+    RegionalIpatingaAdvogadoFamiliaIpatingaRoute,
+  RegionalIpatingaAdvogadoFixacaoPensaoIpatingaRoute:
+    RegionalIpatingaAdvogadoFixacaoPensaoIpatingaRoute,
+  RegionalIpatingaAdvogadoGuardaCompartilhadaIpatingaRoute:
+    RegionalIpatingaAdvogadoGuardaCompartilhadaIpatingaRoute,
+  RegionalIpatingaAdvogadoGuardaIpatingaRoute:
+    RegionalIpatingaAdvogadoGuardaIpatingaRoute,
+  RegionalIpatingaAdvogadoInventarioIpatingaRoute:
+    RegionalIpatingaAdvogadoInventarioIpatingaRoute,
+  RegionalIpatingaAdvogadoMudancaRegimeBensCasamentoIpatingaRoute:
+    RegionalIpatingaAdvogadoMudancaRegimeBensCasamentoIpatingaRoute,
+  RegionalIpatingaAdvogadoPensaoAlimenticiaIpatingaRoute:
+    RegionalIpatingaAdvogadoPensaoAlimenticiaIpatingaRoute,
+  RegionalIpatingaAdvogadoReconhecimentoDissolucaoUniaoEstavelIpatingaRoute:
+    RegionalIpatingaAdvogadoReconhecimentoDissolucaoUniaoEstavelIpatingaRoute,
+  RegionalIpatingaAdvogadoReconhecimentoInvestigacaoNegatoriaPaternidadeIpatingaRoute:
+    RegionalIpatingaAdvogadoReconhecimentoInvestigacaoNegatoriaPaternidadeIpatingaRoute,
+  RegionalIpatingaAdvogadoRevisaoPensaoIpatingaRoute:
+    RegionalIpatingaAdvogadoRevisaoPensaoIpatingaRoute,
+}
+
+const RegionalIpatingaRouteWithChildren =
+  RegionalIpatingaRoute._addFileChildren(RegionalIpatingaRouteChildren)
+
+const RegionalItabiraRouteChildren = {
+  RegionalItabiraAdvogadoContratoNamoroItabiraRoute:
+    RegionalItabiraAdvogadoContratoNamoroItabiraRoute,
+  RegionalItabiraAdvogadoCuratelaItabiraRoute:
+    RegionalItabiraAdvogadoCuratelaItabiraRoute,
+  RegionalItabiraAdvogadoDivorcioExtrajudicialItabiraRoute:
+    RegionalItabiraAdvogadoDivorcioExtrajudicialItabiraRoute,
+  RegionalItabiraAdvogadoDivorcioItabiraRoute:
+    RegionalItabiraAdvogadoDivorcioItabiraRoute,
+  RegionalItabiraAdvogadoExecucaoPensaoItabiraRoute:
+    RegionalItabiraAdvogadoExecucaoPensaoItabiraRoute,
+  RegionalItabiraAdvogadoExoneracaoPensaoItabiraRoute:
+    RegionalItabiraAdvogadoExoneracaoPensaoItabiraRoute,
+  RegionalItabiraAdvogadoFamiliaItabiraRoute:
+    RegionalItabiraAdvogadoFamiliaItabiraRoute,
+  RegionalItabiraAdvogadoFixacaoPensaoItabiraRoute:
+    RegionalItabiraAdvogadoFixacaoPensaoItabiraRoute,
+  RegionalItabiraAdvogadoGuardaCompartilhadaItabiraRoute:
+    RegionalItabiraAdvogadoGuardaCompartilhadaItabiraRoute,
+  RegionalItabiraAdvogadoGuardaItabiraRoute:
+    RegionalItabiraAdvogadoGuardaItabiraRoute,
+  RegionalItabiraAdvogadoInventarioItabiraRoute:
+    RegionalItabiraAdvogadoInventarioItabiraRoute,
+  RegionalItabiraAdvogadoMudancaRegimeBensCasamentoItabiraRoute:
+    RegionalItabiraAdvogadoMudancaRegimeBensCasamentoItabiraRoute,
+  RegionalItabiraAdvogadoPensaoAlimenticiaItabiraRoute:
+    RegionalItabiraAdvogadoPensaoAlimenticiaItabiraRoute,
+  RegionalItabiraAdvogadoReconhecimentoDissolucaoUniaoEstavelItabiraRoute:
+    RegionalItabiraAdvogadoReconhecimentoDissolucaoUniaoEstavelItabiraRoute,
+  RegionalItabiraAdvogadoReconhecimentoInvestigacaoNegatoriaPaternidadeItabiraRoute:
+    RegionalItabiraAdvogadoReconhecimentoInvestigacaoNegatoriaPaternidadeItabiraRoute,
+  RegionalItabiraAdvogadoRevisaoPensaoItabiraRoute:
+    RegionalItabiraAdvogadoRevisaoPensaoItabiraRoute,
+}
+
+const RegionalItabiraRouteWithChildren = RegionalItabiraRoute._addFileChildren(
+  RegionalItabiraRouteChildren,
+)
+
+const RegionalItaunaRouteChildren = {
+  RegionalItaunaAdvogadoContratoNamoroItaunaRoute:
+    RegionalItaunaAdvogadoContratoNamoroItaunaRoute,
+  RegionalItaunaAdvogadoCuratelaItaunaRoute:
+    RegionalItaunaAdvogadoCuratelaItaunaRoute,
+  RegionalItaunaAdvogadoDivorcioExtrajudicialItaunaRoute:
+    RegionalItaunaAdvogadoDivorcioExtrajudicialItaunaRoute,
+  RegionalItaunaAdvogadoDivorcioItaunaRoute:
+    RegionalItaunaAdvogadoDivorcioItaunaRoute,
+  RegionalItaunaAdvogadoExecucaoPensaoItaunaRoute:
+    RegionalItaunaAdvogadoExecucaoPensaoItaunaRoute,
+  RegionalItaunaAdvogadoExoneracaoPensaoItaunaRoute:
+    RegionalItaunaAdvogadoExoneracaoPensaoItaunaRoute,
+  RegionalItaunaAdvogadoFamiliaItaunaRoute:
+    RegionalItaunaAdvogadoFamiliaItaunaRoute,
+  RegionalItaunaAdvogadoFixacaoPensaoItaunaRoute:
+    RegionalItaunaAdvogadoFixacaoPensaoItaunaRoute,
+  RegionalItaunaAdvogadoGuardaCompartilhadaItaunaRoute:
+    RegionalItaunaAdvogadoGuardaCompartilhadaItaunaRoute,
+  RegionalItaunaAdvogadoGuardaItaunaRoute:
+    RegionalItaunaAdvogadoGuardaItaunaRoute,
+  RegionalItaunaAdvogadoInventarioItaunaRoute:
+    RegionalItaunaAdvogadoInventarioItaunaRoute,
+  RegionalItaunaAdvogadoMudancaRegimeBensCasamentoItaunaRoute:
+    RegionalItaunaAdvogadoMudancaRegimeBensCasamentoItaunaRoute,
+  RegionalItaunaAdvogadoPensaoAlimenticiaItaunaRoute:
+    RegionalItaunaAdvogadoPensaoAlimenticiaItaunaRoute,
+  RegionalItaunaAdvogadoReconhecimentoDissolucaoUniaoEstavelItaunaRoute:
+    RegionalItaunaAdvogadoReconhecimentoDissolucaoUniaoEstavelItaunaRoute,
+  RegionalItaunaAdvogadoReconhecimentoInvestigacaoNegatoriaPaternidadeItaunaRoute:
+    RegionalItaunaAdvogadoReconhecimentoInvestigacaoNegatoriaPaternidadeItaunaRoute,
+  RegionalItaunaAdvogadoRevisaoPensaoItaunaRoute:
+    RegionalItaunaAdvogadoRevisaoPensaoItaunaRoute,
+}
+
+const RegionalItaunaRouteWithChildren = RegionalItaunaRoute._addFileChildren(
+  RegionalItaunaRouteChildren,
+)
+
+const RegionalLagoaSantaRouteChildren = {
+  RegionalLagoaSantaAdvogadoContratoNamoroLagoaSantaRoute:
+    RegionalLagoaSantaAdvogadoContratoNamoroLagoaSantaRoute,
+  RegionalLagoaSantaAdvogadoCuratelaLagoaSantaRoute:
+    RegionalLagoaSantaAdvogadoCuratelaLagoaSantaRoute,
+  RegionalLagoaSantaAdvogadoDivorcioExtrajudicialLagoaSantaRoute:
+    RegionalLagoaSantaAdvogadoDivorcioExtrajudicialLagoaSantaRoute,
+  RegionalLagoaSantaAdvogadoDivorcioLagoaSantaRoute:
+    RegionalLagoaSantaAdvogadoDivorcioLagoaSantaRoute,
+  RegionalLagoaSantaAdvogadoExecucaoPensaoLagoaSantaRoute:
+    RegionalLagoaSantaAdvogadoExecucaoPensaoLagoaSantaRoute,
+  RegionalLagoaSantaAdvogadoExoneracaoPensaoLagoaSantaRoute:
+    RegionalLagoaSantaAdvogadoExoneracaoPensaoLagoaSantaRoute,
+  RegionalLagoaSantaAdvogadoFamiliaLagoaSantaRoute:
+    RegionalLagoaSantaAdvogadoFamiliaLagoaSantaRoute,
+  RegionalLagoaSantaAdvogadoFixacaoPensaoLagoaSantaRoute:
+    RegionalLagoaSantaAdvogadoFixacaoPensaoLagoaSantaRoute,
+  RegionalLagoaSantaAdvogadoGuardaCompartilhadaLagoaSantaRoute:
+    RegionalLagoaSantaAdvogadoGuardaCompartilhadaLagoaSantaRoute,
+  RegionalLagoaSantaAdvogadoGuardaLagoaSantaRoute:
+    RegionalLagoaSantaAdvogadoGuardaLagoaSantaRoute,
+  RegionalLagoaSantaAdvogadoInventarioLagoaSantaRoute:
+    RegionalLagoaSantaAdvogadoInventarioLagoaSantaRoute,
+  RegionalLagoaSantaAdvogadoMudancaRegimeBensCasamentoLagoaSantaRoute:
+    RegionalLagoaSantaAdvogadoMudancaRegimeBensCasamentoLagoaSantaRoute,
+  RegionalLagoaSantaAdvogadoPensaoAlimenticiaLagoaSantaRoute:
+    RegionalLagoaSantaAdvogadoPensaoAlimenticiaLagoaSantaRoute,
+  RegionalLagoaSantaAdvogadoReconhecimentoDissolucaoUniaoEstavelLagoaSantaRoute:
+    RegionalLagoaSantaAdvogadoReconhecimentoDissolucaoUniaoEstavelLagoaSantaRoute,
+  RegionalLagoaSantaAdvogadoReconhecimentoInvestigacaoNegatoriaPaternidadeLagoaSantaRoute:
+    RegionalLagoaSantaAdvogadoReconhecimentoInvestigacaoNegatoriaPaternidadeLagoaSantaRoute,
+  RegionalLagoaSantaAdvogadoRevisaoPensaoLagoaSantaRoute:
+    RegionalLagoaSantaAdvogadoRevisaoPensaoLagoaSantaRoute,
+}
+
+const RegionalLagoaSantaRouteWithChildren =
+  RegionalLagoaSantaRoute._addFileChildren(RegionalLagoaSantaRouteChildren)
+
+const RegionalParaDeMinasRouteChildren = {
+  RegionalParaDeMinasAdvogadoContratoNamoroParaDeMinasRoute:
+    RegionalParaDeMinasAdvogadoContratoNamoroParaDeMinasRoute,
+  RegionalParaDeMinasAdvogadoCuratelaParaDeMinasRoute:
+    RegionalParaDeMinasAdvogadoCuratelaParaDeMinasRoute,
+  RegionalParaDeMinasAdvogadoDivorcioExtrajudicialParaDeMinasRoute:
+    RegionalParaDeMinasAdvogadoDivorcioExtrajudicialParaDeMinasRoute,
+  RegionalParaDeMinasAdvogadoDivorcioParaDeMinasRoute:
+    RegionalParaDeMinasAdvogadoDivorcioParaDeMinasRoute,
+  RegionalParaDeMinasAdvogadoExecucaoPensaoParaDeMinasRoute:
+    RegionalParaDeMinasAdvogadoExecucaoPensaoParaDeMinasRoute,
+  RegionalParaDeMinasAdvogadoExoneracaoPensaoParaDeMinasRoute:
+    RegionalParaDeMinasAdvogadoExoneracaoPensaoParaDeMinasRoute,
+  RegionalParaDeMinasAdvogadoFamiliaParaDeMinasRoute:
+    RegionalParaDeMinasAdvogadoFamiliaParaDeMinasRoute,
+  RegionalParaDeMinasAdvogadoFixacaoPensaoParaDeMinasRoute:
+    RegionalParaDeMinasAdvogadoFixacaoPensaoParaDeMinasRoute,
+  RegionalParaDeMinasAdvogadoGuardaCompartilhadaParaDeMinasRoute:
+    RegionalParaDeMinasAdvogadoGuardaCompartilhadaParaDeMinasRoute,
+  RegionalParaDeMinasAdvogadoGuardaParaDeMinasRoute:
+    RegionalParaDeMinasAdvogadoGuardaParaDeMinasRoute,
+  RegionalParaDeMinasAdvogadoInventarioParaDeMinasRoute:
+    RegionalParaDeMinasAdvogadoInventarioParaDeMinasRoute,
+  RegionalParaDeMinasAdvogadoMudancaRegimeBensCasamentoParaDeMinasRoute:
+    RegionalParaDeMinasAdvogadoMudancaRegimeBensCasamentoParaDeMinasRoute,
+  RegionalParaDeMinasAdvogadoPensaoAlimenticiaParaDeMinasRoute:
+    RegionalParaDeMinasAdvogadoPensaoAlimenticiaParaDeMinasRoute,
+  RegionalParaDeMinasAdvogadoReconhecimentoDissolucaoUniaoEstavelParaDeMinasRoute:
+    RegionalParaDeMinasAdvogadoReconhecimentoDissolucaoUniaoEstavelParaDeMinasRoute,
+  RegionalParaDeMinasAdvogadoReconhecimentoInvestigacaoNegatoriaPaternidadeParaDeMinasRoute:
+    RegionalParaDeMinasAdvogadoReconhecimentoInvestigacaoNegatoriaPaternidadeParaDeMinasRoute,
+  RegionalParaDeMinasAdvogadoRevisaoPensaoParaDeMinasRoute:
+    RegionalParaDeMinasAdvogadoRevisaoPensaoParaDeMinasRoute,
+}
+
+const RegionalParaDeMinasRouteWithChildren =
+  RegionalParaDeMinasRoute._addFileChildren(RegionalParaDeMinasRouteChildren)
+
+const RegionalPedroLeopoldoRouteChildren = {
+  RegionalPedroLeopoldoAdvogadoContratoNamoroPedroLeopoldoRoute:
+    RegionalPedroLeopoldoAdvogadoContratoNamoroPedroLeopoldoRoute,
+  RegionalPedroLeopoldoAdvogadoCuratelaPedroLeopoldoRoute:
+    RegionalPedroLeopoldoAdvogadoCuratelaPedroLeopoldoRoute,
+  RegionalPedroLeopoldoAdvogadoDivorcioExtrajudicialPedroLeopoldoRoute:
+    RegionalPedroLeopoldoAdvogadoDivorcioExtrajudicialPedroLeopoldoRoute,
+  RegionalPedroLeopoldoAdvogadoDivorcioPedroLeopoldoRoute:
+    RegionalPedroLeopoldoAdvogadoDivorcioPedroLeopoldoRoute,
+  RegionalPedroLeopoldoAdvogadoExecucaoPensaoPedroLeopoldoRoute:
+    RegionalPedroLeopoldoAdvogadoExecucaoPensaoPedroLeopoldoRoute,
+  RegionalPedroLeopoldoAdvogadoExoneracaoPensaoPedroLeopoldoRoute:
+    RegionalPedroLeopoldoAdvogadoExoneracaoPensaoPedroLeopoldoRoute,
+  RegionalPedroLeopoldoAdvogadoFamiliaPedroLeopoldoRoute:
+    RegionalPedroLeopoldoAdvogadoFamiliaPedroLeopoldoRoute,
+  RegionalPedroLeopoldoAdvogadoFixacaoPensaoPedroLeopoldoRoute:
+    RegionalPedroLeopoldoAdvogadoFixacaoPensaoPedroLeopoldoRoute,
+  RegionalPedroLeopoldoAdvogadoGuardaCompartilhadaPedroLeopoldoRoute:
+    RegionalPedroLeopoldoAdvogadoGuardaCompartilhadaPedroLeopoldoRoute,
+  RegionalPedroLeopoldoAdvogadoGuardaPedroLeopoldoRoute:
+    RegionalPedroLeopoldoAdvogadoGuardaPedroLeopoldoRoute,
+  RegionalPedroLeopoldoAdvogadoInventarioPedroLeopoldoRoute:
+    RegionalPedroLeopoldoAdvogadoInventarioPedroLeopoldoRoute,
+  RegionalPedroLeopoldoAdvogadoMudancaRegimeBensCasamentoPedroLeopoldoRoute:
+    RegionalPedroLeopoldoAdvogadoMudancaRegimeBensCasamentoPedroLeopoldoRoute,
+  RegionalPedroLeopoldoAdvogadoPensaoAlimenticiaPedroLeopoldoRoute:
+    RegionalPedroLeopoldoAdvogadoPensaoAlimenticiaPedroLeopoldoRoute,
+  RegionalPedroLeopoldoAdvogadoReconhecimentoDissolucaoUniaoEstavelPedroLeopoldoRoute:
+    RegionalPedroLeopoldoAdvogadoReconhecimentoDissolucaoUniaoEstavelPedroLeopoldoRoute,
+  RegionalPedroLeopoldoAdvogadoReconhecimentoInvestigacaoNegatoriaPaternidadePedroLeopoldoRoute:
+    RegionalPedroLeopoldoAdvogadoReconhecimentoInvestigacaoNegatoriaPaternidadePedroLeopoldoRoute,
+  RegionalPedroLeopoldoAdvogadoRevisaoPensaoPedroLeopoldoRoute:
+    RegionalPedroLeopoldoAdvogadoRevisaoPensaoPedroLeopoldoRoute,
+}
+
+const RegionalPedroLeopoldoRouteWithChildren =
+  RegionalPedroLeopoldoRoute._addFileChildren(
+    RegionalPedroLeopoldoRouteChildren,
+  )
+
+const RegionalSeteLagoasRouteChildren = {
+  RegionalSeteLagoasAdvogadoContratoNamoroSeteLagoasRoute:
+    RegionalSeteLagoasAdvogadoContratoNamoroSeteLagoasRoute,
+  RegionalSeteLagoasAdvogadoCuratelaSeteLagoasRoute:
+    RegionalSeteLagoasAdvogadoCuratelaSeteLagoasRoute,
+  RegionalSeteLagoasAdvogadoDivorcioExtrajudicialSeteLagoasRoute:
+    RegionalSeteLagoasAdvogadoDivorcioExtrajudicialSeteLagoasRoute,
+  RegionalSeteLagoasAdvogadoDivorcioSeteLagoasRoute:
+    RegionalSeteLagoasAdvogadoDivorcioSeteLagoasRoute,
+  RegionalSeteLagoasAdvogadoExecucaoPensaoSeteLagoasRoute:
+    RegionalSeteLagoasAdvogadoExecucaoPensaoSeteLagoasRoute,
+  RegionalSeteLagoasAdvogadoExoneracaoPensaoSeteLagoasRoute:
+    RegionalSeteLagoasAdvogadoExoneracaoPensaoSeteLagoasRoute,
+  RegionalSeteLagoasAdvogadoFamiliaSeteLagoasRoute:
+    RegionalSeteLagoasAdvogadoFamiliaSeteLagoasRoute,
+  RegionalSeteLagoasAdvogadoFixacaoPensaoSeteLagoasRoute:
+    RegionalSeteLagoasAdvogadoFixacaoPensaoSeteLagoasRoute,
+  RegionalSeteLagoasAdvogadoGuardaCompartilhadaSeteLagoasRoute:
+    RegionalSeteLagoasAdvogadoGuardaCompartilhadaSeteLagoasRoute,
+  RegionalSeteLagoasAdvogadoGuardaSeteLagoasRoute:
+    RegionalSeteLagoasAdvogadoGuardaSeteLagoasRoute,
+  RegionalSeteLagoasAdvogadoInventarioSeteLagoasRoute:
+    RegionalSeteLagoasAdvogadoInventarioSeteLagoasRoute,
+  RegionalSeteLagoasAdvogadoMudancaRegimeBensCasamentoSeteLagoasRoute:
+    RegionalSeteLagoasAdvogadoMudancaRegimeBensCasamentoSeteLagoasRoute,
+  RegionalSeteLagoasAdvogadoPensaoAlimenticiaSeteLagoasRoute:
+    RegionalSeteLagoasAdvogadoPensaoAlimenticiaSeteLagoasRoute,
+  RegionalSeteLagoasAdvogadoReconhecimentoDissolucaoUniaoEstavelSeteLagoasRoute:
+    RegionalSeteLagoasAdvogadoReconhecimentoDissolucaoUniaoEstavelSeteLagoasRoute,
+  RegionalSeteLagoasAdvogadoReconhecimentoInvestigacaoNegatoriaPaternidadeSeteLagoasRoute:
+    RegionalSeteLagoasAdvogadoReconhecimentoInvestigacaoNegatoriaPaternidadeSeteLagoasRoute,
+  RegionalSeteLagoasAdvogadoRevisaoPensaoSeteLagoasRoute:
+    RegionalSeteLagoasAdvogadoRevisaoPensaoSeteLagoasRoute,
+}
+
+const RegionalSeteLagoasRouteWithChildren =
+  RegionalSeteLagoasRoute._addFileChildren(RegionalSeteLagoasRouteChildren)
+
+const RegionalVespasianoRouteChildren = {
+  RegionalVespasianoAdvogadoContratoNamoroVespasianoRoute:
+    RegionalVespasianoAdvogadoContratoNamoroVespasianoRoute,
+  RegionalVespasianoAdvogadoCuratelaVespasianoRoute:
+    RegionalVespasianoAdvogadoCuratelaVespasianoRoute,
+  RegionalVespasianoAdvogadoDivorcioExtrajudicialVespasianoRoute:
+    RegionalVespasianoAdvogadoDivorcioExtrajudicialVespasianoRoute,
+  RegionalVespasianoAdvogadoDivorcioVespasianoRoute:
+    RegionalVespasianoAdvogadoDivorcioVespasianoRoute,
+  RegionalVespasianoAdvogadoExecucaoPensaoVespasianoRoute:
+    RegionalVespasianoAdvogadoExecucaoPensaoVespasianoRoute,
+  RegionalVespasianoAdvogadoExoneracaoPensaoVespasianoRoute:
+    RegionalVespasianoAdvogadoExoneracaoPensaoVespasianoRoute,
+  RegionalVespasianoAdvogadoFamiliaVespasianoRoute:
+    RegionalVespasianoAdvogadoFamiliaVespasianoRoute,
+  RegionalVespasianoAdvogadoFixacaoPensaoVespasianoRoute:
+    RegionalVespasianoAdvogadoFixacaoPensaoVespasianoRoute,
+  RegionalVespasianoAdvogadoGuardaCompartilhadaVespasianoRoute:
+    RegionalVespasianoAdvogadoGuardaCompartilhadaVespasianoRoute,
+  RegionalVespasianoAdvogadoGuardaVespasianoRoute:
+    RegionalVespasianoAdvogadoGuardaVespasianoRoute,
+  RegionalVespasianoAdvogadoInventarioVespasianoRoute:
+    RegionalVespasianoAdvogadoInventarioVespasianoRoute,
+  RegionalVespasianoAdvogadoMudancaRegimeBensCasamentoVespasianoRoute:
+    RegionalVespasianoAdvogadoMudancaRegimeBensCasamentoVespasianoRoute,
+  RegionalVespasianoAdvogadoPensaoAlimenticiaVespasianoRoute:
+    RegionalVespasianoAdvogadoPensaoAlimenticiaVespasianoRoute,
+  RegionalVespasianoAdvogadoReconhecimentoDissolucaoUniaoEstavelVespasianoRoute:
+    RegionalVespasianoAdvogadoReconhecimentoDissolucaoUniaoEstavelVespasianoRoute,
+  RegionalVespasianoAdvogadoReconhecimentoInvestigacaoNegatoriaPaternidadeVespasianoRoute:
+    RegionalVespasianoAdvogadoReconhecimentoInvestigacaoNegatoriaPaternidadeVespasianoRoute,
+  RegionalVespasianoAdvogadoRevisaoPensaoVespasianoRoute:
+    RegionalVespasianoAdvogadoRevisaoPensaoVespasianoRoute,
+}
+
+const RegionalVespasianoRouteWithChildren =
+  RegionalVespasianoRoute._addFileChildren(RegionalVespasianoRouteChildren)
+
 const ResidentAutorizacaoMudancaMenorExteriorRouteChildren = {
   ResidentAutorizacaoMudancaMenorExteriorAdvogadoAutorizacaoMudancaMenorExteriorNoBrasilRoute:
     ResidentAutorizacaoMudancaMenorExteriorAdvogadoAutorizacaoMudancaMenorExteriorNoBrasilRoute,
@@ -32764,6 +34572,18 @@ const rootRouteChildren = {
   InternationalRegistroRoute: InternationalRegistroRouteWithChildren,
   InternationalTranscricaoRoute: InternationalTranscricaoRouteWithChildren,
   InternationalValidacaoRoute: InternationalValidacaoRouteWithChildren,
+  RegionalBrumadinhoRoute: RegionalBrumadinhoRouteWithChildren,
+  RegionalDivinopolisRoute: RegionalDivinopolisRouteWithChildren,
+  RegionalGovernadorValadaresRoute:
+    RegionalGovernadorValadaresRouteWithChildren,
+  RegionalIpatingaRoute: RegionalIpatingaRouteWithChildren,
+  RegionalItabiraRoute: RegionalItabiraRouteWithChildren,
+  RegionalItaunaRoute: RegionalItaunaRouteWithChildren,
+  RegionalLagoaSantaRoute: RegionalLagoaSantaRouteWithChildren,
+  RegionalParaDeMinasRoute: RegionalParaDeMinasRouteWithChildren,
+  RegionalPedroLeopoldoRoute: RegionalPedroLeopoldoRouteWithChildren,
+  RegionalSeteLagoasRoute: RegionalSeteLagoasRouteWithChildren,
+  RegionalVespasianoRoute: RegionalVespasianoRouteWithChildren,
   ResidentAutorizacaoMudancaMenorExteriorRoute:
     ResidentAutorizacaoMudancaMenorExteriorRouteWithChildren,
   ResidentCuratelaRoute: ResidentCuratelaRouteWithChildren,

@@ -311,6 +311,30 @@ export function localLandingImageSeo({ path, service, city }: { path: string; se
   return buildLandingSet(path, localTexts(service, city), bh ? OFFICE_BH : OFFICE_BETIM, [bh ? "sede-bh" : "sede-betim"]);
 }
 
+/**
+ * Expansão local 2026 (cidades sem unidade física): as duas unidades reais,
+ * BH e Betim, identificadas corretamente; a cidade da página é área atendida.
+ */
+export function regionalLandingImageSeo({ path, service, city }: { path: string; service: string; city: string }): PageImageSeo {
+  const X = `${service} em ${city}`;
+  const unit = (name: string, address: string): Texts => [
+    `Unidade do escritório Braga Bitencourt Advogados em ${name} (${address}), com atendimento a clientes de ${city} em ${service}`,
+    `Braga Bitencourt Advogados — Unidade ${name} | ${X}`,
+    `Unidade física do escritório Braga Bitencourt Advogados em ${name} (${address}), estrutura para consultas presenciais agendadas de clientes de ${city} em demandas de ${service}; o escritório não possui unidade em ${city}.`,
+  ];
+  const texts: Record<string, Texts> = {
+    ...localTexts(service, city),
+    hero: [
+      `Unidade do escritório Braga Bitencourt Advogados em Betim/MG, com atendimento a clientes de ${city} em ${service}`,
+      `Braga Bitencourt Advogados — Atendimento em ${X}`,
+      `Sala de reuniões da unidade de Betim/MG do escritório Braga Bitencourt Advogados, onde clientes de ${city} podem ser atendidos presencialmente, com agendamento, em ${service}; também há atendimento online.`,
+    ],
+    "sede-bh": unit("Belo Horizonte/MG", "Av. Raja Gabáglia, 2000"),
+    "sede-betim": unit("Betim/MG", "Av. Amazonas, 1446"),
+  };
+  return buildLandingSet(path, texts, OFFICE_BETIM, ["sede-bh", "sede-betim"]);
+}
+
 function buildLandingSet(
   path: string,
   texts: Record<string, Texts>,

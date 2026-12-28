@@ -3,6 +3,7 @@ import { ARTICLES } from "@/lib/articles";
 import { articleSeoDescription, articleSeoTitle } from "@/lib/article-seo";
 import { GENERATED_INTERNATIONAL_PATHS } from "@/lib/international-landings";
 import { normalizeSitePath } from "@/lib/site";
+import { REGIONAL_CITIES } from "@/lib/regional-landing-catalogue";
 
 import officeBetim from "@/assets/office-betim-new.webp";
 import officeBH from "@/assets/foto-escritorio-de-bh-25_11zon.webp";
@@ -39,7 +40,7 @@ export interface InventoryEntry {
 }
 
 const INSTITUTIONAL_ORDER = ["/", "/perfil", "/areas-de-atuacao", "/servicos-internacionais", "/duvidas", "/fale-conosco", "/artigos"];
-const LOCAL_SUFFIX = /-(betim|bh|contagem|igarape|nova-lima)$/;
+const LOCAL_SUFFIX = new RegExp(`-(betim|bh|contagem|igarape|nova-lima|${REGIONAL_CITIES.map((city) => city.slug).join("|")})$`);
 const RESIDENT_PATHS = new Set(catalogue.filter((entry) => entry.path === entry.target).map((entry) => entry.path));
 const INTERNATIONAL_PATHS = new Set(GENERATED_INTERNATIONAL_PATHS);
 
