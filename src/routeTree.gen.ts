@@ -140,6 +140,8 @@ import { Route as AdvogadoValidacaoHomologacaoSentencaPortuguesaBrasilRouteImpor
 import { Route as AreasDeAtuacaoRouteImport } from './routes/areas-de-atuacao'
 import { Route as DuvidasRouteImport } from './routes/duvidas'
 import { Route as FaleConoscoRouteImport } from './routes/fale-conosco'
+import { Route as LlmsFullDottxtRouteImport } from './routes/llms-full[.]txt'
+import { Route as LlmsDottxtRouteImport } from './routes/llms[.]txt'
 import { Route as PerfilRouteImport } from './routes/perfil'
 import { Route as RobotsDottxtRouteImport } from './routes/robots[.]txt'
 import { Route as ServicosInternacionaisRouteImport } from './routes/servicos-internacionais'
@@ -3740,6 +3742,16 @@ const DuvidasRoute = DuvidasRouteImport.update({
 const FaleConoscoRoute = FaleConoscoRouteImport.update({
   id: '/fale-conosco',
   path: '/fale-conosco',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LlmsFullDottxtRoute = LlmsFullDottxtRouteImport.update({
+  id: '/llms-full.txt',
+  path: '/llms-full.txt',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LlmsDottxtRoute = LlmsDottxtRouteImport.update({
+  id: '/llms.txt',
+  path: '/llms.txt',
   getParentRoute: () => rootRouteImport,
 } as any)
 const PerfilRoute = PerfilRouteImport.update({
@@ -26953,6 +26965,8 @@ export interface FileRoutesByFullPath {
   '/areas-de-atuacao': typeof AreasDeAtuacaoRoute
   '/duvidas': typeof DuvidasRoute
   '/fale-conosco': typeof FaleConoscoRoute
+  '/llms-full.txt': typeof LlmsFullDottxtRoute
+  '/llms.txt': typeof LlmsDottxtRoute
   '/perfil': typeof PerfilRoute
   '/robots.txt': typeof RobotsDottxtRoute
   '/servicos-internacionais': typeof ServicosInternacionaisRoute
@@ -29901,6 +29915,8 @@ export interface FileRoutesByTo {
   '/areas-de-atuacao': typeof AreasDeAtuacaoRoute
   '/duvidas': typeof DuvidasRoute
   '/fale-conosco': typeof FaleConoscoRoute
+  '/llms-full.txt': typeof LlmsFullDottxtRoute
+  '/llms.txt': typeof LlmsDottxtRoute
   '/perfil': typeof PerfilRoute
   '/robots.txt': typeof RobotsDottxtRoute
   '/servicos-internacionais': typeof ServicosInternacionaisRoute
@@ -32878,6 +32894,8 @@ export interface FileRoutesById {
   '/areas-de-atuacao': typeof AreasDeAtuacaoRoute
   '/duvidas': typeof DuvidasRoute
   '/fale-conosco': typeof FaleConoscoRoute
+  '/llms-full.txt': typeof LlmsFullDottxtRoute
+  '/llms.txt': typeof LlmsDottxtRoute
   '/perfil': typeof PerfilRoute
   '/robots.txt': typeof RobotsDottxtRoute
   '/servicos-internacionais': typeof ServicosInternacionaisRoute
@@ -35828,6 +35846,8 @@ export interface FileRouteTypes {
     | '/areas-de-atuacao'
     | '/duvidas'
     | '/fale-conosco'
+    | '/llms-full.txt'
+    | '/llms.txt'
     | '/perfil'
     | '/robots.txt'
     | '/servicos-internacionais'
@@ -38776,6 +38796,8 @@ export interface FileRouteTypes {
     | '/areas-de-atuacao'
     | '/duvidas'
     | '/fale-conosco'
+    | '/llms-full.txt'
+    | '/llms.txt'
     | '/perfil'
     | '/robots.txt'
     | '/servicos-internacionais'
@@ -41752,6 +41774,8 @@ export interface FileRouteTypes {
     | '/areas-de-atuacao'
     | '/duvidas'
     | '/fale-conosco'
+    | '/llms-full.txt'
+    | '/llms.txt'
     | '/perfil'
     | '/robots.txt'
     | '/servicos-internacionais'
@@ -44729,6 +44753,8 @@ export interface RootRouteChildren {
   AreasDeAtuacaoRoute: typeof AreasDeAtuacaoRoute
   DuvidasRoute: typeof DuvidasRoute
   FaleConoscoRoute: typeof FaleConoscoRoute
+  LlmsFullDottxtRoute: typeof LlmsFullDottxtRoute
+  LlmsDottxtRoute: typeof LlmsDottxtRoute
   PerfilRoute: typeof PerfilRoute
   RobotsDottxtRoute: typeof RobotsDottxtRoute
   ServicosInternacionaisRoute: typeof ServicosInternacionaisRoute
@@ -45655,6 +45681,20 @@ declare module '@tanstack/react-router' {
       path: '/fale-conosco'
       fullPath: '/fale-conosco'
       preLoaderRoute: typeof FaleConoscoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/llms-full.txt': {
+      id: '/llms-full.txt'
+      path: '/llms-full.txt'
+      fullPath: '/llms-full.txt'
+      preLoaderRoute: typeof LlmsFullDottxtRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/llms.txt': {
+      id: '/llms.txt'
+      path: '/llms.txt'
+      fullPath: '/llms.txt'
+      preLoaderRoute: typeof LlmsDottxtRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/perfil': {
@@ -74595,6 +74635,8 @@ const rootRouteChildren: RootRouteChildren = {
   AreasDeAtuacaoRoute: AreasDeAtuacaoRoute,
   DuvidasRoute: DuvidasRoute,
   FaleConoscoRoute: FaleConoscoRoute,
+  LlmsFullDottxtRoute: LlmsFullDottxtRoute,
+  LlmsDottxtRoute: LlmsDottxtRoute,
   PerfilRoute: PerfilRoute,
   RobotsDottxtRoute: RobotsDottxtRoute,
   ServicosInternacionaisRoute: ServicosInternacionaisRoute,
