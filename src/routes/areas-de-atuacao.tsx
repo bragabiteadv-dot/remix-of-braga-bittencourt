@@ -1,3 +1,4 @@
+import { RegionalServiceDirectory } from "@/components/landing/RegionalServiceDirectory";
 import { buildSeo } from "@/lib/seo";
 import { OG_IMAGE } from "@/lib/site-og";
 import { institutionalTeamImageSeo, pageImagesSchema } from "@/lib/image-seo";
@@ -34,6 +35,7 @@ function AreasAtuacao() {
       <div className="bg-navy py-8 text-center">
         <Link to="/servicos-internacionais" className="btn-primary">Serviços no Brasil para residentes no exterior</Link>
       </div>
+      <RegionalServiceDirectory />
       <ServicesTicker />
       <CallToActionBanner />
       <ContactForm imageAlt="Veja as áreas de atuação da Braga Bitencourt" />

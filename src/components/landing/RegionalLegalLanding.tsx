@@ -1,5 +1,5 @@
 import { Link } from "@tanstack/react-router";
-import type { ReactNode } from "react";
+import { useEffect, useState, type ReactNode } from "react";
 import {
   Baby, Building2, Calendar, Coins, Facebook, FileSignature, Gem, Globe, Heart, Home, Instagram,
   Landmark, Mail, MapPin, Phone, Scale, Search, Shield, TreeDeciduous, Users,
@@ -78,7 +78,7 @@ export function RegionalLegalLanding({ entry, images }: PageProps) {
         <LpPresence entry={entry} images={images} />
         <LocalSeoAdditions
           faqTitle={fillCity(REGIONAL_SERVICE_CONTENT[entry.service.id].faqTitle, entry.city.name)}
-          faq={REGIONAL_SERVICE_CONTENT[entry.service.id].faq.map(([question, answer]) => ({ question, answer: fillCity(answer, entry.city.name) }))}
+          faq={REGIONAL_SERVICE_CONTENT[entry.service.id].faq.map(([question, answer]) => ({ question: fillCity(question, entry.city.name), answer: fillCity(answer, entry.city.name) }))}
         />
         <ContactForm whatsappIntro={regionalContactMessage(entry.title)} />
         <LpFooter images={images} />
@@ -128,7 +128,7 @@ function LpHero({ entry, images }: PageProps) {
               Atendimento online e presencial, com agendamento, em Belo Horizonte e Betim.
             </p>
             <div className="mt-10 overflow-hidden rounded-2xl border border-white/10 shadow-2xl">
-              <img src={officeBetim} alt={images.alt("hero")} width={1600} height={1186} className="w-full h-[320px] object-cover" loading="lazy" />
+              <img src={officeBetim} alt={images.alt("hero")} width={1600} height={1186} className="w-full h-[320px] object-cover" loading="eager" fetchPriority="high" />
             </div>
           </div>
           <div className="lg:w-[45%] w-full flex justify-center lg:justify-end">
@@ -195,6 +195,14 @@ function LpSituations({ entry }: { entry: RegionalLandingEntry }) {
 }
 
 function LpOfficeGallery({ images }: { images: PageImageSeo }) {
+  const [playing, setPlaying] = useState(false);
+  useEffect(() => {
+    const reduced = window.matchMedia("(prefers-reduced-motion: reduce)");
+    setPlaying(!reduced.matches);
+    const onChange = () => setPlaying(!reduced.matches);
+    reduced.addEventListener("change", onChange);
+    return () => reduced.removeEventListener("change", onChange);
+  }, []);
   const photos = [sedeBetim1, sedeBetim2, sedeBetim3, sedeBetim4, sedeBetim5];
   const loop = [...photos, ...photos];
   return (
@@ -204,13 +212,18 @@ function LpOfficeGallery({ images }: { images: PageImageSeo }) {
         <div className="w-24 h-0.5 bg-gold-gradient mx-auto mt-6" />
       </div>
       <div className="relative w-full">
-        <div className="flex w-max gap-6 animate-marquee hover:[animation-play-state:paused]">
+        <div className="flex w-max gap-6 animate-marquee hover:[animation-play-state:paused]" style={{ animationPlayState: playing ? "running" : "paused" }}>
           {loop.map((src, idx) => (
             <div key={idx} className="w-[300px] md:w-[420px] h-[240px] md:h-[300px] shrink-0 overflow-hidden rounded-xl border border-white/10 shadow-2xl">
               <img src={src} alt={images.galleryAlt(idx)} loading="lazy" className="w-full h-full object-cover" />
             </div>
           ))}
         </div>
+      </div>
+      <div className="container mx-auto mt-6 text-center">
+        <button type="button" onClick={() => setPlaying((value) => !value)} className="rounded-full border border-white/20 px-5 py-3 text-sm text-white transition-colors hover:border-gold-light hover:text-gold-light">
+          {playing ? "Pausar galeria" : "Reproduzir galeria"}
+        </button>
       </div>
     </section>
   );
@@ -356,8 +369,8 @@ function LpFooter({ images }: { images: PageImageSeo }) {
     <footer className="bg-[#08152C] text-white relative">
       <div className="border-b border-white/10">
         <div className="container mx-auto py-4">
-          <div className="flex flex-col lg:flex-row items-center justify-between gap-4">
-            <div className="flex flex-col xl:flex-row items-center gap-3">
+          <div className="flex flex-col 2xl:flex-row items-center justify-between gap-4">
+            <div className="flex flex-col lg:flex-row items-center gap-3">
               {UNITS.map((unit) => (
                 <a key={unit.id} href={unit.mapUrl} target="_blank" rel="noopener noreferrer" className={pill}>
                   <MapPin size={16} className="text-gold-light shrink-0" />

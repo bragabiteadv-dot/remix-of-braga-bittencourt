@@ -1,5 +1,6 @@
 import { INTERNATIONAL_LOCATIONS, type InternationalLocation } from "@/lib/international-landings";
 import { ROBOTS_INDEX, ROBOTS_NOINDEX_FOLLOW } from "@/lib/seo";
+import { getRegionalEntry } from "@/lib/regional-landing-catalogue";
 
 export { ROBOTS_INDEX, ROBOTS_NOINDEX_FOLLOW };
 
@@ -77,7 +78,7 @@ export function isIndexableResidentLanding(path: string, locationId: number | nu
  * cada página tem conteúdo próprio do serviço e permanece indexável.
  */
 export function isIndexableRegionalLanding(path: string): boolean {
-  return applyOverrides(path, true);
+  return applyOverrides(path, Boolean(getRegionalEntry(path)));
 }
 
 /** Diretiva robots para uma decisão de indexação. */

@@ -13,9 +13,9 @@ export function regionalLandingRouteOptions(path: string) {
   const images = regionalLandingImageSeo({ path, service: entry.service.name, city: entry.city.name });
   const description = fillCity(REGIONAL_SERVICE_CONTENT[entry.service.id].description, entry.city.name);
   return {
-    head: () =>
-      buildSeoHead({
-        title: entry.seoTitle,
+    head: () => {
+      const head = buildSeoHead({
+        title: entry.title,
         description,
         canonicalUrl: path,
         city: entry.city.name,
@@ -26,7 +26,13 @@ export function regionalLandingRouteOptions(path: string) {
         image: OG_IMAGE,
         images,
         robots: robotsFor(isIndexableRegionalLanding(path)),
-      }),
+      });
+      return {
+        ...head,
+        // Only the Google title is shortened; social titles and H1 stay complete.
+        meta: head.meta.map((meta) => "title" in meta ? { title: entry.seoTitle } : meta),
+      };
+    },
     component: () => <RegionalLegalLanding entry={entry} images={images} />,
   };
 }

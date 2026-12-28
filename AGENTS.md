@@ -26,3 +26,5 @@
 - Import photos as WebP (same dimensions, PSNR ≥ 40 dB versus the original), because the JPG/PNG versions weighed ~24 MB and the 2.2 MB Betim office photo loaded on almost every landing page; keep `default-og.jpg` and `favicon.png` as they are for social/browser compatibility.
 - Fit only the <title> (≤60) and meta description (≤160) through `src/lib/seo-text.ts` inside `buildSeo`; H1, visible copy, og:title and og:description keep the full text, because Google truncates longer snippets while social previews and AI assistants benefit from the complete wording.
 - Never link catalogue combinations without a route file: `scripts/file-route-registry.ts` regenerates `src/data/resident-missing-routes.json` and related links/directory filter through `hasResidentRoute`, because those links returned 404.
+
+- Keep the regional expansion in lightweight per-city pathless route families with a shared Contagem-based presentation and separate catalogue/content; only these pages use the exact contextual contact message, because 176 URLs must stay independently reachable without altering legacy pages.
