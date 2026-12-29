@@ -315,7 +315,7 @@ function ArticlePage() {
                   const section = sections.find((item) => item.index === index);
                   if (section) {
                     return section.level === 2 ? (
-                      <h2 key={section.id} id={section.id} className="scroll-mt-28 border-t border-navy/10 pt-7 mt-8 mb-3 text-xl md:text-2xl font-montserrat font-bold text-navy first:mt-0">
+                      <h2 key={section.id} id={section.id} className={`scroll-mt-28 ${article.id === DIVORCE_ARTICLE_ID && index === 0 ? "" : "border-t border-navy/10"} pt-7 mt-8 mb-3 text-xl md:text-2xl font-montserrat font-bold text-navy first:mt-0`}>
                         {paragraph}
                       </h2>
                     ) : (
