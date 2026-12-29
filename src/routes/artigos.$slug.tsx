@@ -54,7 +54,6 @@ type ArticleSection = {
   index: number;
   title: string;
   level: 2 | 3;
-  noRule: boolean;
 };
 
 const DIVORCE_ARTICLE_ID = "1";
@@ -109,10 +108,6 @@ const INVENTORY_SUBHEADINGS = new Set([
 // Parágrafos que devem permanecer em texto normal, mesmo terminando com dois-pontos.
 const PLAIN_BODY_PARAGRAPHS = new Set([
   "Existem, essencialmente, duas frentes de atuação:",
-]);
-
-// Títulos que mantêm o destaque, mas sem a linha separadora acima deles.
-const HEADINGS_WITHOUT_RULE = new Set([
   "A necessidade surge em três cenários comuns:",
 ]);
 
@@ -163,7 +158,7 @@ function ArticlePage() {
     () =>
       article.body.flatMap((text, index) =>
         articleHeadingLevel(article, text, index)
-          ? [{ id: sectionId(text, index), index, title: text, level: articleHeadingLevel(article, text, index) as 2 | 3, noRule: HEADINGS_WITHOUT_RULE.has(text.trim()) }]
+          ? [{ id: sectionId(text, index), index, title: text, level: articleHeadingLevel(article, text, index) as 2 | 3 }]
           : [],
       ),
     [article],
@@ -320,7 +315,7 @@ function ArticlePage() {
                   const section = sections.find((item) => item.index === index);
                   if (section) {
                     return section.level === 2 ? (
-                      <h2 key={section.id} id={section.id} className={`scroll-mt-28 mt-8 mb-3 text-xl md:text-2xl font-montserrat font-bold text-navy first:mt-0 ${section.noRule ? "" : "border-t border-navy/10 pt-7"}`}>
+                      <h2 key={section.id} id={section.id} className="scroll-mt-28 border-t border-navy/10 pt-7 mt-8 mb-3 text-xl md:text-2xl font-montserrat font-bold text-navy first:mt-0">
                         {paragraph}
                       </h2>
                     ) : (
