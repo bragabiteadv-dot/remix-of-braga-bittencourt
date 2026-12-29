@@ -1,6 +1,6 @@
 import { createFileRoute, Link, notFound, redirect } from "@tanstack/react-router";
 import { useMemo, useState } from "react";
-import { Calendar, Clock, Link2, Share2, ArrowLeft, ImageIcon, Search, ChevronDown, ChevronUp } from "lucide-react";
+import { Calendar, Clock, Link2, Share2, ArrowLeft, ImageIcon, Search, ChevronDown, ChevronUp, CheckCircle2 } from "lucide-react";
 import { ARTICLES, getArticleById, getArticleBySlug, type Article } from "@/lib/articles";
 import { HistorySection } from "@/components/sections/HistorySection";
 import { Testimonials } from "@/components/sections/Testimonials";
@@ -58,6 +58,7 @@ type ArticleSection = {
 
 const DIVORCE_ARTICLE_ID = "1";
 const INVENTORY_ARTICLE_ID = "2";
+const GUARDA_ARTICLE_ID = "3";
 
 const DIVORCE_SUBHEADINGS = new Set([
   "O Casamento e o Divórcio",
@@ -113,6 +114,8 @@ const PLAIN_BODY_PARAGRAPHS = new Set([
 
 function articleHeadingLevel(article: Article, text: string, index: number): 2 | 3 | null {
   if (PLAIN_BODY_PARAGRAPHS.has(text.trim())) return null;
+  if (article.headingParagraphs?.includes(text.trim())) return 2;
+  if (article.bulletParagraphs?.includes(text.trim())) return null;
   if (article.id === INVENTORY_ARTICLE_ID) {
     const numberedTitle = text.replace(/^\d+\.\s+/, "");
     if (/^\d+\.\s+/.test(text) && numberedTitle === numberedTitle.toLocaleUpperCase("pt-BR")) return 2;
@@ -314,16 +317,26 @@ function ArticlePage() {
             <article className="min-w-0 lg:col-start-2">
               <div className="text-navy/85 font-montserrat text-[15px] md:text-base leading-relaxed">
                 {article.body.map((paragraph, index) => {
+                  // Parágrafos só com quebra de linha não renderizam: sem linha nem espaço fantasma.
+                  if (!paragraph.trim()) return null;
                   const section = sections.find((item) => item.index === index);
                   if (section) {
                     return section.level === 2 ? (
-                      <h2 key={section.id} id={section.id} className={`scroll-mt-28 ${article.id === DIVORCE_ARTICLE_ID && index === 0 ? "pt-0" : "border-t border-navy/10 pt-7"} mt-8 mb-3 text-xl md:text-2xl font-montserrat font-bold text-navy first:mt-0`}>
+                      <h2 key={section.id} id={section.id} className={`scroll-mt-28 ${index === 0 && (article.id === DIVORCE_ARTICLE_ID || article.id === GUARDA_ARTICLE_ID) ? "pt-0" : "border-t border-navy/10 pt-7"} mt-8 mb-3 text-xl md:text-2xl font-montserrat font-bold text-navy first:mt-0`}>
                         {paragraph}
                       </h2>
                     ) : (
                       <h3 key={section.id} id={section.id} className="scroll-mt-28 mt-7 mb-3 text-lg md:text-xl font-montserrat font-bold text-navy">
                         {paragraph}
                       </h3>
+                    );
+                  }
+                  if (article.bulletParagraphs?.includes(paragraph.trim())) {
+                    return (
+                      <p key={index} className="mb-5 flex items-center gap-2.5">
+                        <CheckCircle2 className="h-4 w-4 shrink-0 text-gold-dark" aria-hidden="true" />
+                        {paragraph}
+                      </p>
                     );
                   }
                   const boldPrefix = article.boldPrefixes?.find((prefix) => paragraph.startsWith(prefix));

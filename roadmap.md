@@ -11,3 +11,8 @@
 
 ## Conferências externas
 A redação jurídica nova deve ser revisada pelo escritório. A exibição externa do Google Maps variou no teste; fotos, endereços e destinos das duas unidades foram conferidos. Publicação não realizada.
+
+## Ajustes no artigo de guarda compartilhada
+- [x] Remover parágrafos vazios que criavam linhas e espaço fantasma.
+- [x] Deixar "1- O que é a guarda compartilhada?" com a mesma fonte dos outros títulos.
+- [x] Deixar "Equilíbrio", "Possibilidades de cada pai" e "Necessidade dos filhos" com fonte de texto, sem negrito e com ícone na frente.
