@@ -129,6 +129,8 @@ function articleHeadingLevel(article: Article, text: string, index: number): 2 |
 function isSectionTitle(text: string, index: number) {
   if (index === 0 || text.length > 110) return false;
   const value = text.trim();
+  // Parágrafos vazios ou só com quebra de linha não viram título (nem linha separadora).
+  if (!value) return false;
   if (/^\d+[.\-–)]?\s/.test(value)) return true;
   if (value.endsWith("?")) return true;
   if (value.endsWith(":")) return true;
