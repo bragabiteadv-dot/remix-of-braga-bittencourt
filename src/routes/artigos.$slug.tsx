@@ -323,7 +323,21 @@ function ArticlePage() {
                       </h3>
                     );
                   }
-                  return <p key={index} className="mb-5">{article.boldParagraphs?.includes(paragraph) ? <strong className="font-bold">{paragraph}</strong> : paragraph}</p>;
+                  const boldPrefix = article.boldPrefixes?.find((prefix) => paragraph.startsWith(prefix));
+                  return (
+                    <p key={index} className="mb-5">
+                      {boldPrefix ? (
+                        <>
+                          <strong className="font-bold">{boldPrefix}</strong>
+                          {paragraph.slice(boldPrefix.length)}
+                        </>
+                      ) : article.boldParagraphs?.includes(paragraph) ? (
+                        <strong className="font-bold">{paragraph}</strong>
+                      ) : (
+                        paragraph
+                      )}
+                    </p>
+                  );
                 })}
               </div>
 

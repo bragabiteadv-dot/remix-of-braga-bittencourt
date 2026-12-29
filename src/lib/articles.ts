@@ -46,6 +46,7 @@ export interface Article {
   imageAlt?: string;
   body: string[];
   boldParagraphs?: string[];
+  boldPrefixes?: string[];
 }
 
 export const ARTICLES: Article[] = [
@@ -280,7 +281,7 @@ export const ARTICLES: Article[] = [
   {
     id: "20",
     slug: "suprimento-de-consentimento-dos-pais-para-emissao-de-passaporte-o-que-fazer-quan",
-    boldParagraphs: ["Para Emissão de Passaporte: Focado na obtenção do documento de identificação internacional."],
+    boldPrefixes: ["Para Emissão de Passaporte:"],
     title: "Suprimento de Consentimento dos pais para emissão de Passaporte: O que fazer quando um dos pais recusa a assinatura?",
     category: "Internacional",
     date: "Março de 2026",
