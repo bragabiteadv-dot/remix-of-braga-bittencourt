@@ -323,7 +323,7 @@ function ArticlePage() {
                       </h3>
                     );
                   }
-                  return <p key={index} className="mb-5">{paragraph}</p>;
+                  return <p key={index} className="mb-5">{article.boldParagraphs?.includes(paragraph) ? <strong className="font-bold">{paragraph}</strong> : paragraph}</p>;
                 })}
               </div>
 
