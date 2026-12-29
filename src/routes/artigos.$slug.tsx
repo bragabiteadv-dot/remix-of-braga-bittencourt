@@ -105,7 +105,13 @@ const INVENTORY_SUBHEADINGS = new Set([
   "Documentação dos Bens Móveis e Ativos Financeiros",
 ]);
 
+// Parágrafos que devem permanecer em texto normal, mesmo terminando com dois-pontos.
+const PLAIN_BODY_PARAGRAPHS = new Set([
+  "Existem, essencialmente, duas frentes de atuação:",
+]);
+
 function articleHeadingLevel(article: Article, text: string, index: number): 2 | 3 | null {
+  if (PLAIN_BODY_PARAGRAPHS.has(text.trim())) return null;
   if (article.id === INVENTORY_ARTICLE_ID) {
     const numberedTitle = text.replace(/^\d+\.\s+/, "");
     if (/^\d+\.\s+/.test(text) && numberedTitle === numberedTitle.toLocaleUpperCase("pt-BR")) return 2;
