@@ -115,6 +115,7 @@ function Artigos() {
                 key={article.id}
                 to="/artigos/$slug"
                 params={{ slug: article.slug }}
+                state={{ fromArticles: true }}
                 aria-label={`Ler artigo: ${article.title}`}
                 className="group bg-white rounded-2xl overflow-hidden shadow-[0_10px_30px_-15px_rgba(40,54,80,0.15)] border border-navy/5 hover:shadow-[0_20px_50px_-20px_rgba(40,54,80,0.35)] hover:-translate-y-1 transition-all duration-500 flex flex-col focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-light"
               >

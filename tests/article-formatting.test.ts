@@ -83,6 +83,16 @@ describe("padronização dos artigos — conteúdo e otimização preservados", 
       expect(block?.kind).toBe("item"); expect(block?.prefix).toBeUndefined();
     }
   });
+  test("insere títulos editoriais sem transformar o texto original em títulos", () => {
+    for (const [id, count] of [["25", 3], ["28", 5]] as const) {
+      const article = ARTICLES.find((a) => a.id === id)!;
+      const blocks = formatArticle(article);
+      const inserted = blocks.filter((block) => block.key.startsWith("editorial-"));
+      expect(inserted).toHaveLength(count);
+      expect(inserted.every((block) => block.kind === "heading" && block.sourceIndices.length === 0)).toBe(true);
+      expect(blocks[0]?.key).toBe("editorial-0");
+    }
+  });
   test("um artigo alterado exige revisão do mapa em vez de cortar frases silenciosamente", () => {
     const article = ARTICLES[0]!;
     expect(() => formatArticle({ ...article, body: [...article.body, "Novo conteúdo"] } as Article)).toThrow("Revisar mapa editorial");

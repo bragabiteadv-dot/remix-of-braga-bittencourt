@@ -6,7 +6,7 @@
     "src/lib/seo.ts": "cb397988172c0ef59399a6fce61a8bc9a2f8aae9d5c5375086d5f344aba63dbd",
     "src/lib/seo-inventory.ts": "8229f916312dbc95deb62e2b691faa200b90ba7f9975c685a4e99ff47e4c6d5e",
     "src/lib/indexing-policy.ts": "555157fd3781747f11cd1eae8125bc24b9fe7d526570e52bc8bfba0532c1ecfc",
-    "src/routes/artigos.index.tsx": "6ef3ae4f0352d5ab77f7af929d616fab6c68655c59521b915bdfc2289e75f8ac"
+    "src/routes/artigos.index.tsx": "2b8c7fc436ffc7501b9499ed85a3cc7e2bfeddf95ab6aa2c0ab39cddd8c4e70e"
   },
   "articles": [
     {

@@ -95,6 +95,19 @@ export function formatArticle(article: Article): ArticleBlock[] {
   main.push({ key: "signature", kind: "signature", text: ARTICLE_SIGNATURE, sourceText: "", sourceIndices: [], anchor: "autoria", ruleAbove: true });
   if (closing[0]) closing[0].ruleAbove = true;
   const result = [...main, ...closing];
+  for (const inserted of [...(plan.insertedHeadings ?? [])].sort((a, b) => b.index - a.index)) {
+    const target = result.findIndex((block) => block.sourceIndices[0] === inserted.index);
+    if (target < 0) throw new Error(`Título editorial sem parágrafo de referência no artigo ${article.id}`);
+    result.splice(target, 0, {
+      key: `editorial-${inserted.index}`,
+      kind: "heading",
+      text: inserted.text,
+      sourceText: "",
+      sourceIndices: [],
+      anchor: anchorFor(inserted.text, inserted.index),
+      opening: inserted.opening ?? false,
+    });
+  }
   let section = 0;
   let subsection = 0;
   result.forEach((block) => {

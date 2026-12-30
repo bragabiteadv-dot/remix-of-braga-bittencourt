@@ -26,3 +26,7 @@ A redação jurídica nova deve ser revisada pelo escritório. A exibição exte
 - [x] Aplicar apresentação única, métodos existentes e assinatura aprovada.
 - [x] Conferir integridade e otimização preservada nos 33 artigos.
 - [x] Testar Sumário e leitura em computador e celular.
+
+## Navegação e títulos de artigos
+- [x] Restaurar a posição da lista ao voltar de um artigo.
+- [x] Adicionar títulos condizentes a Personalização do Regime de Bens e Pacto Antenupcial, sem alterar conteúdo ou otimização.

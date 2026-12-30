@@ -1,5 +1,5 @@
-import { createFileRoute, Link, notFound, redirect, useHydrated } from "@tanstack/react-router";
-import { useMemo, useState } from "react";
+import { createFileRoute, Link, notFound, redirect, useHydrated, useRouter, useRouterState } from "@tanstack/react-router";
+import { useMemo, useState, type MouseEvent } from "react";
 import { Calendar, Clock, Link2, Share2, ArrowLeft, ImageIcon, Search, ChevronDown, ChevronUp, CheckCircle2 } from "lucide-react";
 import { ARTICLES, getArticleById, getArticleBySlug, type Article } from "@/lib/articles";
 import { formatArticle, articleTopics, blockLabel, type ArticleBlock } from "@/lib/article-formatting";
@@ -90,10 +90,18 @@ function ArticleBody({ blocks }: { blocks: ArticleBlock[] }) {
 function ArticlePage() {
   const { article } = Route.useLoaderData() as { article: Article };
   const hydrated = useHydrated();
+  const router = useRouter();
+  const cameFromArticles = useRouterState({ select: (state) => state.location.state.fromArticles === true });
   const images = useMemo(() => articleImageSeo(article), [article]);
   const [copied, setCopied] = useState(false);
   const [topicQuery, setTopicQuery] = useState("");
   const [topicsExpanded, setTopicsExpanded] = useState(false);
+
+  const handleBackToArticles = (event: MouseEvent<HTMLAnchorElement>) => {
+    if (!cameFromArticles || event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    router.history.back();
+  };
 
   const blocks = useMemo(() => formatArticle(article), [article]);
   const sections = useMemo(() => articleTopics(blocks), [blocks]);
@@ -128,6 +136,7 @@ function ArticlePage() {
         <div className="container mx-auto">
           <Link
             to="/artigos"
+            onClick={handleBackToArticles}
             className="inline-flex items-center gap-2 text-navy/60 hover:text-navy text-xs font-montserrat uppercase tracking-[0.2em] mb-8 transition-colors"
           >
             <ArrowLeft size={14} /> Voltar para artigos
