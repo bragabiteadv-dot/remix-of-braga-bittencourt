@@ -59,6 +59,7 @@ type ArticleSection = {
 const DIVORCE_ARTICLE_ID = "1";
 const INVENTORY_ARTICLE_ID = "2";
 const GUARDA_ARTICLE_ID = "3";
+const PARTILHA_ARTICLE_ID = "4";
 
 const DIVORCE_SUBHEADINGS = new Set([
   "O Casamento e o Divórcio",
@@ -322,7 +323,7 @@ function ArticlePage() {
                   const section = sections.find((item) => item.index === index);
                   if (section) {
                     return section.level === 2 ? (
-                      <h2 key={section.id} id={section.id} className={`scroll-mt-28 ${index === 0 && (article.id === DIVORCE_ARTICLE_ID || article.id === GUARDA_ARTICLE_ID) ? "pt-0" : "border-t border-navy/10 pt-7"} mt-8 mb-3 text-xl md:text-2xl font-montserrat font-bold text-navy first:mt-0`}>
+                      <h2 key={section.id} id={section.id} className={`scroll-mt-28 ${index === 0 && (article.id === DIVORCE_ARTICLE_ID || article.id === GUARDA_ARTICLE_ID || article.id === PARTILHA_ARTICLE_ID) ? "pt-0" : "border-t border-navy/10 pt-7"} mt-8 mb-3 text-xl md:text-2xl font-montserrat font-bold text-navy first:mt-0`}>
                         {paragraph}
                       </h2>
                     ) : (
