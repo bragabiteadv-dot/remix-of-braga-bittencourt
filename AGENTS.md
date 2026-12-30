@@ -28,3 +28,5 @@
 - Never link catalogue combinations without a route file: `scripts/file-route-registry.ts` regenerates `src/data/resident-missing-routes.json` and related links/directory filter through `hasResidentRoute`, because those links returned 404.
 
 - Keep the regional expansion in lightweight per-city pathless route families with a shared Contagem-based presentation and separate catalogue/content; only these pages use the exact contextual contact message, because 176 URLs must stay independently reachable without altering legacy pages.
+
+- Classify article presentation through the explicit per-article editorial map and shared formatter while retaining the original catalogue and SEO inputs, because punctuation-based heading heuristics turn sentence fragments into titles and obscure content-preservation checks.

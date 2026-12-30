@@ -20,3 +20,9 @@ A redação jurídica nova deve ser revisada pelo escritório. A exibição exte
 ## Ajustes no artigo de alienação parental
 - [x] Adicionar título antes do parágrafo de abertura.
 - [x] Manter somente uma linha entre a frase de autoria e "Conheça o nosso escritório".
+
+## Padronização dos 33 artigos
+- [x] Mapear títulos, listas, frases partidas e remoções autorizadas.
+- [x] Aplicar apresentação única, métodos existentes e assinatura aprovada.
+- [x] Conferir integridade e otimização preservada nos 33 artigos.
+- [x] Testar Sumário e leitura em computador e celular.

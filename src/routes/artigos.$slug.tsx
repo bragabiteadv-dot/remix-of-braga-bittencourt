@@ -1,7 +1,8 @@
-import { createFileRoute, Link, notFound, redirect } from "@tanstack/react-router";
+import { createFileRoute, Link, notFound, redirect, useHydrated } from "@tanstack/react-router";
 import { useMemo, useState } from "react";
 import { Calendar, Clock, Link2, Share2, ArrowLeft, ImageIcon, Search, ChevronDown, ChevronUp, CheckCircle2 } from "lucide-react";
 import { ARTICLES, getArticleById, getArticleBySlug, type Article } from "@/lib/articles";
+import { formatArticle, articleTopics, blockLabel, type ArticleBlock } from "@/lib/article-formatting";
 import { HistorySection } from "@/components/sections/HistorySection";
 import { Testimonials } from "@/components/sections/Testimonials";
 import { GlobalReach } from "@/components/sections/GlobalReach";
@@ -49,129 +50,55 @@ export const Route = createFileRoute("/artigos/$slug")({
 
 });
 
-type ArticleSection = {
-  id: string;
-  index: number;
-  title: string;
-  level: 2 | 3;
-};
+function ArticleText({ block }: { block: ArticleBlock }) {
+  if (!block.prefix) return <>{block.text}</>;
+  return <><strong className="font-bold">{block.prefix}</strong>{block.text.slice(block.prefix.length)}</>;
+}
 
-const DIVORCE_ARTICLE_ID = "1";
-const INVENTORY_ARTICLE_ID = "2";
-const GUARDA_ARTICLE_ID = "3";
-const PARTILHA_ARTICLE_ID = "4";
-const ALIENACAO_ARTICLE_ID = "5";
-
-const DIVORCE_SUBHEADINGS = new Set([
-  "O Casamento e o Divórcio",
-  "A União Estável e sua Dissolução",
-  "Namoro Qualificado não é União Estável",
-  "Comunhão Parcial de Bens (A Regra Geral do Brasil)",
-  "Separação Total de Bens (Convencional)",
-  "Separação Obrigatória de Bens (Imposta por Lei)",
-  "Comunhão Universal de Bens",
-  "O Divórcio e a Dissolução em Cartório (Extrajudicial)",
-  "O Divórcio e a Dissolução na Justiça (Via Judicial)",
-  "DIREITO SOCIETÁRIO NO DIVÓRCIO:",
-  "Como se Calcula esse Valor? (A Apuração de Haveres)",
-  "Blindagem Contra a Ocultação de Bens",
-  "Guarda Compartilhada não é Guarda Alternada",
-  "Pensão Alimentícia de Alto Padrão",
-  "Pensão para o Ex-Cônjuge: Alimentos Compensatórios e Transitórios",
-  "Divisão Perfeita de Meação: Sem Impostos",
-  "A Divisão Desigual e o Excesso de Meação",
-  "Imposto de Renda e o Ganho de Capital",
-  "Documentação Pessoal das Partes e dos Filhos",
-  "Documentação dos Bens Imóveis",
-  "Documentação das Empresas e Negócios",
-  "Documentação Financeira e Bens Móveis",
-]);
-
-const INVENTORY_SUBHEADINGS = new Set([
-  "Diferença Fundamental entre Meação e Herança",
-  "3.1. O Inventário Extrajudicial em Cartório de Notas",
-  "3.2. O Inventário Judicial",
-  "A Ordem Legal de Preferência",
-  "Obrigações e Riscos da Inventariança",
-  "Espécies Ordinárias de Testamento",
-  "A Questão da Doação Inoficiosa e da Colação",
-  "6.1. O ITCMD (Imposto sobre Transmissão Causa Mortis e Doação)",
-  "6.2. Ganho de Capital no Imposto de Renda (IRPF)",
-  "O Status de Sócio e a Liquidação da Quota (Artigo 1.028 do Código Civil)",
-  "A Gestão Temporária do Espólio Empresarial",
-  "A Pluralidade de Juízos na Sucessão Internacional",
-  "A Sucessão de Criptoativos e Chaves Privadas",
-  "Documentação da Pessoa Falecida (De Cujus)",
-  "Documentação dos Herdeiros e do Cônjuge/Companheiro Sobrevivente",
-  "Documentação dos Bens Imóveis",
-  "Documentação das Empresas e Participações Societárias",
-  "Documentação dos Bens Móveis e Ativos Financeiros",
-]);
-
-// Parágrafos que devem permanecer em texto normal, mesmo terminando com dois-pontos.
-const PLAIN_BODY_PARAGRAPHS = new Set([
-  "Existem, essencialmente, duas frentes de atuação:",
-  "A necessidade surge em três cenários comuns:",
-]);
-
-function articleHeadingLevel(article: Article, text: string, index: number): 2 | 3 | null {
-  if (PLAIN_BODY_PARAGRAPHS.has(text.trim())) return null;
-  if (article.headingParagraphs?.includes(text.trim())) return 2;
-  if (article.bulletParagraphs?.includes(text.trim())) return null;
-  if (article.id === INVENTORY_ARTICLE_ID) {
-    const numberedTitle = text.replace(/^\d+\.\s+/, "");
-    if (/^\d+\.\s+/.test(text) && numberedTitle === numberedTitle.toLocaleUpperCase("pt-BR")) return 2;
-    if (INVENTORY_SUBHEADINGS.has(text) || /^\d+\.\s+.+\?$/.test(text)) return 3;
-    return null;
+function ArticleBody({ blocks }: { blocks: ArticleBlock[] }) {
+  const elements = [];
+  for (let index = 0; index < blocks.length; index++) {
+    const block = blocks[index];
+    if (!block) continue;
+    if (block.kind === "item" || block.kind === "ordered") {
+      const items = [block];
+      while (blocks[index + 1]?.kind === block.kind) {
+        index++;
+        const next = blocks[index];
+        if (next) items.push(next);
+      }
+      const children = items.map((item) => (
+        <li key={item.key} className={block.kind === "item" ? "flex items-start gap-2.5" : "pl-1"}>
+          {block.kind === "item" && <CheckCircle2 className="mt-1 h-4 w-4 shrink-0 text-gold-dark" aria-hidden="true" />}
+          <span className="min-w-0"><ArticleText block={item} /></span>
+        </li>
+      ));
+      elements.push(block.kind === "ordered"
+        ? <ol key={block.key} className="mb-5 list-decimal space-y-3 pl-6 marker:text-gold-dark">{children}</ol>
+        : <ul key={block.key} className="mb-5 space-y-3">{children}</ul>);
+    } else if (block.kind === "heading") {
+      elements.push(<h2 key={block.key} id={block.anchor} className={`scroll-mt-28 mt-8 mb-3 text-xl md:text-2xl font-montserrat font-bold text-navy first:mt-0 ${block.opening || index === 0 ? "" : "border-t border-navy/10 pt-6"}`}>{blockLabel(block)}</h2>);
+    } else if (block.kind === "subheading" || block.kind === "question") {
+      elements.push(<h3 key={block.key} id={block.anchor} className="scroll-mt-28 mt-6 mb-3 text-[15px] md:text-base font-montserrat font-bold text-navy">{blockLabel(block)}</h3>);
+    } else {
+      elements.push(<p key={block.key} data-article-signature={block.kind === "signature" ? "true" : undefined} className={`mb-5 ${block.ruleAbove ? "border-t border-navy/10 pt-6" : ""} ${block.kind === "lead" ? "text-navy/70" : ""}`}><ArticleText block={block} /></p>);
+    }
   }
-  if (article.id !== DIVORCE_ARTICLE_ID) return isSectionTitle(text, index) ? 2 : null;
-  const numberedTitle = text.replace(/^\d+\.\s+/, "");
-  if (index === 0 || (/^\d+\.\s+/.test(text) && numberedTitle === numberedTitle.toLocaleUpperCase("pt-BR"))) return 2;
-  if (DIVORCE_SUBHEADINGS.has(text) || /^\d+\.\s+.+\?$/.test(text)) return 3;
-  return null;
-}
-
-function isSectionTitle(text: string, index: number) {
-  if (index === 0 || text.length > 110) return false;
-  const value = text.trim();
-  // Parágrafos vazios ou só com quebra de linha não viram título (nem linha separadora).
-  if (!value) return false;
-  if (/^\d+[.\-–)]?\s/.test(value)) return true;
-  if (value.endsWith("?")) return true;
-  if (value.endsWith(":")) return true;
-  if (/[.!]$/.test(value)) return false;
-  const words = value.split(/\s+/);
-  return words.length <= 12;
-}
-
-function sectionId(title: string, index: number) {
-  const slug = title
-    .normalize("NFD")
-    .replace(/[\u0300-\u036f]/g, "")
-    .toLowerCase()
-    .replace(/[^a-z0-9]+/g, "-")
-    .replace(/(^-|-$)/g, "");
-  return `topico-${index + 1}-${slug || "artigo"}`;
+  return <>{elements}</>;
 }
 
 function ArticlePage() {
   const { article } = Route.useLoaderData() as { article: Article };
+  const hydrated = useHydrated();
   const images = useMemo(() => articleImageSeo(article), [article]);
   const [copied, setCopied] = useState(false);
   const [topicQuery, setTopicQuery] = useState("");
   const [topicsExpanded, setTopicsExpanded] = useState(false);
 
-  const sections = useMemo<ArticleSection[]>(
-    () =>
-      article.body.flatMap((text, index) =>
-        articleHeadingLevel(article, text, index)
-          ? [{ id: sectionId(text, index), index, title: text, level: articleHeadingLevel(article, text, index) as 2 | 3 }]
-          : [],
-      ),
-    [article],
-  );
+  const blocks = useMemo(() => formatArticle(article), [article]);
+  const sections = useMemo(() => articleTopics(blocks), [blocks]);
   const filteredSections = sections.filter((section) =>
-    section.title.toLocaleLowerCase("pt-BR").includes(topicQuery.trim().toLocaleLowerCase("pt-BR")),
+    blockLabel(section).toLocaleLowerCase("pt-BR").includes(topicQuery.trim().toLocaleLowerCase("pt-BR")),
   );
 
   const handleCopy = async () => {
@@ -270,11 +197,11 @@ function ArticlePage() {
                 >
                   {filteredSections.length > 0 ? filteredSections.map((section) => (
                     <a
-                      key={section.id}
-                      href={`#${section.id}`}
-                      className={`block rounded-lg border border-navy/10 py-2.5 text-xs leading-snug text-navy/80 transition hover:border-gold-light hover:bg-[#f7f2e7] ${section.level === 3 ? "ml-3 px-3" : "px-3 font-semibold"}`}
+                      key={section.key}
+                      href={`#${section.anchor}`}
+                      className={`block rounded-lg border border-navy/10 py-2.5 text-xs leading-snug text-navy/80 transition hover:border-gold-light hover:bg-[#f7f2e7] ${section.kind !== "heading" ? "ml-3 px-3" : "px-3 font-semibold"}`}
                     >
-                      {section.title}
+                      {blockLabel(section)}
                     </a>
                   )) : (
                     <p className="px-2 py-4 text-center text-xs text-navy/70">Nenhum tópico encontrado.</p>
@@ -317,48 +244,8 @@ function ArticlePage() {
             </aside>
 
             <article className="min-w-0 lg:col-start-2">
-              <div className="text-navy/85 font-montserrat text-[15px] md:text-base leading-relaxed">
-                {article.body.map((paragraph, index) => {
-                  // Parágrafos só com quebra de linha não renderizam: sem linha nem espaço fantasma.
-                  if (!paragraph.trim()) return null;
-                  const section = sections.find((item) => item.index === index);
-                  if (section) {
-                    return section.level === 2 ? (
-                      <h2 key={section.id} id={section.id} className={`scroll-mt-28 ${index === 0 && (article.id === DIVORCE_ARTICLE_ID || article.id === GUARDA_ARTICLE_ID || article.id === PARTILHA_ARTICLE_ID || article.id === ALIENACAO_ARTICLE_ID) ? "pt-0" : "border-t border-navy/10 pt-7"} mt-8 mb-3 text-xl md:text-2xl font-montserrat font-bold text-navy first:mt-0`}>
-                        {paragraph}
-                      </h2>
-                    ) : (
-                      <h3 key={section.id} id={section.id} className="scroll-mt-28 mt-7 mb-3 text-lg md:text-xl font-montserrat font-bold text-navy">
-                        {paragraph}
-                      </h3>
-                    );
-                  }
-                  if (article.bulletParagraphs?.includes(paragraph.trim())) {
-                    return (
-                      <p key={index} className="mb-5 flex items-center gap-2.5">
-                        <CheckCircle2 className="h-4 w-4 shrink-0 text-gold-dark" aria-hidden="true" />
-                        {paragraph}
-                      </p>
-                    );
-                  }
-                  const boldPrefix = article.boldPrefixes?.find((prefix) => paragraph.startsWith(prefix));
-                  // Parágrafos listados em ruleAboveParagraphs ganham uma linha separadora logo acima.
-                  const ruleAbove = article.ruleAboveParagraphs?.includes(paragraph.trim()) ?? false;
-                  return (
-                    <p key={index} className={`mb-5 ${ruleAbove ? "border-t border-navy/10 pt-6" : ""}`}>
-                      {boldPrefix ? (
-                        <>
-                          <strong className="font-bold">{boldPrefix}</strong>
-                          {paragraph.slice(boldPrefix.length)}
-                        </>
-                      ) : article.boldParagraphs?.includes(paragraph) ? (
-                        <strong className="font-bold">{paragraph}</strong>
-                      ) : (
-                        paragraph
-                      )}
-                    </p>
-                  );
-                })}
+              <div data-testid="article-content" data-interactive={hydrated ? "true" : "false"} className="text-navy/85 font-montserrat text-[15px] md:text-base leading-relaxed">
+                <ArticleBody blocks={blocks} />
               </div>
 
               {/* Bottom CTA */}

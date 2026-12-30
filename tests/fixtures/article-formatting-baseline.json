@@ -1,0 +1,2356 @@
+{
+  "files": {
+    "src/lib/articles.ts": "4dcb8479243c156a8a7276102c14acbe902c486a9959aa0f2bd041a144a611fb",
+    "src/lib/article-seo.ts": "6b6b53deba798f17db4c42d0fd69a7d28c1a58aba7cce57b53cab042168fdf28",
+    "src/lib/image-seo.ts": "339cc4d6c12c3bcec6b062bdef79e680695821d188969c852916e86cf93f5f21",
+    "src/lib/seo.ts": "cb397988172c0ef59399a6fce61a8bc9a2f8aae9d5c5375086d5f344aba63dbd",
+    "src/lib/seo-inventory.ts": "8229f916312dbc95deb62e2b691faa200b90ba7f9975c685a4e99ff47e4c6d5e",
+    "src/lib/indexing-policy.ts": "555157fd3781747f11cd1eae8125bc24b9fe7d526570e52bc8bfba0532c1ecfc",
+    "src/routes/artigos.index.tsx": "6ef3ae4f0352d5ab77f7af929d616fab6c68655c59521b915bdfc2289e75f8ac"
+  },
+  "articles": [
+    {
+      "id": "1",
+      "slug": "divorcio-e-uniao-estavel-especialidade-do-escritorio-braga-bittencourt",
+      "title": "Divórcio e União Estável",
+      "category": "Família",
+      "date": "Março de 2026",
+      "readingTime": "26 min de leitura",
+      "excerpt": "Quando um relacionamento chega ao fim, encerra-se um projeto de vida construído a dois. Independentemente do tamanho do patrimônio envolvido ou da notoriedade da família, o rompimento de um casamento ou de uma união estável traz sentimentos intensos de incerteza, frustração e preocupação com o futuro.",
+      "image": "/dev-server/src/assets/artigos/divorcio-uniao-estavel-braga-bitencourt.webp",
+      "imageAlt": "Divórcio e União Estável Braga Bitencourt",
+      "seoTitle": "Divórcio e União Estável | Braga Bitencourt",
+      "seoDescription": "Quando um relacionamento chega ao fim, encerra-se um projeto de vida construído a dois. Independentemente do tamanho do patrimônio envolvido ou da…",
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "Divórcio e União Estável",
+          "description": "Quando um relacionamento chega ao fim, encerra-se um projeto de vida construído a dois. Independentemente do tamanho do patrimônio envolvido ou da…",
+          "url": "https://bragabitencourt.com/artigos/divorcio-e-uniao-estavel-especialidade-do-escritorio-braga-bittencourt",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://bragabitencourt.com/artigos/divorcio-e-uniao-estavel-especialidade-do-escritorio-braga-bittencourt"
+          },
+          "articleSection": "Família",
+          "inLanguage": "pt-BR",
+          "author": {
+            "@type": "Person",
+            "@id": "https://bragabitencourt.com/#carlos-javet-braga-bitencourt",
+            "name": "Carlos Javét Braga Bitencourt",
+            "honorificPrefix": "Dr.",
+            "jobTitle": "Advogado fundador — OAB/MG 107.192",
+            "url": "https://bragabitencourt.com/perfil",
+            "worksFor": {
+              "@id": "https://bragabitencourt.com/#organizacao"
+            }
+          },
+          "publisher": {
+            "@id": "https://bragabitencourt.com/#organizacao"
+          },
+          "image": "https://bragabitencourt.com/dev-server/src/assets/artigos/divorcio-uniao-estavel-braga-bitencourt.webp",
+          "datePublished": "2026-03",
+          "dateModified": "2026-03"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://bragabitencourt.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Artigos",
+              "item": "https://bragabitencourt.com/artigos"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Divórcio e União Estável",
+              "item": "https://bragabitencourt.com/artigos/divorcio-e-uniao-estavel-especialidade-do-escritorio-braga-bittencourt"
+            }
+          ]
+        }
+      ],
+      "searchTitle": "Divórcio e União Estável | Braga Bitencourt",
+      "searchDescription": "Quando um relacionamento chega ao fim, encerra-se um projeto de vida construído a dois. Independentemente do tamanho do patrimônio envolvido ou da…"
+    },
+    {
+      "id": "2",
+      "slug": "inventario",
+      "title": "Inventário",
+      "category": "Sucessões",
+      "date": "Março de 2026",
+      "readingTime": "24 min de leitura",
+      "excerpt": "O inventário é o procedimento obrigatório por lei para apurar os bens, quitar as dívidas deixadas pelo falecido e transferir a herança líquida aos herdeiros e ao cônjuge sobrevivente. Sem ele, os bens ficam bloqueados: imóveis não podem ser vendidos, contas bancárias permanecem inacessíveis e empresas familiares correm o risco de paralisia operacional.",
+      "image": "/dev-server/src/assets/artigos/inventario-braga-bitencourt.webp",
+      "imageAlt": "Inventário Braga Bitencourt",
+      "seoTitle": "Inventário | Braga Bitencourt",
+      "seoDescription": "O inventário é o procedimento obrigatório por lei para apurar os bens, quitar as dívidas deixadas pelo falecido e transferir a herança líquida aos herdeiros…",
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "Inventário",
+          "description": "O inventário é o procedimento obrigatório por lei para apurar os bens, quitar as dívidas deixadas pelo falecido e transferir a herança líquida aos herdeiros…",
+          "url": "https://bragabitencourt.com/artigos/inventario",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://bragabitencourt.com/artigos/inventario"
+          },
+          "articleSection": "Sucessões",
+          "inLanguage": "pt-BR",
+          "author": {
+            "@type": "Person",
+            "@id": "https://bragabitencourt.com/#carlos-javet-braga-bitencourt",
+            "name": "Carlos Javét Braga Bitencourt",
+            "honorificPrefix": "Dr.",
+            "jobTitle": "Advogado fundador — OAB/MG 107.192",
+            "url": "https://bragabitencourt.com/perfil",
+            "worksFor": {
+              "@id": "https://bragabitencourt.com/#organizacao"
+            }
+          },
+          "publisher": {
+            "@id": "https://bragabitencourt.com/#organizacao"
+          },
+          "image": "https://bragabitencourt.com/dev-server/src/assets/artigos/inventario-braga-bitencourt.webp",
+          "datePublished": "2026-03",
+          "dateModified": "2026-03"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://bragabitencourt.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Artigos",
+              "item": "https://bragabitencourt.com/artigos"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Inventário",
+              "item": "https://bragabitencourt.com/artigos/inventario"
+            }
+          ]
+        }
+      ],
+      "searchTitle": "Inventário | Braga Bitencourt",
+      "searchDescription": "O inventário é o procedimento obrigatório por lei para apurar os bens, quitar as dívidas deixadas pelo falecido e transferir a herança líquida aos herdeiros…"
+    },
+    {
+      "id": "3",
+      "slug": "guarda-compartilhada",
+      "title": "Guarda Compartilhada",
+      "category": "Família",
+      "date": "Março de 2026",
+      "readingTime": "3 min de leitura",
+      "excerpt": "1- O que é a guarda compartilhada?...",
+      "image": "/dev-server/src/assets/artigos/guarda-compartilhada-braga-bitencourt-otimizada.webp",
+      "imageAlt": "Guarda Compartilhada Braga Bitencourt",
+      "seoTitle": "Guarda Compartilhada | Braga Bitencourt",
+      "seoDescription": "A guarda compartilhada não se confunde com a guarda alternada, pois não significa que cada genitor deverá manter a custódia física da criança por períodos…",
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "Guarda Compartilhada",
+          "description": "A guarda compartilhada não se confunde com a guarda alternada, pois não significa que cada genitor deverá manter a custódia física da criança por períodos…",
+          "url": "https://bragabitencourt.com/artigos/guarda-compartilhada",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://bragabitencourt.com/artigos/guarda-compartilhada"
+          },
+          "articleSection": "Família",
+          "inLanguage": "pt-BR",
+          "author": {
+            "@type": "Person",
+            "@id": "https://bragabitencourt.com/#carlos-javet-braga-bitencourt",
+            "name": "Carlos Javét Braga Bitencourt",
+            "honorificPrefix": "Dr.",
+            "jobTitle": "Advogado fundador — OAB/MG 107.192",
+            "url": "https://bragabitencourt.com/perfil",
+            "worksFor": {
+              "@id": "https://bragabitencourt.com/#organizacao"
+            }
+          },
+          "publisher": {
+            "@id": "https://bragabitencourt.com/#organizacao"
+          },
+          "image": "https://bragabitencourt.com/dev-server/src/assets/artigos/guarda-compartilhada-braga-bitencourt-otimizada.webp",
+          "datePublished": "2026-03",
+          "dateModified": "2026-03"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://bragabitencourt.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Artigos",
+              "item": "https://bragabitencourt.com/artigos"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Guarda Compartilhada",
+              "item": "https://bragabitencourt.com/artigos/guarda-compartilhada"
+            }
+          ]
+        }
+      ],
+      "searchTitle": "Guarda Compartilhada | Braga Bitencourt",
+      "searchDescription": "A guarda compartilhada não se confunde com a guarda alternada, pois não significa que cada genitor deverá manter a custódia física da criança por períodos…"
+    },
+    {
+      "id": "4",
+      "slug": "partilha-de-bens-ou-divisao-de-bens",
+      "title": "Partilha de bens ou divisão de bens",
+      "category": "Família",
+      "date": "Março de 2026",
+      "readingTime": "4 min de leitura",
+      "excerpt": "A partilha de bens ou a divisão de bens no divórcio, separação ou dissolução da união estável obedece aos critérios do regime de bens que o casal escolheu: comunhão parcial de bens, comunhão total ou ...",
+      "image": "/dev-server/src/assets/artigos/partilha-divisao-bens-braga-bitencourt.webp",
+      "imageAlt": "Partilha de Bens ou Divisão de Bens Braga Bitencourt",
+      "seoTitle": "Partilha de bens ou divisão de bens | Braga Bitencourt",
+      "seoDescription": "A partilha de bens ou a divisão de bens no divórcio, separação ou dissolução da união estável obedece aos critérios do regime de bens que o casal escolheu:…",
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "Partilha de bens ou divisão de bens",
+          "description": "A partilha de bens ou a divisão de bens no divórcio, separação ou dissolução da união estável obedece aos critérios do regime de bens que o casal escolheu:…",
+          "url": "https://bragabitencourt.com/artigos/partilha-de-bens-ou-divisao-de-bens",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://bragabitencourt.com/artigos/partilha-de-bens-ou-divisao-de-bens"
+          },
+          "articleSection": "Família",
+          "inLanguage": "pt-BR",
+          "author": {
+            "@type": "Person",
+            "@id": "https://bragabitencourt.com/#carlos-javet-braga-bitencourt",
+            "name": "Carlos Javét Braga Bitencourt",
+            "honorificPrefix": "Dr.",
+            "jobTitle": "Advogado fundador — OAB/MG 107.192",
+            "url": "https://bragabitencourt.com/perfil",
+            "worksFor": {
+              "@id": "https://bragabitencourt.com/#organizacao"
+            }
+          },
+          "publisher": {
+            "@id": "https://bragabitencourt.com/#organizacao"
+          },
+          "image": "https://bragabitencourt.com/dev-server/src/assets/artigos/partilha-divisao-bens-braga-bitencourt.webp",
+          "datePublished": "2026-03",
+          "dateModified": "2026-03"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://bragabitencourt.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Artigos",
+              "item": "https://bragabitencourt.com/artigos"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Partilha de bens ou divisão de bens",
+              "item": "https://bragabitencourt.com/artigos/partilha-de-bens-ou-divisao-de-bens"
+            }
+          ]
+        }
+      ],
+      "searchTitle": "Partilha de bens ou divisão de bens | Braga Bitencourt",
+      "searchDescription": "A partilha de bens ou a divisão de bens no divórcio, separação ou dissolução da união estável obedece aos critérios do regime de bens que o casal escolheu:…"
+    },
+    {
+      "id": "5",
+      "slug": "alienacao-parental-conhecendo-prevenindo-e-enfrentando-esse-desafio",
+      "title": "Alienação Parental",
+      "category": "Família",
+      "date": "Março de 2026",
+      "readingTime": "3 min de leitura",
+      "excerpt": "A alienação parental é um tema sensível que afeta muitas famílias em situações de conflito. Trata-se de um processo em que um dos genitores, ou até mesmo ambos, manipula a criança para que ela repudie...",
+      "image": "/dev-server/src/assets/artigos/alienacao-parental-braga-bitencourt.webp",
+      "imageAlt": "Alienação Parental Braga Bitencourt",
+      "seoTitle": "Alienação Parental | Braga Bitencourt",
+      "seoDescription": "A alienação parental é um tema sensível que afeta muitas famílias em situações de conflito. Trata-se de um processo em que um dos genitores, ou até mesmo…",
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "Alienação Parental",
+          "description": "A alienação parental é um tema sensível que afeta muitas famílias em situações de conflito. Trata-se de um processo em que um dos genitores, ou até mesmo…",
+          "url": "https://bragabitencourt.com/artigos/alienacao-parental-conhecendo-prevenindo-e-enfrentando-esse-desafio",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://bragabitencourt.com/artigos/alienacao-parental-conhecendo-prevenindo-e-enfrentando-esse-desafio"
+          },
+          "articleSection": "Família",
+          "inLanguage": "pt-BR",
+          "author": {
+            "@type": "Person",
+            "@id": "https://bragabitencourt.com/#carlos-javet-braga-bitencourt",
+            "name": "Carlos Javét Braga Bitencourt",
+            "honorificPrefix": "Dr.",
+            "jobTitle": "Advogado fundador — OAB/MG 107.192",
+            "url": "https://bragabitencourt.com/perfil",
+            "worksFor": {
+              "@id": "https://bragabitencourt.com/#organizacao"
+            }
+          },
+          "publisher": {
+            "@id": "https://bragabitencourt.com/#organizacao"
+          },
+          "image": "https://bragabitencourt.com/dev-server/src/assets/artigos/alienacao-parental-braga-bitencourt.webp",
+          "datePublished": "2026-03",
+          "dateModified": "2026-03"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://bragabitencourt.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Artigos",
+              "item": "https://bragabitencourt.com/artigos"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Alienação Parental",
+              "item": "https://bragabitencourt.com/artigos/alienacao-parental-conhecendo-prevenindo-e-enfrentando-esse-desafio"
+            }
+          ]
+        }
+      ],
+      "searchTitle": "Alienação Parental | Braga Bitencourt",
+      "searchDescription": "A alienação parental é um tema sensível que afeta muitas famílias em situações de conflito. Trata-se de um processo em que um dos genitores, ou até mesmo…"
+    },
+    {
+      "id": "6",
+      "slug": "homologacao-de-sentencas-estrangeiras-no-brasil",
+      "title": "Homologação de Sentenças Estrangeiras no Brasil",
+      "category": "Internacional",
+      "date": "Março de 2026",
+      "readingTime": "5 min de leitura",
+      "excerpt": "Homologação de Sentença Estrangeira no STJ...",
+      "image": "/dev-server/src/assets/artigos/homologacao-sentencas-estrangeiras-brasil-braga-bitencourt.webp",
+      "imageAlt": "Partilha de Homologação de Sentenças Estrangeiras no Brasil Braga Bitencourt",
+      "seoTitle": "Homologação de Sentenças Estrangeiras no Brasil | Braga Bitencourt",
+      "seoDescription": "Como Funciona? Guia Prático com 5 Regras Cruciais",
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "Homologação de Sentenças Estrangeiras no Brasil",
+          "description": "Como Funciona? Guia Prático com 5 Regras Cruciais",
+          "url": "https://bragabitencourt.com/artigos/homologacao-de-sentencas-estrangeiras-no-brasil",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://bragabitencourt.com/artigos/homologacao-de-sentencas-estrangeiras-no-brasil"
+          },
+          "articleSection": "Internacional",
+          "inLanguage": "pt-BR",
+          "author": {
+            "@type": "Person",
+            "@id": "https://bragabitencourt.com/#carlos-javet-braga-bitencourt",
+            "name": "Carlos Javét Braga Bitencourt",
+            "honorificPrefix": "Dr.",
+            "jobTitle": "Advogado fundador — OAB/MG 107.192",
+            "url": "https://bragabitencourt.com/perfil",
+            "worksFor": {
+              "@id": "https://bragabitencourt.com/#organizacao"
+            }
+          },
+          "publisher": {
+            "@id": "https://bragabitencourt.com/#organizacao"
+          },
+          "image": "https://bragabitencourt.com/dev-server/src/assets/artigos/homologacao-sentencas-estrangeiras-brasil-braga-bitencourt.webp",
+          "datePublished": "2026-03",
+          "dateModified": "2026-03"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://bragabitencourt.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Artigos",
+              "item": "https://bragabitencourt.com/artigos"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Homologação de Sentenças Estrangeiras no Brasil",
+              "item": "https://bragabitencourt.com/artigos/homologacao-de-sentencas-estrangeiras-no-brasil"
+            }
+          ]
+        }
+      ],
+      "searchTitle": "Homologação de Sentenças Estrangeiras no Brasil",
+      "searchDescription": "Como Funciona? Guia Prático com 5 Regras Cruciais"
+    },
+    {
+      "id": "7",
+      "slug": "a-homologacao-de-divorcio-estrangeiro-no-brasil-dignidade-e-seguranca-juridica-p",
+      "title": "A Homologação de Divórcio Estrangeiro no Brasil",
+      "category": "Internacional",
+      "date": "Março de 2026",
+      "readingTime": "3 min de leitura",
+      "excerpt": "O dinamismo das relações afetivas de brasileiros no exterior reflete-se na necessidade de regularização do estado civil. Com milhões de brasileiros estabelecidos na América do Norte, Ásia e Europa é c...",
+      "image": "/dev-server/src/assets/artigos/homologacao-divorcio-estrangeiro-brasil-braga-bitencourt.webp",
+      "imageAlt": "Homologação de divórcio estrangeiro no Brasil Braga Bitencourt",
+      "seoTitle": "A Homologação de Divórcio Estrangeiro no Brasil | Braga Bitencourt",
+      "seoDescription": "O dinamismo das relações afetivas de brasileiros no exterior reflete-se na necessidade de regularização do estado civil.",
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "A Homologação de Divórcio Estrangeiro no Brasil",
+          "description": "O dinamismo das relações afetivas de brasileiros no exterior reflete-se na necessidade de regularização do estado civil.",
+          "url": "https://bragabitencourt.com/artigos/a-homologacao-de-divorcio-estrangeiro-no-brasil-dignidade-e-seguranca-juridica-p",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://bragabitencourt.com/artigos/a-homologacao-de-divorcio-estrangeiro-no-brasil-dignidade-e-seguranca-juridica-p"
+          },
+          "articleSection": "Internacional",
+          "inLanguage": "pt-BR",
+          "author": {
+            "@type": "Person",
+            "@id": "https://bragabitencourt.com/#carlos-javet-braga-bitencourt",
+            "name": "Carlos Javét Braga Bitencourt",
+            "honorificPrefix": "Dr.",
+            "jobTitle": "Advogado fundador — OAB/MG 107.192",
+            "url": "https://bragabitencourt.com/perfil",
+            "worksFor": {
+              "@id": "https://bragabitencourt.com/#organizacao"
+            }
+          },
+          "publisher": {
+            "@id": "https://bragabitencourt.com/#organizacao"
+          },
+          "image": "https://bragabitencourt.com/dev-server/src/assets/artigos/homologacao-divorcio-estrangeiro-brasil-braga-bitencourt.webp",
+          "datePublished": "2026-03",
+          "dateModified": "2026-03"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://bragabitencourt.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Artigos",
+              "item": "https://bragabitencourt.com/artigos"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "A Homologação de Divórcio Estrangeiro no Brasil",
+              "item": "https://bragabitencourt.com/artigos/a-homologacao-de-divorcio-estrangeiro-no-brasil-dignidade-e-seguranca-juridica-p"
+            }
+          ]
+        }
+      ],
+      "searchTitle": "A Homologação de Divórcio Estrangeiro no Brasil",
+      "searchDescription": "O dinamismo das relações afetivas de brasileiros no exterior reflete-se na necessidade de regularização do estado civil."
+    },
+    {
+      "id": "8",
+      "slug": "o-divorcio-extrajudicial-no-brasil-agilidade-e-seguranca-na-dissolucao-do-vincul",
+      "title": "O Divórcio Extrajudicial no Brasil",
+      "category": "Família",
+      "date": "Março de 2026",
+      "readingTime": "3 min de leitura",
+      "excerpt": "O divórcio não precisa ser um processo traumático ou interminável, pode ser dinâmico e pautado pela agilidade que a vida moderna exige. Quando pautado pelo consenso e pela boa-fé, a via extrajudicial ...",
+      "image": "/dev-server/src/assets/artigos/divorcio-extrajudicial-braga-bitencourt.webp",
+      "imageAlt": "Divórcio Extrajudicial Braga Bitencourt",
+      "seoTitle": "O Divórcio Extrajudicial no Brasil | Braga Bitencourt",
+      "seoDescription": "O divórcio não precisa ser um processo traumático ou interminável, pode ser dinâmico e pautado pela agilidade que a vida moderna exige.",
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "O Divórcio Extrajudicial no Brasil",
+          "description": "O divórcio não precisa ser um processo traumático ou interminável, pode ser dinâmico e pautado pela agilidade que a vida moderna exige.",
+          "url": "https://bragabitencourt.com/artigos/o-divorcio-extrajudicial-no-brasil-agilidade-e-seguranca-na-dissolucao-do-vincul",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://bragabitencourt.com/artigos/o-divorcio-extrajudicial-no-brasil-agilidade-e-seguranca-na-dissolucao-do-vincul"
+          },
+          "articleSection": "Família",
+          "inLanguage": "pt-BR",
+          "author": {
+            "@type": "Person",
+            "@id": "https://bragabitencourt.com/#carlos-javet-braga-bitencourt",
+            "name": "Carlos Javét Braga Bitencourt",
+            "honorificPrefix": "Dr.",
+            "jobTitle": "Advogado fundador — OAB/MG 107.192",
+            "url": "https://bragabitencourt.com/perfil",
+            "worksFor": {
+              "@id": "https://bragabitencourt.com/#organizacao"
+            }
+          },
+          "publisher": {
+            "@id": "https://bragabitencourt.com/#organizacao"
+          },
+          "image": "https://bragabitencourt.com/dev-server/src/assets/artigos/divorcio-extrajudicial-braga-bitencourt.webp",
+          "datePublished": "2026-03",
+          "dateModified": "2026-03"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://bragabitencourt.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Artigos",
+              "item": "https://bragabitencourt.com/artigos"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "O Divórcio Extrajudicial no Brasil",
+              "item": "https://bragabitencourt.com/artigos/o-divorcio-extrajudicial-no-brasil-agilidade-e-seguranca-na-dissolucao-do-vincul"
+            }
+          ]
+        }
+      ],
+      "searchTitle": "O Divórcio Extrajudicial no Brasil | Braga Bitencourt",
+      "searchDescription": "O divórcio não precisa ser um processo traumático ou interminável, pode ser dinâmico e pautado pela agilidade que a vida moderna exige."
+    },
+    {
+      "id": "9",
+      "slug": "a-dissolucao-de-uniao-estavel-no-brasil-seguranca-juridica-e-protecao-patrimonia",
+      "title": "A Dissolução de União Estável no Brasil",
+      "category": "Família",
+      "date": "Março de 2026",
+      "readingTime": "3 min de leitura",
+      "excerpt": "A união estável tem sido uma escolha cada vez mais crescente entre casais brasileiros, baseada na afetividade e no projeto de vida comum. No entanto, o encerramento desses ciclos exige uma transição p...",
+      "image": "/dev-server/src/assets/artigos/dissolucao-uniao-estavel-braga-bitencourt.webp",
+      "imageAlt": "Dissolução de União Estável Braga Bitencourt",
+      "seoTitle": "A Dissolução de União Estável no Brasil | Braga Bitencourt",
+      "seoDescription": "A união estável tem sido uma escolha cada vez mais crescente entre casais brasileiros, baseada na afetividade e no projeto de vida comum.",
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "A Dissolução de União Estável no Brasil",
+          "description": "A união estável tem sido uma escolha cada vez mais crescente entre casais brasileiros, baseada na afetividade e no projeto de vida comum.",
+          "url": "https://bragabitencourt.com/artigos/a-dissolucao-de-uniao-estavel-no-brasil-seguranca-juridica-e-protecao-patrimonia",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://bragabitencourt.com/artigos/a-dissolucao-de-uniao-estavel-no-brasil-seguranca-juridica-e-protecao-patrimonia"
+          },
+          "articleSection": "Família",
+          "inLanguage": "pt-BR",
+          "author": {
+            "@type": "Person",
+            "@id": "https://bragabitencourt.com/#carlos-javet-braga-bitencourt",
+            "name": "Carlos Javét Braga Bitencourt",
+            "honorificPrefix": "Dr.",
+            "jobTitle": "Advogado fundador — OAB/MG 107.192",
+            "url": "https://bragabitencourt.com/perfil",
+            "worksFor": {
+              "@id": "https://bragabitencourt.com/#organizacao"
+            }
+          },
+          "publisher": {
+            "@id": "https://bragabitencourt.com/#organizacao"
+          },
+          "image": "https://bragabitencourt.com/dev-server/src/assets/artigos/dissolucao-uniao-estavel-braga-bitencourt.webp",
+          "datePublished": "2026-03",
+          "dateModified": "2026-03"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://bragabitencourt.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Artigos",
+              "item": "https://bragabitencourt.com/artigos"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "A Dissolução de União Estável no Brasil",
+              "item": "https://bragabitencourt.com/artigos/a-dissolucao-de-uniao-estavel-no-brasil-seguranca-juridica-e-protecao-patrimonia"
+            }
+          ]
+        }
+      ],
+      "searchTitle": "A Dissolução de União Estável no Brasil | Braga Bitencourt",
+      "searchDescription": "A união estável tem sido uma escolha cada vez mais crescente entre casais brasileiros, baseada na afetividade e no projeto de vida comum."
+    },
+    {
+      "id": "10",
+      "slug": "inventario-extrajudicial-agilidade-e-seguranca-na-gestao-do-patrimonio-familiar",
+      "title": "Inventário Extrajudicial",
+      "category": "Sucessões",
+      "date": "Março de 2026",
+      "readingTime": "3 min de leitura",
+      "excerpt": "A perda de um ente querido é um momento de luto, mas também de decisões necessárias. Quando o assunto é a regularização do patrimônio, o inventário extrajudicial apresenta-se como a solução mais efici...",
+      "image": "/dev-server/src/assets/artigos/inventario-extrajudicial-braga-bitencourt.webp",
+      "imageAlt": "Inventário Extrajudicial Braga Bitencourt",
+      "seoTitle": "Inventário Extrajudicial | Braga Bitencourt",
+      "seoDescription": "A perda de um ente querido é um momento de luto, mas também de decisões necessárias. Quando o assunto é a regularização do patrimônio, o inventário…",
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "Inventário Extrajudicial",
+          "description": "A perda de um ente querido é um momento de luto, mas também de decisões necessárias. Quando o assunto é a regularização do patrimônio, o inventário…",
+          "url": "https://bragabitencourt.com/artigos/inventario-extrajudicial-agilidade-e-seguranca-na-gestao-do-patrimonio-familiar",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://bragabitencourt.com/artigos/inventario-extrajudicial-agilidade-e-seguranca-na-gestao-do-patrimonio-familiar"
+          },
+          "articleSection": "Sucessões",
+          "inLanguage": "pt-BR",
+          "author": {
+            "@type": "Person",
+            "@id": "https://bragabitencourt.com/#carlos-javet-braga-bitencourt",
+            "name": "Carlos Javét Braga Bitencourt",
+            "honorificPrefix": "Dr.",
+            "jobTitle": "Advogado fundador — OAB/MG 107.192",
+            "url": "https://bragabitencourt.com/perfil",
+            "worksFor": {
+              "@id": "https://bragabitencourt.com/#organizacao"
+            }
+          },
+          "publisher": {
+            "@id": "https://bragabitencourt.com/#organizacao"
+          },
+          "image": "https://bragabitencourt.com/dev-server/src/assets/artigos/inventario-extrajudicial-braga-bitencourt.webp",
+          "datePublished": "2026-03",
+          "dateModified": "2026-03"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://bragabitencourt.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Artigos",
+              "item": "https://bragabitencourt.com/artigos"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Inventário Extrajudicial",
+              "item": "https://bragabitencourt.com/artigos/inventario-extrajudicial-agilidade-e-seguranca-na-gestao-do-patrimonio-familiar"
+            }
+          ]
+        }
+      ],
+      "searchTitle": "Inventário Extrajudicial | Braga Bitencourt",
+      "searchDescription": "A perda de um ente querido é um momento de luto, mas também de decisões necessárias. Quando o assunto é a regularização do patrimônio, o inventário…"
+    },
+    {
+      "id": "11",
+      "slug": "mudanca-de-regime-de-bens-no-casamento",
+      "title": "Mudança de Regime de Bens no Casamento",
+      "category": "Família",
+      "date": "Março de 2026",
+      "readingTime": "3 min de leitura",
+      "excerpt": "A mudança de regime de bens após a celebração do casamento é um direito garantido pelo Código Civil Brasileiro (Art. 1.639, § 2º). Diferente da escolha feita antes da cerimônia, a alteração posterior ...",
+      "image": "/dev-server/src/assets/artigos/mudanca-regime-bens-casamento-braga-bitencourt.webp",
+      "imageAlt": "Mudança de regime de bens no casamento Braga Bitencourt",
+      "seoTitle": "Mudança de Regime de Bens no Casamento | Braga Bitencourt",
+      "seoDescription": "A mudança de regime de bens após a celebração do casamento é um direito garantido pelo Código Civil Brasileiro (Art. 1.639, § 2º).",
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "Mudança de Regime de Bens no Casamento",
+          "description": "A mudança de regime de bens após a celebração do casamento é um direito garantido pelo Código Civil Brasileiro (Art. 1.639, § 2º).",
+          "url": "https://bragabitencourt.com/artigos/mudanca-de-regime-de-bens-no-casamento",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://bragabitencourt.com/artigos/mudanca-de-regime-de-bens-no-casamento"
+          },
+          "articleSection": "Família",
+          "inLanguage": "pt-BR",
+          "author": {
+            "@type": "Person",
+            "@id": "https://bragabitencourt.com/#carlos-javet-braga-bitencourt",
+            "name": "Carlos Javét Braga Bitencourt",
+            "honorificPrefix": "Dr.",
+            "jobTitle": "Advogado fundador — OAB/MG 107.192",
+            "url": "https://bragabitencourt.com/perfil",
+            "worksFor": {
+              "@id": "https://bragabitencourt.com/#organizacao"
+            }
+          },
+          "publisher": {
+            "@id": "https://bragabitencourt.com/#organizacao"
+          },
+          "image": "https://bragabitencourt.com/dev-server/src/assets/artigos/mudanca-regime-bens-casamento-braga-bitencourt.webp",
+          "datePublished": "2026-03",
+          "dateModified": "2026-03"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://bragabitencourt.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Artigos",
+              "item": "https://bragabitencourt.com/artigos"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Mudança de Regime de Bens no Casamento",
+              "item": "https://bragabitencourt.com/artigos/mudanca-de-regime-de-bens-no-casamento"
+            }
+          ]
+        }
+      ],
+      "searchTitle": "Mudança de Regime de Bens no Casamento | Braga Bitencourt",
+      "searchDescription": "A mudança de regime de bens após a celebração do casamento é um direito garantido pelo Código Civil Brasileiro (Art. 1.639, § 2º)."
+    },
+    {
+      "id": "12",
+      "slug": "testamento",
+      "title": "Testamento",
+      "category": "Sucessões",
+      "date": "Março de 2026",
+      "readingTime": "3 min de leitura",
+      "excerpt": "O testamento é a ferramenta mais eficiente do Direito das Sucessões para quem busca segurança e autonomia sobre seus bens. Trata-se de um documento jurídico pelo qual uma pessoa expressa sua última vo...",
+      "image": "/dev-server/src/assets/artigos/testamento-braga-bitencourt.webp",
+      "imageAlt": "Testamento Braga Bitencourt",
+      "seoTitle": "Testamento | Braga Bitencourt",
+      "seoDescription": "O testamento é a ferramenta mais eficiente do Direito das Sucessões para quem busca segurança e autonomia sobre seus bens.",
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "Testamento",
+          "description": "O testamento é a ferramenta mais eficiente do Direito das Sucessões para quem busca segurança e autonomia sobre seus bens.",
+          "url": "https://bragabitencourt.com/artigos/testamento",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://bragabitencourt.com/artigos/testamento"
+          },
+          "articleSection": "Sucessões",
+          "inLanguage": "pt-BR",
+          "author": {
+            "@type": "Person",
+            "@id": "https://bragabitencourt.com/#carlos-javet-braga-bitencourt",
+            "name": "Carlos Javét Braga Bitencourt",
+            "honorificPrefix": "Dr.",
+            "jobTitle": "Advogado fundador — OAB/MG 107.192",
+            "url": "https://bragabitencourt.com/perfil",
+            "worksFor": {
+              "@id": "https://bragabitencourt.com/#organizacao"
+            }
+          },
+          "publisher": {
+            "@id": "https://bragabitencourt.com/#organizacao"
+          },
+          "image": "https://bragabitencourt.com/dev-server/src/assets/artigos/testamento-braga-bitencourt.webp",
+          "datePublished": "2026-03",
+          "dateModified": "2026-03"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://bragabitencourt.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Artigos",
+              "item": "https://bragabitencourt.com/artigos"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Testamento",
+              "item": "https://bragabitencourt.com/artigos/testamento"
+            }
+          ]
+        }
+      ],
+      "searchTitle": "Testamento | Braga Bitencourt",
+      "searchDescription": "O testamento é a ferramenta mais eficiente do Direito das Sucessões para quem busca segurança e autonomia sobre seus bens."
+    },
+    {
+      "id": "13",
+      "slug": "apostila-de-haia-2026-apostilamento-de-documentos",
+      "title": "Apostila de Haia (2026) – Apostilamento de Documentos",
+      "category": "Internacional",
+      "date": "Março de 2026",
+      "readingTime": "3 min de leitura",
+      "excerpt": "Como Validar Documentos Internacionais com Segurança Jurídica...",
+      "image": "/dev-server/src/assets/artigos/apostila-haia-apostilamento-documentos-braga-bitencourt.webp",
+      "imageAlt": "Apostila de Haia (2026) – Apostilamento de Documentos Braga Bitencourt",
+      "seoTitle": "Apostila de Haia (2026) – Apostilamento de Documentos | Braga Bitencourt",
+      "seoDescription": "Como Validar Documentos Internacionais com Segurança Jurídica",
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "Apostila de Haia (2026) – Apostilamento de Documentos",
+          "description": "Como Validar Documentos Internacionais com Segurança Jurídica",
+          "url": "https://bragabitencourt.com/artigos/apostila-de-haia-2026-apostilamento-de-documentos",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://bragabitencourt.com/artigos/apostila-de-haia-2026-apostilamento-de-documentos"
+          },
+          "articleSection": "Internacional",
+          "inLanguage": "pt-BR",
+          "author": {
+            "@type": "Person",
+            "@id": "https://bragabitencourt.com/#carlos-javet-braga-bitencourt",
+            "name": "Carlos Javét Braga Bitencourt",
+            "honorificPrefix": "Dr.",
+            "jobTitle": "Advogado fundador — OAB/MG 107.192",
+            "url": "https://bragabitencourt.com/perfil",
+            "worksFor": {
+              "@id": "https://bragabitencourt.com/#organizacao"
+            }
+          },
+          "publisher": {
+            "@id": "https://bragabitencourt.com/#organizacao"
+          },
+          "image": "https://bragabitencourt.com/dev-server/src/assets/artigos/apostila-haia-apostilamento-documentos-braga-bitencourt.webp",
+          "datePublished": "2026-03",
+          "dateModified": "2026-03"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://bragabitencourt.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Artigos",
+              "item": "https://bragabitencourt.com/artigos"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Apostila de Haia (2026) – Apostilamento de Documentos",
+              "item": "https://bragabitencourt.com/artigos/apostila-de-haia-2026-apostilamento-de-documentos"
+            }
+          ]
+        }
+      ],
+      "searchTitle": "Apostila de Haia (2026) – Apostilamento de Documentos",
+      "searchDescription": "Como Validar Documentos Internacionais com Segurança Jurídica"
+    },
+    {
+      "id": "14",
+      "slug": "aquisicao-de-imoveis-e-bens-no-brasil-por-residentes-no-exterior",
+      "title": "Aquisição de Imóveis e Bens no Brasil por Residentes no Exterior",
+      "category": "Internacional",
+      "date": "Março de 2026",
+      "readingTime": "3 min de leitura",
+      "excerpt": "A aquisição de patrimônio no Brasil por brasileiros residentes no exterior ou cidadãos estrangeiros transcende a simples escolha de um imóvel. O cenário jurídico brasileiro apresenta peculiaridades qu...",
+      "image": "/dev-server/src/assets/artigos/aquisicao-imoveis-residentes-exterior-braga-bitencourt.webp",
+      "imageAlt": "Aquisição de Imóveis e Bens no Brasil por Residentes no Exterior Braga Bitencourt.",
+      "seoTitle": "Aquisição de Imóveis e Bens no Brasil por Residentes | Braga Bitencourt",
+      "seoDescription": "A aquisição de patrimônio no Brasil por brasileiros residentes no exterior ou cidadãos estrangeiros transcende a simples escolha de um imóvel.",
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "Aquisição de Imóveis e Bens no Brasil por Residentes no Exterior",
+          "description": "A aquisição de patrimônio no Brasil por brasileiros residentes no exterior ou cidadãos estrangeiros transcende a simples escolha de um imóvel.",
+          "url": "https://bragabitencourt.com/artigos/aquisicao-de-imoveis-e-bens-no-brasil-por-residentes-no-exterior",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://bragabitencourt.com/artigos/aquisicao-de-imoveis-e-bens-no-brasil-por-residentes-no-exterior"
+          },
+          "articleSection": "Internacional",
+          "inLanguage": "pt-BR",
+          "author": {
+            "@type": "Person",
+            "@id": "https://bragabitencourt.com/#carlos-javet-braga-bitencourt",
+            "name": "Carlos Javét Braga Bitencourt",
+            "honorificPrefix": "Dr.",
+            "jobTitle": "Advogado fundador — OAB/MG 107.192",
+            "url": "https://bragabitencourt.com/perfil",
+            "worksFor": {
+              "@id": "https://bragabitencourt.com/#organizacao"
+            }
+          },
+          "publisher": {
+            "@id": "https://bragabitencourt.com/#organizacao"
+          },
+          "image": "https://bragabitencourt.com/dev-server/src/assets/artigos/aquisicao-imoveis-residentes-exterior-braga-bitencourt.webp",
+          "datePublished": "2026-03",
+          "dateModified": "2026-03"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://bragabitencourt.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Artigos",
+              "item": "https://bragabitencourt.com/artigos"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Aquisição de Imóveis e Bens no Brasil por Residentes no Exterior",
+              "item": "https://bragabitencourt.com/artigos/aquisicao-de-imoveis-e-bens-no-brasil-por-residentes-no-exterior"
+            }
+          ]
+        }
+      ],
+      "searchTitle": "Aquisição de Imóveis e Bens no Brasil por Residentes",
+      "searchDescription": "A aquisição de patrimônio no Brasil por brasileiros residentes no exterior ou cidadãos estrangeiros transcende a simples escolha de um imóvel."
+    },
+    {
+      "id": "15",
+      "slug": "transcricao-de-casamento-estrangeiro-no-brasil-seguranca-validade-eficacia-e-obr",
+      "title": "Transcrição de Casamento Estrangeiro no Brasil",
+      "category": "Internacional",
+      "date": "Março de 2026",
+      "readingTime": "3 min de leitura",
+      "excerpt": "Muitos brasileiros que contraem matrimônio no exterior acreditam que o ato, por si só, já...",
+      "image": "/dev-server/src/assets/artigos/transcricao-casamento-estrangeiro-braga-bitencourt.webp",
+      "imageAlt": "Transcrição de Casamento Estrangeiro no Brasil Braga Bitencourt.",
+      "seoTitle": "Transcrição de Casamento Estrangeiro no Brasil | Braga Bitencourt",
+      "seoDescription": "Muitos brasileiros que contraem matrimônio no exterior acreditam que o ato, por si só, já",
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "Transcrição de Casamento Estrangeiro no Brasil",
+          "description": "Muitos brasileiros que contraem matrimônio no exterior acreditam que o ato, por si só, já",
+          "url": "https://bragabitencourt.com/artigos/transcricao-de-casamento-estrangeiro-no-brasil-seguranca-validade-eficacia-e-obr",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://bragabitencourt.com/artigos/transcricao-de-casamento-estrangeiro-no-brasil-seguranca-validade-eficacia-e-obr"
+          },
+          "articleSection": "Internacional",
+          "inLanguage": "pt-BR",
+          "author": {
+            "@type": "Person",
+            "@id": "https://bragabitencourt.com/#carlos-javet-braga-bitencourt",
+            "name": "Carlos Javét Braga Bitencourt",
+            "honorificPrefix": "Dr.",
+            "jobTitle": "Advogado fundador — OAB/MG 107.192",
+            "url": "https://bragabitencourt.com/perfil",
+            "worksFor": {
+              "@id": "https://bragabitencourt.com/#organizacao"
+            }
+          },
+          "publisher": {
+            "@id": "https://bragabitencourt.com/#organizacao"
+          },
+          "image": "https://bragabitencourt.com/dev-server/src/assets/artigos/transcricao-casamento-estrangeiro-braga-bitencourt.webp",
+          "datePublished": "2026-03",
+          "dateModified": "2026-03"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://bragabitencourt.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Artigos",
+              "item": "https://bragabitencourt.com/artigos"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Transcrição de Casamento Estrangeiro no Brasil",
+              "item": "https://bragabitencourt.com/artigos/transcricao-de-casamento-estrangeiro-no-brasil-seguranca-validade-eficacia-e-obr"
+            }
+          ]
+        }
+      ],
+      "searchTitle": "Transcrição de Casamento Estrangeiro no Brasil",
+      "searchDescription": "Muitos brasileiros que contraem matrimônio no exterior acreditam que o ato, por si só, já"
+    },
+    {
+      "id": "16",
+      "slug": "investigacao-de-paternidade-seguranca-juridica-e-a-protecao-do-patrimonio-geneti",
+      "title": "Investigação de Paternidade",
+      "category": "Família",
+      "date": "Março de 2026",
+      "readingTime": "3 min de leitura",
+      "excerpt": "O reconhecimento da paternidade transcende o laço afetivo; trata-se de um pilar fundamental do Direito de Família com reflexos imediatos no Direito Sucessório e na dignidade humana. Com quase duas déc...",
+      "image": "/dev-server/src/assets/artigos/investigacao-paternidade-braga-bitencourt.webp",
+      "imageAlt": "Investigação de Paternidade Braga Bitencourt Advogados",
+      "seoTitle": "Investigação de Paternidade | Braga Bitencourt",
+      "seoDescription": "O reconhecimento da paternidade transcende o laço afetivo; trata-se de um pilar fundamental do Direito de Família com reflexos imediatos no Direito…",
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "Investigação de Paternidade",
+          "description": "O reconhecimento da paternidade transcende o laço afetivo; trata-se de um pilar fundamental do Direito de Família com reflexos imediatos no Direito…",
+          "url": "https://bragabitencourt.com/artigos/investigacao-de-paternidade-seguranca-juridica-e-a-protecao-do-patrimonio-geneti",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://bragabitencourt.com/artigos/investigacao-de-paternidade-seguranca-juridica-e-a-protecao-do-patrimonio-geneti"
+          },
+          "articleSection": "Família",
+          "inLanguage": "pt-BR",
+          "author": {
+            "@type": "Person",
+            "@id": "https://bragabitencourt.com/#carlos-javet-braga-bitencourt",
+            "name": "Carlos Javét Braga Bitencourt",
+            "honorificPrefix": "Dr.",
+            "jobTitle": "Advogado fundador — OAB/MG 107.192",
+            "url": "https://bragabitencourt.com/perfil",
+            "worksFor": {
+              "@id": "https://bragabitencourt.com/#organizacao"
+            }
+          },
+          "publisher": {
+            "@id": "https://bragabitencourt.com/#organizacao"
+          },
+          "image": "https://bragabitencourt.com/dev-server/src/assets/artigos/investigacao-paternidade-braga-bitencourt.webp",
+          "datePublished": "2026-03",
+          "dateModified": "2026-03"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://bragabitencourt.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Artigos",
+              "item": "https://bragabitencourt.com/artigos"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Investigação de Paternidade",
+              "item": "https://bragabitencourt.com/artigos/investigacao-de-paternidade-seguranca-juridica-e-a-protecao-do-patrimonio-geneti"
+            }
+          ]
+        }
+      ],
+      "searchTitle": "Investigação de Paternidade | Braga Bitencourt",
+      "searchDescription": "O reconhecimento da paternidade transcende o laço afetivo; trata-se de um pilar fundamental do Direito de Família com reflexos imediatos no Direito…"
+    },
+    {
+      "id": "17",
+      "slug": "medida-protetiva-e-a-protecao-da-familia",
+      "title": "Medida Protetiva e a Proteção da Família",
+      "category": "Família",
+      "date": "Março de 2026",
+      "readingTime": "3 min de leitura",
+      "excerpt": "A segurança da família é o pilar de qualquer sociedade. Quando esse ambiente é ameaçado, o Direito oferece ferramentas urgentes e eficazes. A medida protetiva é uma ordem judicial desenhada para inter...",
+      "image": "/dev-server/src/assets/artigos/medida-protetiva-braga-bitencourt.webp",
+      "imageAlt": "Medida Protetiva Braga Bitencourt.",
+      "seoTitle": "Medida Protetiva e a Proteção da Família | Braga Bitencourt",
+      "seoDescription": "A segurança da família é o pilar de qualquer sociedade. Quando esse ambiente é ameaçado, o Direito oferece ferramentas urgentes e eficazes.",
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "Medida Protetiva e a Proteção da Família",
+          "description": "A segurança da família é o pilar de qualquer sociedade. Quando esse ambiente é ameaçado, o Direito oferece ferramentas urgentes e eficazes.",
+          "url": "https://bragabitencourt.com/artigos/medida-protetiva-e-a-protecao-da-familia",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://bragabitencourt.com/artigos/medida-protetiva-e-a-protecao-da-familia"
+          },
+          "articleSection": "Família",
+          "inLanguage": "pt-BR",
+          "author": {
+            "@type": "Person",
+            "@id": "https://bragabitencourt.com/#carlos-javet-braga-bitencourt",
+            "name": "Carlos Javét Braga Bitencourt",
+            "honorificPrefix": "Dr.",
+            "jobTitle": "Advogado fundador — OAB/MG 107.192",
+            "url": "https://bragabitencourt.com/perfil",
+            "worksFor": {
+              "@id": "https://bragabitencourt.com/#organizacao"
+            }
+          },
+          "publisher": {
+            "@id": "https://bragabitencourt.com/#organizacao"
+          },
+          "image": "https://bragabitencourt.com/dev-server/src/assets/artigos/medida-protetiva-braga-bitencourt.webp",
+          "datePublished": "2026-03",
+          "dateModified": "2026-03"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://bragabitencourt.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Artigos",
+              "item": "https://bragabitencourt.com/artigos"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Medida Protetiva e a Proteção da Família",
+              "item": "https://bragabitencourt.com/artigos/medida-protetiva-e-a-protecao-da-familia"
+            }
+          ]
+        }
+      ],
+      "searchTitle": "Medida Protetiva e a Proteção da Família | Braga Bitencourt",
+      "searchDescription": "A segurança da família é o pilar de qualquer sociedade. Quando esse ambiente é ameaçado, o Direito oferece ferramentas urgentes e eficazes."
+    },
+    {
+      "id": "18",
+      "slug": "guarda-compartilhada-o-equilibrio-necessario-para-o-bem-estar-dos-filhos",
+      "title": "Entenda mais sobre Guarda Compartilhada",
+      "category": "Família",
+      "date": "Março de 2026",
+      "readingTime": "3 min de leitura",
+      "excerpt": "A dissolução do vínculo conjugal traz consigo uma série de adaptações, e a definição da guarda dos filhos é, sem dúvida, o ponto mais sensível desse processo. No cenário jurídico atual, a guarda compa...",
+      "image": "/dev-server/src/assets/artigos/18.webp",
+      "imageAlt": "Entendimento sobre Guarda Compartilhada Braga Bitencourt",
+      "seoTitle": "Entenda mais sobre Guarda Compartilhada | Braga Bitencourt",
+      "seoDescription": "A dissolução do vínculo conjugal traz consigo uma série de adaptações, e a definição da guarda dos filhos é, sem dúvida, o ponto mais sensível desse…",
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "Entenda mais sobre Guarda Compartilhada",
+          "description": "A dissolução do vínculo conjugal traz consigo uma série de adaptações, e a definição da guarda dos filhos é, sem dúvida, o ponto mais sensível desse…",
+          "url": "https://bragabitencourt.com/artigos/guarda-compartilhada-o-equilibrio-necessario-para-o-bem-estar-dos-filhos",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://bragabitencourt.com/artigos/guarda-compartilhada-o-equilibrio-necessario-para-o-bem-estar-dos-filhos"
+          },
+          "articleSection": "Família",
+          "inLanguage": "pt-BR",
+          "author": {
+            "@type": "Person",
+            "@id": "https://bragabitencourt.com/#carlos-javet-braga-bitencourt",
+            "name": "Carlos Javét Braga Bitencourt",
+            "honorificPrefix": "Dr.",
+            "jobTitle": "Advogado fundador — OAB/MG 107.192",
+            "url": "https://bragabitencourt.com/perfil",
+            "worksFor": {
+              "@id": "https://bragabitencourt.com/#organizacao"
+            }
+          },
+          "publisher": {
+            "@id": "https://bragabitencourt.com/#organizacao"
+          },
+          "image": "https://bragabitencourt.com/dev-server/src/assets/artigos/18.webp",
+          "datePublished": "2026-03",
+          "dateModified": "2026-03"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://bragabitencourt.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Artigos",
+              "item": "https://bragabitencourt.com/artigos"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Entenda mais sobre Guarda Compartilhada",
+              "item": "https://bragabitencourt.com/artigos/guarda-compartilhada-o-equilibrio-necessario-para-o-bem-estar-dos-filhos"
+            }
+          ]
+        }
+      ],
+      "searchTitle": "Entenda mais sobre Guarda Compartilhada | Braga Bitencourt",
+      "searchDescription": "A dissolução do vínculo conjugal traz consigo uma série de adaptações, e a definição da guarda dos filhos é, sem dúvida, o ponto mais sensível desse…"
+    },
+    {
+      "id": "19",
+      "slug": "guia-de-autorizacao-de-viagem-internacional-para-menores-evite-riscos-no-embarqu",
+      "title": "Guia de Autorização de Viagem Internacional para Menores. Evite Riscos no Embarque",
+      "category": "Internacional",
+      "date": "Março de 2026",
+      "readingTime": "3 min de leitura",
+      "excerpt": "Fazer uma viagem a Paris , aos EUA , um intercâmbio em Londres ou visitar amigos em Portugal é sempre algo especial. No entanto, a burocracia da autorização de viagem internacional para menores pode i...",
+      "image": "/dev-server/src/assets/artigos/19.webp",
+      "imageAlt": "Entendimento sobre Entenda o que sua criança precisa para viajar internacionalmente quando os pais são divorciados. Braga Bitencourt.",
+      "seoTitle": "Guia de Autorização de Viagem Internacional para Menores | Braga Bitencourt",
+      "seoDescription": "Fazer uma viagem a Paris , aos EUA , um intercâmbio em Londres ou visitar amigos em Portugal é sempre algo especial.",
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "Guia de Autorização de Viagem Internacional para Menores. Evite Riscos no Embarque",
+          "description": "Fazer uma viagem a Paris , aos EUA , um intercâmbio em Londres ou visitar amigos em Portugal é sempre algo especial.",
+          "url": "https://bragabitencourt.com/artigos/guia-de-autorizacao-de-viagem-internacional-para-menores-evite-riscos-no-embarqu",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://bragabitencourt.com/artigos/guia-de-autorizacao-de-viagem-internacional-para-menores-evite-riscos-no-embarqu"
+          },
+          "articleSection": "Internacional",
+          "inLanguage": "pt-BR",
+          "author": {
+            "@type": "Person",
+            "@id": "https://bragabitencourt.com/#carlos-javet-braga-bitencourt",
+            "name": "Carlos Javét Braga Bitencourt",
+            "honorificPrefix": "Dr.",
+            "jobTitle": "Advogado fundador — OAB/MG 107.192",
+            "url": "https://bragabitencourt.com/perfil",
+            "worksFor": {
+              "@id": "https://bragabitencourt.com/#organizacao"
+            }
+          },
+          "publisher": {
+            "@id": "https://bragabitencourt.com/#organizacao"
+          },
+          "image": "https://bragabitencourt.com/dev-server/src/assets/artigos/19.webp",
+          "datePublished": "2026-03",
+          "dateModified": "2026-03"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://bragabitencourt.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Artigos",
+              "item": "https://bragabitencourt.com/artigos"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Guia de Autorização de Viagem Internacional para Menores. Evite Riscos no Embarque",
+              "item": "https://bragabitencourt.com/artigos/guia-de-autorizacao-de-viagem-internacional-para-menores-evite-riscos-no-embarqu"
+            }
+          ]
+        }
+      ],
+      "searchTitle": "Guia de Autorização de Viagem Internacional para Menores",
+      "searchDescription": "Fazer uma viagem a Paris , aos EUA , um intercâmbio em Londres ou visitar amigos em Portugal é sempre algo especial."
+    },
+    {
+      "id": "20",
+      "slug": "suprimento-de-consentimento-dos-pais-para-emissao-de-passaporte-o-que-fazer-quan",
+      "title": "Suprimento de Consentimento dos pais para emissão de Passaporte: O que fazer quando um dos pais recusa a assinatura?",
+      "category": "Internacional",
+      "date": "Março de 2026",
+      "readingTime": "3 min de leitura",
+      "excerpt": "Viajar com filhos para o exterior ou mudar de domicílio internacional é um projeto de vida que, muitas vezes, esbarra em um obstáculo burocrático e emocional: a falta de concordância de um dos genitor...",
+      "image": "/dev-server/src/assets/artigos/20.webp",
+      "imageAlt": "Suprimento de Consentimento dos pais para emissão de Passaporte: O que fazer quando um dos pais recusa a assinatura? Braga Bitencourt Advogados.",
+      "seoTitle": "Suprimento de Consentimento dos pais para emissão | Braga Bitencourt",
+      "seoDescription": "Viajar com filhos para o exterior ou mudar de domicílio internacional é um projeto de vida que, muitas vezes, esbarra em um obstáculo burocrático e…",
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "Suprimento de Consentimento dos pais para emissão de Passaporte: O que fazer quando um dos pais recusa a assinatura?",
+          "description": "Viajar com filhos para o exterior ou mudar de domicílio internacional é um projeto de vida que, muitas vezes, esbarra em um obstáculo burocrático e…",
+          "url": "https://bragabitencourt.com/artigos/suprimento-de-consentimento-dos-pais-para-emissao-de-passaporte-o-que-fazer-quan",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://bragabitencourt.com/artigos/suprimento-de-consentimento-dos-pais-para-emissao-de-passaporte-o-que-fazer-quan"
+          },
+          "articleSection": "Internacional",
+          "inLanguage": "pt-BR",
+          "author": {
+            "@type": "Person",
+            "@id": "https://bragabitencourt.com/#carlos-javet-braga-bitencourt",
+            "name": "Carlos Javét Braga Bitencourt",
+            "honorificPrefix": "Dr.",
+            "jobTitle": "Advogado fundador — OAB/MG 107.192",
+            "url": "https://bragabitencourt.com/perfil",
+            "worksFor": {
+              "@id": "https://bragabitencourt.com/#organizacao"
+            }
+          },
+          "publisher": {
+            "@id": "https://bragabitencourt.com/#organizacao"
+          },
+          "image": "https://bragabitencourt.com/dev-server/src/assets/artigos/20.webp",
+          "datePublished": "2026-03",
+          "dateModified": "2026-03"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://bragabitencourt.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Artigos",
+              "item": "https://bragabitencourt.com/artigos"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Suprimento de Consentimento dos pais para emissão de Passaporte: O que fazer quando um dos pais recusa a assinatura?",
+              "item": "https://bragabitencourt.com/artigos/suprimento-de-consentimento-dos-pais-para-emissao-de-passaporte-o-que-fazer-quan"
+            }
+          ]
+        }
+      ],
+      "searchTitle": "Suprimento de Consentimento para Passaporte de Menor",
+      "searchDescription": "Viajar com filhos para o exterior ou mudar de domicílio internacional é um projeto de vida que, muitas vezes, esbarra em um obstáculo burocrático e…"
+    },
+    {
+      "id": "21",
+      "slug": "pensao-alimenticia-seguranca-e-equilibrio-com-a-braga-bitencourt-advogados",
+      "title": "Pensão Alimentícia",
+      "category": "Família",
+      "date": "Março de 2026",
+      "readingTime": "3 min de leitura",
+      "excerpt": "A manutenção da subsistência e da dignidade de quem depende de auxílio financeiro é um dos pilares do Direito de Família. No escritório Braga Bitencourt Advogados, com quase duas décadas de atuação, c...",
+      "image": "/dev-server/src/assets/artigos/pensao-alimenticia-seguranca-equilibrio-braga-bitencourt.webp",
+      "imageAlt": "Pensão Alimentcícia Braga Bitencourt Advogados.",
+      "seoTitle": "Pensão Alimentícia | Braga Bitencourt",
+      "seoDescription": "A manutenção da subsistência e da dignidade de quem depende de auxílio financeiro é um dos pilares do Direito de Família.",
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "Pensão Alimentícia",
+          "description": "A manutenção da subsistência e da dignidade de quem depende de auxílio financeiro é um dos pilares do Direito de Família.",
+          "url": "https://bragabitencourt.com/artigos/pensao-alimenticia-seguranca-e-equilibrio-com-a-braga-bitencourt-advogados",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://bragabitencourt.com/artigos/pensao-alimenticia-seguranca-e-equilibrio-com-a-braga-bitencourt-advogados"
+          },
+          "articleSection": "Família",
+          "inLanguage": "pt-BR",
+          "author": {
+            "@type": "Person",
+            "@id": "https://bragabitencourt.com/#carlos-javet-braga-bitencourt",
+            "name": "Carlos Javét Braga Bitencourt",
+            "honorificPrefix": "Dr.",
+            "jobTitle": "Advogado fundador — OAB/MG 107.192",
+            "url": "https://bragabitencourt.com/perfil",
+            "worksFor": {
+              "@id": "https://bragabitencourt.com/#organizacao"
+            }
+          },
+          "publisher": {
+            "@id": "https://bragabitencourt.com/#organizacao"
+          },
+          "image": "https://bragabitencourt.com/dev-server/src/assets/artigos/pensao-alimenticia-seguranca-equilibrio-braga-bitencourt.webp",
+          "datePublished": "2026-03",
+          "dateModified": "2026-03"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://bragabitencourt.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Artigos",
+              "item": "https://bragabitencourt.com/artigos"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Pensão Alimentícia",
+              "item": "https://bragabitencourt.com/artigos/pensao-alimenticia-seguranca-e-equilibrio-com-a-braga-bitencourt-advogados"
+            }
+          ]
+        }
+      ],
+      "searchTitle": "Pensão Alimentícia | Braga Bitencourt",
+      "searchDescription": "A manutenção da subsistência e da dignidade de quem depende de auxílio financeiro é um dos pilares do Direito de Família."
+    },
+    {
+      "id": "22",
+      "slug": "tipo-de-regime-de-bens-de-casamento-no-brasil",
+      "title": "Tipo de Regime de Bens de Casamento no Brasil",
+      "category": "Família",
+      "date": "Março de 2026",
+      "readingTime": "3 min de leitura",
+      "excerpt": "No Brasil, a escolha do regime de bens define como o patrimônio do casal será administrado e partilhado. Existem quatro modelos principais previstos no Código Civil, e a escolha errada pode gerar surp...",
+      "image": "/dev-server/src/assets/artigos/tipos-regime-bens-casamento-braga-bitencourt.webp",
+      "imageAlt": "Tipos de regime de bens de casamento no Brasil Braga Bitencourt Advogados.",
+      "seoTitle": "Tipo de Regime de Bens de Casamento no Brasil | Braga Bitencourt",
+      "seoDescription": "No Brasil, a escolha do regime de bens define como o patrimônio do casal será administrado e partilhado.",
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "Tipo de Regime de Bens de Casamento no Brasil",
+          "description": "No Brasil, a escolha do regime de bens define como o patrimônio do casal será administrado e partilhado.",
+          "url": "https://bragabitencourt.com/artigos/tipo-de-regime-de-bens-de-casamento-no-brasil",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://bragabitencourt.com/artigos/tipo-de-regime-de-bens-de-casamento-no-brasil"
+          },
+          "articleSection": "Família",
+          "inLanguage": "pt-BR",
+          "author": {
+            "@type": "Person",
+            "@id": "https://bragabitencourt.com/#carlos-javet-braga-bitencourt",
+            "name": "Carlos Javét Braga Bitencourt",
+            "honorificPrefix": "Dr.",
+            "jobTitle": "Advogado fundador — OAB/MG 107.192",
+            "url": "https://bragabitencourt.com/perfil",
+            "worksFor": {
+              "@id": "https://bragabitencourt.com/#organizacao"
+            }
+          },
+          "publisher": {
+            "@id": "https://bragabitencourt.com/#organizacao"
+          },
+          "image": "https://bragabitencourt.com/dev-server/src/assets/artigos/tipos-regime-bens-casamento-braga-bitencourt.webp",
+          "datePublished": "2026-03",
+          "dateModified": "2026-03"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://bragabitencourt.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Artigos",
+              "item": "https://bragabitencourt.com/artigos"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Tipo de Regime de Bens de Casamento no Brasil",
+              "item": "https://bragabitencourt.com/artigos/tipo-de-regime-de-bens-de-casamento-no-brasil"
+            }
+          ]
+        }
+      ],
+      "searchTitle": "Tipo de Regime de Bens de Casamento no Brasil",
+      "searchDescription": "No Brasil, a escolha do regime de bens define como o patrimônio do casal será administrado e partilhado."
+    },
+    {
+      "id": "23",
+      "slug": "inventario-judicial-seguranca-e-estrategia-na-transmissao-do-patrimonio-familiar",
+      "title": "Inventário Judicial",
+      "category": "Sucessões",
+      "date": "Março de 2026",
+      "readingTime": "3 min de leitura",
+      "excerpt": "A perda de um ente querido traz consigo, além do luto, a necessidade imediata de organizar a sucessão de bens. No cenário jurídico brasileiro, o Inventário Judicial surge como caminho indispensável pa...",
+      "image": "/dev-server/src/assets/artigos/inventario-judicial-braga-bitencourt.webp",
+      "imageAlt": "Inventário Judicial Braga Bitencourt Advogados.",
+      "seoTitle": "Inventário Judicial | Braga Bitencourt",
+      "seoDescription": "A perda de um ente querido traz consigo, além do luto, a necessidade imediata de organizar a sucessão de bens.",
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "Inventário Judicial",
+          "description": "A perda de um ente querido traz consigo, além do luto, a necessidade imediata de organizar a sucessão de bens.",
+          "url": "https://bragabitencourt.com/artigos/inventario-judicial-seguranca-e-estrategia-na-transmissao-do-patrimonio-familiar",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://bragabitencourt.com/artigos/inventario-judicial-seguranca-e-estrategia-na-transmissao-do-patrimonio-familiar"
+          },
+          "articleSection": "Sucessões",
+          "inLanguage": "pt-BR",
+          "author": {
+            "@type": "Person",
+            "@id": "https://bragabitencourt.com/#carlos-javet-braga-bitencourt",
+            "name": "Carlos Javét Braga Bitencourt",
+            "honorificPrefix": "Dr.",
+            "jobTitle": "Advogado fundador — OAB/MG 107.192",
+            "url": "https://bragabitencourt.com/perfil",
+            "worksFor": {
+              "@id": "https://bragabitencourt.com/#organizacao"
+            }
+          },
+          "publisher": {
+            "@id": "https://bragabitencourt.com/#organizacao"
+          },
+          "image": "https://bragabitencourt.com/dev-server/src/assets/artigos/inventario-judicial-braga-bitencourt.webp",
+          "datePublished": "2026-03",
+          "dateModified": "2026-03"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://bragabitencourt.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Artigos",
+              "item": "https://bragabitencourt.com/artigos"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Inventário Judicial",
+              "item": "https://bragabitencourt.com/artigos/inventario-judicial-seguranca-e-estrategia-na-transmissao-do-patrimonio-familiar"
+            }
+          ]
+        }
+      ],
+      "searchTitle": "Inventário Judicial | Braga Bitencourt",
+      "searchDescription": "A perda de um ente querido traz consigo, além do luto, a necessidade imediata de organizar a sucessão de bens."
+    },
+    {
+      "id": "24",
+      "slug": "curatela",
+      "title": "Curatela",
+      "category": "Família",
+      "date": "Março de 2026",
+      "readingTime": "3 min de leitura",
+      "excerpt": "Na vida, imprevistos podem surgir, e a capacidade de tomar decisões importantes pode ser afetada. Nesses momentos delicados, a curatela surge como um instrumento jurídico fundamental para proteger os ...",
+      "image": "/dev-server/src/assets/artigos/curatela-braga-bitencourt-atualizada.webp",
+      "imageAlt": "Curatela Braga Bitencourt Advogados.",
+      "seoTitle": "Curatela | Braga Bitencourt",
+      "seoDescription": "Na vida, imprevistos podem surgir, e a capacidade de tomar decisões importantes pode ser afetada.",
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "Curatela",
+          "description": "Na vida, imprevistos podem surgir, e a capacidade de tomar decisões importantes pode ser afetada.",
+          "url": "https://bragabitencourt.com/artigos/curatela",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://bragabitencourt.com/artigos/curatela"
+          },
+          "articleSection": "Família",
+          "inLanguage": "pt-BR",
+          "author": {
+            "@type": "Person",
+            "@id": "https://bragabitencourt.com/#carlos-javet-braga-bitencourt",
+            "name": "Carlos Javét Braga Bitencourt",
+            "honorificPrefix": "Dr.",
+            "jobTitle": "Advogado fundador — OAB/MG 107.192",
+            "url": "https://bragabitencourt.com/perfil",
+            "worksFor": {
+              "@id": "https://bragabitencourt.com/#organizacao"
+            }
+          },
+          "publisher": {
+            "@id": "https://bragabitencourt.com/#organizacao"
+          },
+          "image": "https://bragabitencourt.com/dev-server/src/assets/artigos/curatela-braga-bitencourt-atualizada.webp",
+          "datePublished": "2026-03",
+          "dateModified": "2026-03"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://bragabitencourt.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Artigos",
+              "item": "https://bragabitencourt.com/artigos"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Curatela",
+              "item": "https://bragabitencourt.com/artigos/curatela"
+            }
+          ]
+        }
+      ],
+      "searchTitle": "Curatela | Braga Bitencourt",
+      "searchDescription": "Na vida, imprevistos podem surgir, e a capacidade de tomar decisões importantes pode ser afetada."
+    },
+    {
+      "id": "25",
+      "slug": "personalizacao-do-regime-de-bens-de-casamento-a-estrategia-alem-do-obvio",
+      "title": "Personalização do Regime de Bens de Casamento",
+      "category": "Família",
+      "date": "Março de 2026",
+      "readingTime": "3 min de leitura",
+      "excerpt": "Muitos casais acreditam que ao escolher o regime de bens estão limitados às opções padrão do Código Civil. No entanto, o Direito de Família moderno permite a personalização do regime de casamento, um ...",
+      "image": "/dev-server/src/assets/artigos/personalizacao-regime-bens-braga-bitencourt.webp",
+      "imageAlt": "Personalização de Regime de Bens de Casamento Braga Bitencourt Advogados.",
+      "seoTitle": "Personalização do Regime de Bens de Casamento | Braga Bitencourt",
+      "seoDescription": "Muitos casais acreditam que ao escolher o regime de bens estão limitados às opções padrão do Código Civil.",
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "Personalização do Regime de Bens de Casamento",
+          "description": "Muitos casais acreditam que ao escolher o regime de bens estão limitados às opções padrão do Código Civil.",
+          "url": "https://bragabitencourt.com/artigos/personalizacao-do-regime-de-bens-de-casamento-a-estrategia-alem-do-obvio",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://bragabitencourt.com/artigos/personalizacao-do-regime-de-bens-de-casamento-a-estrategia-alem-do-obvio"
+          },
+          "articleSection": "Família",
+          "inLanguage": "pt-BR",
+          "author": {
+            "@type": "Person",
+            "@id": "https://bragabitencourt.com/#carlos-javet-braga-bitencourt",
+            "name": "Carlos Javét Braga Bitencourt",
+            "honorificPrefix": "Dr.",
+            "jobTitle": "Advogado fundador — OAB/MG 107.192",
+            "url": "https://bragabitencourt.com/perfil",
+            "worksFor": {
+              "@id": "https://bragabitencourt.com/#organizacao"
+            }
+          },
+          "publisher": {
+            "@id": "https://bragabitencourt.com/#organizacao"
+          },
+          "image": "https://bragabitencourt.com/dev-server/src/assets/artigos/personalizacao-regime-bens-braga-bitencourt.webp",
+          "datePublished": "2026-03",
+          "dateModified": "2026-03"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://bragabitencourt.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Artigos",
+              "item": "https://bragabitencourt.com/artigos"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Personalização do Regime de Bens de Casamento",
+              "item": "https://bragabitencourt.com/artigos/personalizacao-do-regime-de-bens-de-casamento-a-estrategia-alem-do-obvio"
+            }
+          ]
+        }
+      ],
+      "searchTitle": "Personalização do Regime de Bens de Casamento",
+      "searchDescription": "Muitos casais acreditam que ao escolher o regime de bens estão limitados às opções padrão do Código Civil."
+    },
+    {
+      "id": "26",
+      "slug": "direito-de-convivencia-a-estruturacao-do-convivio-familiar-com-a-braga-bitencour",
+      "title": "Direito de Convivência",
+      "category": "Família",
+      "date": "Março de 2026",
+      "readingTime": "3 min de leitura",
+      "excerpt": "Manter os laços afetivos após a dissolução de uma união é um direito fundamental da criança e do adolescente, bem como um dever dos pais. Com quase duas décadas de atuação, o escritório Braga Bitencou...",
+      "image": "/dev-server/src/assets/artigos/direito-convivencia-braga-bitencourt.webp",
+      "imageAlt": "Direito de convivência Braga Bitencourt Advogados.",
+      "seoTitle": "Direito de Convivência | Braga Bitencourt",
+      "seoDescription": "Manter os laços afetivos após a dissolução de uma união é um direito fundamental da criança e do adolescente, bem como um dever dos pais.",
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "Direito de Convivência",
+          "description": "Manter os laços afetivos após a dissolução de uma união é um direito fundamental da criança e do adolescente, bem como um dever dos pais.",
+          "url": "https://bragabitencourt.com/artigos/direito-de-convivencia-a-estruturacao-do-convivio-familiar-com-a-braga-bitencour",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://bragabitencourt.com/artigos/direito-de-convivencia-a-estruturacao-do-convivio-familiar-com-a-braga-bitencour"
+          },
+          "articleSection": "Família",
+          "inLanguage": "pt-BR",
+          "author": {
+            "@type": "Person",
+            "@id": "https://bragabitencourt.com/#carlos-javet-braga-bitencourt",
+            "name": "Carlos Javét Braga Bitencourt",
+            "honorificPrefix": "Dr.",
+            "jobTitle": "Advogado fundador — OAB/MG 107.192",
+            "url": "https://bragabitencourt.com/perfil",
+            "worksFor": {
+              "@id": "https://bragabitencourt.com/#organizacao"
+            }
+          },
+          "publisher": {
+            "@id": "https://bragabitencourt.com/#organizacao"
+          },
+          "image": "https://bragabitencourt.com/dev-server/src/assets/artigos/direito-convivencia-braga-bitencourt.webp",
+          "datePublished": "2026-03",
+          "dateModified": "2026-03"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://bragabitencourt.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Artigos",
+              "item": "https://bragabitencourt.com/artigos"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Direito de Convivência",
+              "item": "https://bragabitencourt.com/artigos/direito-de-convivencia-a-estruturacao-do-convivio-familiar-com-a-braga-bitencour"
+            }
+          ]
+        }
+      ],
+      "searchTitle": "Direito de Convivência | Braga Bitencourt",
+      "searchDescription": "Manter os laços afetivos após a dissolução de uma união é um direito fundamental da criança e do adolescente, bem como um dever dos pais."
+    },
+    {
+      "id": "27",
+      "slug": "mudanca-de-domicilio-de-menor-nacional-ou-internacional-aspectos-legais-e-o-pode",
+      "title": "Mudança de Domicílio de Menor (nacional ou internacional)",
+      "category": "Internacional",
+      "date": "Março de 2026",
+      "readingTime": "3 min de leitura",
+      "excerpt": "A transferência de residência de um filho menor para outra cidade ou país não é uma decisão unilateral. Quando os pais não residem sob o mesmo teto ou não há consenso, a mudança deixa de ser uma escol...",
+      "image": "/dev-server/src/assets/artigos/mudanca-domicilio-menor-braga-bitencourt-atualizada.webp",
+      "imageAlt": "Mudança de domicílio de menor Braga Bitencourt Advogados.",
+      "seoTitle": "Mudança de Domicílio de Menor (nacional ou internacional) | Braga Bitencourt",
+      "seoDescription": "A transferência de residência de um filho menor para outra cidade ou país não é uma decisão unilateral.",
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "Mudança de Domicílio de Menor (nacional ou internacional)",
+          "description": "A transferência de residência de um filho menor para outra cidade ou país não é uma decisão unilateral.",
+          "url": "https://bragabitencourt.com/artigos/mudanca-de-domicilio-de-menor-nacional-ou-internacional-aspectos-legais-e-o-pode",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://bragabitencourt.com/artigos/mudanca-de-domicilio-de-menor-nacional-ou-internacional-aspectos-legais-e-o-pode"
+          },
+          "articleSection": "Internacional",
+          "inLanguage": "pt-BR",
+          "author": {
+            "@type": "Person",
+            "@id": "https://bragabitencourt.com/#carlos-javet-braga-bitencourt",
+            "name": "Carlos Javét Braga Bitencourt",
+            "honorificPrefix": "Dr.",
+            "jobTitle": "Advogado fundador — OAB/MG 107.192",
+            "url": "https://bragabitencourt.com/perfil",
+            "worksFor": {
+              "@id": "https://bragabitencourt.com/#organizacao"
+            }
+          },
+          "publisher": {
+            "@id": "https://bragabitencourt.com/#organizacao"
+          },
+          "image": "https://bragabitencourt.com/dev-server/src/assets/artigos/mudanca-domicilio-menor-braga-bitencourt-atualizada.webp",
+          "datePublished": "2026-03",
+          "dateModified": "2026-03"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://bragabitencourt.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Artigos",
+              "item": "https://bragabitencourt.com/artigos"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Mudança de Domicílio de Menor (nacional ou internacional)",
+              "item": "https://bragabitencourt.com/artigos/mudanca-de-domicilio-de-menor-nacional-ou-internacional-aspectos-legais-e-o-pode"
+            }
+          ]
+        }
+      ],
+      "searchTitle": "Mudança de Domicílio de Menor (nacional ou internacional)",
+      "searchDescription": "A transferência de residência de um filho menor para outra cidade ou país não é uma decisão unilateral."
+    },
+    {
+      "id": "28",
+      "slug": "pacto-antenupcial-a-seguranca-juridica-que-o-seu-futuro-exige",
+      "title": "Pacto Antenupcial",
+      "category": "Família",
+      "date": "Março de 2026",
+      "readingTime": "3 min de leitura",
+      "excerpt": "Muitos casais acreditam que o planejamento de um casamento se resume aos preparativos da festa e da cerimônia. No entanto, a base mais sólida e consciente de uma união reside na clareza das decisões p...",
+      "image": "/dev-server/src/assets/artigos/pacto-antinupcial-braga-bitencourt.webp",
+      "imageAlt": "Execução de Pacto Antinupcial Braga Bitencourt Advogados",
+      "seoTitle": "Pacto Antenupcial | Braga Bitencourt",
+      "seoDescription": "Muitos casais acreditam que o planejamento de um casamento se resume aos preparativos da festa e da cerimônia.",
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "Pacto Antenupcial",
+          "description": "Muitos casais acreditam que o planejamento de um casamento se resume aos preparativos da festa e da cerimônia.",
+          "url": "https://bragabitencourt.com/artigos/pacto-antenupcial-a-seguranca-juridica-que-o-seu-futuro-exige",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://bragabitencourt.com/artigos/pacto-antenupcial-a-seguranca-juridica-que-o-seu-futuro-exige"
+          },
+          "articleSection": "Família",
+          "inLanguage": "pt-BR",
+          "author": {
+            "@type": "Person",
+            "@id": "https://bragabitencourt.com/#carlos-javet-braga-bitencourt",
+            "name": "Carlos Javét Braga Bitencourt",
+            "honorificPrefix": "Dr.",
+            "jobTitle": "Advogado fundador — OAB/MG 107.192",
+            "url": "https://bragabitencourt.com/perfil",
+            "worksFor": {
+              "@id": "https://bragabitencourt.com/#organizacao"
+            }
+          },
+          "publisher": {
+            "@id": "https://bragabitencourt.com/#organizacao"
+          },
+          "image": "https://bragabitencourt.com/dev-server/src/assets/artigos/pacto-antinupcial-braga-bitencourt.webp",
+          "datePublished": "2026-03",
+          "dateModified": "2026-03"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://bragabitencourt.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Artigos",
+              "item": "https://bragabitencourt.com/artigos"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Pacto Antenupcial",
+              "item": "https://bragabitencourt.com/artigos/pacto-antenupcial-a-seguranca-juridica-que-o-seu-futuro-exige"
+            }
+          ]
+        }
+      ],
+      "searchTitle": "Pacto Antenupcial | Braga Bitencourt",
+      "searchDescription": "Muitos casais acreditam que o planejamento de um casamento se resume aos preparativos da festa e da cerimônia."
+    },
+    {
+      "id": "29",
+      "slug": "as-duas-consequencias-para-quem-nao-paga-pensao-alimenticia",
+      "title": "AS DUAS CONSEQUÊNCIAS PARA QUEM NÃO PAGA PENSÃO ALIMENTÍCIA",
+      "category": "Família",
+      "date": "Março de 2026",
+      "readingTime": "3 min de leitura",
+      "excerpt": "O descumprimento do dever alimentar não é apenas uma falha moral; é um ato com consequências jurídicas severas. No Direito de Família, existem dois caminhos principais para a cobrança, e a escolha dep...",
+      "image": "/dev-server/src/assets/artigos/duas-consequencias-nao-paga-pensao-braga-bitencourt-atualizada.webp",
+      "imageAlt": "As duas consequências para quem não paga pensão Braga Bitencourt Advogados.",
+      "seoTitle": "AS DUAS CONSEQUÊNCIAS PARA QUEM NÃO PAGA PENSÃO ALIMENTÍCIA | Braga Bitencourt",
+      "seoDescription": "O descumprimento do dever alimentar não é apenas uma falha moral; é um ato com consequências jurídicas severas.",
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "AS DUAS CONSEQUÊNCIAS PARA QUEM NÃO PAGA PENSÃO ALIMENTÍCIA",
+          "description": "O descumprimento do dever alimentar não é apenas uma falha moral; é um ato com consequências jurídicas severas.",
+          "url": "https://bragabitencourt.com/artigos/as-duas-consequencias-para-quem-nao-paga-pensao-alimenticia",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://bragabitencourt.com/artigos/as-duas-consequencias-para-quem-nao-paga-pensao-alimenticia"
+          },
+          "articleSection": "Família",
+          "inLanguage": "pt-BR",
+          "author": {
+            "@type": "Person",
+            "@id": "https://bragabitencourt.com/#carlos-javet-braga-bitencourt",
+            "name": "Carlos Javét Braga Bitencourt",
+            "honorificPrefix": "Dr.",
+            "jobTitle": "Advogado fundador — OAB/MG 107.192",
+            "url": "https://bragabitencourt.com/perfil",
+            "worksFor": {
+              "@id": "https://bragabitencourt.com/#organizacao"
+            }
+          },
+          "publisher": {
+            "@id": "https://bragabitencourt.com/#organizacao"
+          },
+          "image": "https://bragabitencourt.com/dev-server/src/assets/artigos/duas-consequencias-nao-paga-pensao-braga-bitencourt-atualizada.webp",
+          "datePublished": "2026-03",
+          "dateModified": "2026-03"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://bragabitencourt.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Artigos",
+              "item": "https://bragabitencourt.com/artigos"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "AS DUAS CONSEQUÊNCIAS PARA QUEM NÃO PAGA PENSÃO ALIMENTÍCIA",
+              "item": "https://bragabitencourt.com/artigos/as-duas-consequencias-para-quem-nao-paga-pensao-alimenticia"
+            }
+          ]
+        }
+      ],
+      "searchTitle": "As duas consequências para quem não paga pensão alimentícia",
+      "searchDescription": "O descumprimento do dever alimentar não é apenas uma falha moral; é um ato com consequências jurídicas severas."
+    },
+    {
+      "id": "30",
+      "slug": "divorcio-judicial-estrategia-e-seguranca-em-casos-complexos",
+      "title": "DIVÓRCIO JUDICIAL",
+      "category": "Família",
+      "date": "Março de 2026",
+      "readingTime": "3 min de leitura",
+      "excerpt": "Quando o consenso não é possível ou envolve patrimônio e filhos, o divórcio deixa de ser uma formalidade e se torna uma disputa estratégica. Nestes casos é necessário que o processo seja conduzido de ...",
+      "image": "/dev-server/src/assets/artigos/divorcio-judicial-braga-bitencourt.webp",
+      "imageAlt": "Divórcio Judicial Braga Bitencourt Advogados",
+      "seoTitle": "DIVÓRCIO JUDICIAL | Braga Bitencourt",
+      "seoDescription": "Quando o consenso não é possível ou envolve patrimônio e filhos, o divórcio deixa de ser uma formalidade e se torna uma disputa estratégica.",
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "DIVÓRCIO JUDICIAL",
+          "description": "Quando o consenso não é possível ou envolve patrimônio e filhos, o divórcio deixa de ser uma formalidade e se torna uma disputa estratégica.",
+          "url": "https://bragabitencourt.com/artigos/divorcio-judicial-estrategia-e-seguranca-em-casos-complexos",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://bragabitencourt.com/artigos/divorcio-judicial-estrategia-e-seguranca-em-casos-complexos"
+          },
+          "articleSection": "Família",
+          "inLanguage": "pt-BR",
+          "author": {
+            "@type": "Person",
+            "@id": "https://bragabitencourt.com/#carlos-javet-braga-bitencourt",
+            "name": "Carlos Javét Braga Bitencourt",
+            "honorificPrefix": "Dr.",
+            "jobTitle": "Advogado fundador — OAB/MG 107.192",
+            "url": "https://bragabitencourt.com/perfil",
+            "worksFor": {
+              "@id": "https://bragabitencourt.com/#organizacao"
+            }
+          },
+          "publisher": {
+            "@id": "https://bragabitencourt.com/#organizacao"
+          },
+          "image": "https://bragabitencourt.com/dev-server/src/assets/artigos/divorcio-judicial-braga-bitencourt.webp",
+          "datePublished": "2026-03",
+          "dateModified": "2026-03"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://bragabitencourt.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Artigos",
+              "item": "https://bragabitencourt.com/artigos"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "DIVÓRCIO JUDICIAL",
+              "item": "https://bragabitencourt.com/artigos/divorcio-judicial-estrategia-e-seguranca-em-casos-complexos"
+            }
+          ]
+        }
+      ],
+      "searchTitle": "Divórcio judicial | Braga Bitencourt",
+      "searchDescription": "Quando o consenso não é possível ou envolve patrimônio e filhos, o divórcio deixa de ser uma formalidade e se torna uma disputa estratégica."
+    },
+    {
+      "id": "31",
+      "slug": "execucao-de-pensao-alimenticia-como-garantir-o-recebimento",
+      "title": "EXECUÇÃO DE PENSÃO ALIMENTÍCIA: COMO GARANTIR O RECEBIMENTO?",
+      "category": "Família",
+      "date": "Março de 2026",
+      "readingTime": "3 min de leitura",
+      "excerpt": "Quando uma decisão judicial ou acordo de alimentos não é cumprido, a lei oferece mecanismos rigorosos para garantir a subsistência de quem precisa. A execução de pensão alimentícia é o caminho para tr...",
+      "image": "/dev-server/src/assets/artigos/execucao-pensao-braga-bitencourt.webp",
+      "imageAlt": "Execução de Pensão Alimentícia Braga Bitencourt Advogados",
+      "seoTitle": "EXECUÇÃO DE PENSÃO ALIMENTÍCIA: COMO GARANTIR O RECEBIMENTO? | Braga Bitencourt",
+      "seoDescription": "Quando uma decisão judicial ou acordo de alimentos não é cumprido, a lei oferece mecanismos rigorosos para garantir a subsistência de quem precisa.",
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "EXECUÇÃO DE PENSÃO ALIMENTÍCIA: COMO GARANTIR O RECEBIMENTO?",
+          "description": "Quando uma decisão judicial ou acordo de alimentos não é cumprido, a lei oferece mecanismos rigorosos para garantir a subsistência de quem precisa.",
+          "url": "https://bragabitencourt.com/artigos/execucao-de-pensao-alimenticia-como-garantir-o-recebimento",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://bragabitencourt.com/artigos/execucao-de-pensao-alimenticia-como-garantir-o-recebimento"
+          },
+          "articleSection": "Família",
+          "inLanguage": "pt-BR",
+          "author": {
+            "@type": "Person",
+            "@id": "https://bragabitencourt.com/#carlos-javet-braga-bitencourt",
+            "name": "Carlos Javét Braga Bitencourt",
+            "honorificPrefix": "Dr.",
+            "jobTitle": "Advogado fundador — OAB/MG 107.192",
+            "url": "https://bragabitencourt.com/perfil",
+            "worksFor": {
+              "@id": "https://bragabitencourt.com/#organizacao"
+            }
+          },
+          "publisher": {
+            "@id": "https://bragabitencourt.com/#organizacao"
+          },
+          "image": "https://bragabitencourt.com/dev-server/src/assets/artigos/execucao-pensao-braga-bitencourt.webp",
+          "datePublished": "2026-03",
+          "dateModified": "2026-03"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://bragabitencourt.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Artigos",
+              "item": "https://bragabitencourt.com/artigos"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "EXECUÇÃO DE PENSÃO ALIMENTÍCIA: COMO GARANTIR O RECEBIMENTO?",
+              "item": "https://bragabitencourt.com/artigos/execucao-de-pensao-alimenticia-como-garantir-o-recebimento"
+            }
+          ]
+        }
+      ],
+      "searchTitle": "Execução de pensão alimentícia: como garantir o recebimento?",
+      "searchDescription": "Quando uma decisão judicial ou acordo de alimentos não é cumprido, a lei oferece mecanismos rigorosos para garantir a subsistência de quem precisa."
+    },
+    {
+      "id": "32",
+      "slug": "exoneracao-de-pensao-alimenticia",
+      "title": "EXONERAÇÃO DE PENSÃO ALIMENTÍCIA",
+      "category": "Família",
+      "date": "Março de 2026",
+      "readingTime": "3 min de leitura",
+      "excerpt": "Um erro comum e perigoso é acreditar que o dever de pagar pensão acaba automaticamente...",
+      "image": "/dev-server/src/assets/artigos/exoneracao-pensao-braga-bitencourt.webp",
+      "imageAlt": "Exoneração de Pensão Alimentícia Braga Bitencourt Advogados",
+      "seoTitle": "EXONERAÇÃO DE PENSÃO ALIMENTÍCIA | Braga Bitencourt",
+      "seoDescription": "Um erro comum e perigoso é acreditar que o dever de pagar pensão acaba automaticamente",
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "EXONERAÇÃO DE PENSÃO ALIMENTÍCIA",
+          "description": "Um erro comum e perigoso é acreditar que o dever de pagar pensão acaba automaticamente",
+          "url": "https://bragabitencourt.com/artigos/exoneracao-de-pensao-alimenticia",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://bragabitencourt.com/artigos/exoneracao-de-pensao-alimenticia"
+          },
+          "articleSection": "Família",
+          "inLanguage": "pt-BR",
+          "author": {
+            "@type": "Person",
+            "@id": "https://bragabitencourt.com/#carlos-javet-braga-bitencourt",
+            "name": "Carlos Javét Braga Bitencourt",
+            "honorificPrefix": "Dr.",
+            "jobTitle": "Advogado fundador — OAB/MG 107.192",
+            "url": "https://bragabitencourt.com/perfil",
+            "worksFor": {
+              "@id": "https://bragabitencourt.com/#organizacao"
+            }
+          },
+          "publisher": {
+            "@id": "https://bragabitencourt.com/#organizacao"
+          },
+          "image": "https://bragabitencourt.com/dev-server/src/assets/artigos/exoneracao-pensao-braga-bitencourt.webp",
+          "datePublished": "2026-03",
+          "dateModified": "2026-03"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://bragabitencourt.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Artigos",
+              "item": "https://bragabitencourt.com/artigos"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "EXONERAÇÃO DE PENSÃO ALIMENTÍCIA",
+              "item": "https://bragabitencourt.com/artigos/exoneracao-de-pensao-alimenticia"
+            }
+          ]
+        }
+      ],
+      "searchTitle": "Exoneração de pensão alimentícia | Braga Bitencourt",
+      "searchDescription": "Um erro comum e perigoso é acreditar que o dever de pagar pensão acaba automaticamente"
+    },
+    {
+      "id": "33",
+      "slug": "pensao-alimenticia",
+      "title": "Pensão Alimentícia",
+      "category": "Família",
+      "date": "Março de 2026",
+      "readingTime": "3 min de leitura",
+      "excerpt": "Muitas famílias têm dúvidas sobre como é definido o valor da pensão alimentícia no Brasil. Para começar, esqueça o mito do percentual fixo. A lei brasileira não estabelece um valor padrão (como os fam...",
+      "image": "/dev-server/src/assets/artigos/pensao-alimenticia-valor-braga-bitencourt.webp",
+      "imageAlt": "Pensão Alimentícia Braga Bitencourt Advogados",
+      "seoTitle": "Pensão Alimentícia (Família) | Braga Bitencourt",
+      "seoDescription": "Muitas famílias têm dúvidas sobre como é definido o valor da pensão alimentícia no Brasil. Para começar, esqueça o mito do percentual fixo.",
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "Pensão Alimentícia",
+          "description": "Muitas famílias têm dúvidas sobre como é definido o valor da pensão alimentícia no Brasil. Para começar, esqueça o mito do percentual fixo.",
+          "url": "https://bragabitencourt.com/artigos/pensao-alimenticia",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://bragabitencourt.com/artigos/pensao-alimenticia"
+          },
+          "articleSection": "Família",
+          "inLanguage": "pt-BR",
+          "author": {
+            "@type": "Person",
+            "@id": "https://bragabitencourt.com/#carlos-javet-braga-bitencourt",
+            "name": "Carlos Javét Braga Bitencourt",
+            "honorificPrefix": "Dr.",
+            "jobTitle": "Advogado fundador — OAB/MG 107.192",
+            "url": "https://bragabitencourt.com/perfil",
+            "worksFor": {
+              "@id": "https://bragabitencourt.com/#organizacao"
+            }
+          },
+          "publisher": {
+            "@id": "https://bragabitencourt.com/#organizacao"
+          },
+          "image": "https://bragabitencourt.com/dev-server/src/assets/artigos/pensao-alimenticia-valor-braga-bitencourt.webp",
+          "datePublished": "2026-03",
+          "dateModified": "2026-03"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://bragabitencourt.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Artigos",
+              "item": "https://bragabitencourt.com/artigos"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Pensão Alimentícia",
+              "item": "https://bragabitencourt.com/artigos/pensao-alimenticia"
+            }
+          ]
+        }
+      ],
+      "searchTitle": "Pensão Alimentícia (Família) | Braga Bitencourt",
+      "searchDescription": "Muitas famílias têm dúvidas sobre como é definido o valor da pensão alimentícia no Brasil. Para começar, esqueça o mito do percentual fixo."
+    }
+  ]
+}
