@@ -340,10 +340,8 @@ function ArticlePage() {
                     );
                   }
                   const boldPrefix = article.boldPrefixes?.find((prefix) => paragraph.startsWith(prefix));
-                  // Linha separadora logo acima de "Conheça o nosso escritório" no artigo de guarda compartilhada.
-                  const ruleAbove =
-                    article.id === GUARDA_ARTICLE_ID &&
-                    paragraph.trim() === "Conheça o nosso escritório, especializado em Direito de Família.";
+                  // Parágrafos listados em ruleAboveParagraphs ganham uma linha separadora logo acima.
+                  const ruleAbove = article.ruleAboveParagraphs?.includes(paragraph.trim()) ?? false;
                   return (
                     <p key={index} className={`mb-5 ${ruleAbove ? "border-t border-navy/10 pt-6" : ""}`}>
                       {boldPrefix ? (
