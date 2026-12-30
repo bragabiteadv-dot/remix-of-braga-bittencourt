@@ -23,13 +23,13 @@ Não excluir nem criar artigos. Preservar títulos principais, endereços, ordem
 8. **Sumário:** listar apenas tópicos e subtópicos reais, respeitar a hierarquia e levar ao trecho correto. Excluir assinatura, introduções de listas, itens e resíduos técnicos. Preservar busca e expansão.
 
 ## Fechamento uniforme
-Manter a conclusão e as orientações existentes. Em seguida, exibir uma única assinatura, em texto comum:
+Manter a conclusão. Perto do final, organizar uma seção **“Métodos e orientações práticas”**, usando somente procedimentos e orientações já existentes no próprio artigo, sem duplicá-los. Se não houver material suficiente, sinalizar para sua decisão em vez de inventar conteúdo. Depois, exibir uma única assinatura, em texto comum:
 
 > Artigo escrito pelo advogado especialista Dr. Carlos Javét Braga Bitencourt.
 
 Remover dessa parte as assinaturas antigas, créditos de revisão/edição e menções a Fernanda. Depois da assinatura, preservar os convites existentes para conhecer o escritório e ler outros artigos, com uma única linha separadora. Não apagar menções ao escritório dentro das explicações nem outros conteúdos úteis.
 
-A expressão “métodos” aguarda esclarecimento: a proposta inicial é somente a assinatura. Se significar uma seção de métodos, organizar apenas orientações já presentes, sem inventar procedimentos ou acrescentar redação jurídica.
+Você confirmou as duas partes: métodos e assinatura. A seção de métodos não acrescentará procedimentos novos nem mudará seu significado jurídico; apenas organizará o material existente.
 
 ## Proteções contra erros
 - Classificar cada bloco explicitamente como título, subtítulo, parágrafo, item, pergunta ou assinatura; não usar comprimento, maiúsculas ou pontuação como decisão final.
@@ -42,7 +42,7 @@ A expressão “métodos” aguarda esclarecimento: a proposta inicial é soment
 ## Execução e conferência
 1. Inventariar blocos e registrar o conteúdo e a otimização de cada artigo antes de editar.
 2. Aplicar o padrão primeiro em Divórcio, Guarda, Passaporte e Apostila de Haia, cobrindo subtópicos, listas, ajustes anteriores e frases partidas; conferir antes de estender aos demais.
-3. Padronizar os 33 artigos individualmente com a mesma apresentação compartilhada e a assinatura exata.
+3. Padronizar os 33 artigos individualmente com a mesma apresentação compartilhada, métodos extraídos do conteúdo existente e a assinatura exata.
 4. Conferir todos os artigos abertos: frases completas, hierarquia, listas, assinatura única, linhas e espaçamento. Testar Sumário e leitura em computador e celular.
 5. Comparar a quantidade de artigos, endereços, títulos principais, resumos, imagens e informações de otimização antes/depois. Adicionar testes de integridade para conteúdo preservado, remoções autorizadas e assinatura única; executar as verificações e corrigir falhas.
 6. Entregar resumo dos artigos revisados e de qualquer trecho que dependa de sua decisão. Não publicar automaticamente.
