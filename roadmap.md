@@ -16,3 +16,7 @@ A redação jurídica nova deve ser revisada pelo escritório. A exibição exte
 - [x] Remover parágrafos vazios que criavam linhas e espaço fantasma.
 - [x] Deixar "1- O que é a guarda compartilhada?" com a mesma fonte dos outros títulos.
 - [x] Deixar "Equilíbrio", "Possibilidades de cada pai" e "Necessidade dos filhos" com fonte de texto, sem negrito e com ícone na frente.
+
+## Ajustes no artigo de alienação parental
+- [x] Adicionar título antes do parágrafo de abertura.
+- [x] Manter somente uma linha entre a frase de autoria e "Conheça o nosso escritório".
